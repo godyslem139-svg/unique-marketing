@@ -5,6 +5,7 @@ import { PortableText } from '@portabletext/react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { urlFor } from '@/sanity/lib/image'
+import { optimizedImageUrl, optimizeImagesInHtml } from '@/lib/image'
 
 const portableTextComponents = {
   block: {
@@ -93,7 +94,7 @@ function sanitizeEmbeddedHtml(html: string): string {
   const bodyMatch = html.match(/<body[^>]*>([\s\S]*?)<\/body>/i)
   const out = bodyMatch ? bodyMatch[1] : html
 
-  return out
+  return optimizeImagesInHtml(out)
     .replace(/<!DOCTYPE[^>]*>/gi, '')
     .replace(/<head[^>]*>[\s\S]*?<\/head>/gi, '')
     .replace(/<\/?(html|head|body)[^>]*>/gi, '')
@@ -347,7 +348,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                   ) : section.bgImageUrl ? (
                     <div className="absolute inset-0 w-full h-full z-0">
                       <img 
-                        src={section.bgImageUrl} 
+                        src={optimizedImageUrl(section.bgImageUrl, 1600)} 
                         alt="Hero Background" 
                         className="w-full h-full object-cover opacity-50 scale-105 transform transition-transform duration-1000"
                       />
@@ -440,7 +441,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                     <div className={`relative rounded-3xl overflow-hidden border border-blue-500/30 shadow-[0_0_30px_rgba(30,58,138,0.2)] group ${layout === 'imageLeft' ? 'lg:col-start-1' : ''}`}>
                       {imageUrl ? (
                         <img 
-                          src={imageUrl} 
+                          src={optimizedImageUrl(imageUrl, 1200)} 
                           alt={title || "Split Section Image"} 
                           className="w-full h-auto object-cover group-hover:scale-105 transition duration-500"
                         />
@@ -490,7 +491,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                             {slideImg ? (
                               <div className="w-full h-full relative rounded-2xl overflow-hidden flex items-center justify-center">
                                 <img 
-                                  src={slideImg} 
+                                  src={optimizedImageUrl(slideImg, 800)} 
                                   alt="Slide Image" 
                                   className="w-full h-full object-cover rounded-xl"
                                 />
@@ -546,7 +547,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                           {cardImg ? (
                             <div className="w-full h-48 relative rounded-2xl overflow-hidden mb-6 bg-neutral-950">
                               <img 
-                                src={cardImg} 
+                                src={optimizedImageUrl(cardImg, 800)} 
                                 alt={cardTitle || "Card Image"} 
                                 className="w-full h-full object-cover"
                               />

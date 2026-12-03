@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  images: {
+    formats: ["image/avif", "image/webp"],
+    // Default largest size is 3840px; next/image puts it in `src`, which crawlers download.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+  },
   async redirects() {
     return [
       // Old short URLs that were used in canonical/hreflang tags but never existed as routes

@@ -23,3 +23,14 @@ export function pageAlternates(
     },
   };
 }
+
+/**
+ * Appends the first brand suffix that keeps the title within `max` characters
+ * (Google truncates longer titles). Falls back to the bare title.
+ */
+export function fitTitle(title: string, suffixes: string[], max = 60): string {
+  for (const suffix of suffixes) {
+    if ([...(title + suffix)].length <= max) return title + suffix;
+  }
+  return title;
+}

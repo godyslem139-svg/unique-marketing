@@ -15,7 +15,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const addLocalizedEntries = (
     path: string, 
     priority: number, 
-    changeFrequency: 'daily' | 'weekly' | 'monthly'
+    changeFrequency: 'daily' | 'weekly' | 'monthly',
+    hasEnglish = true
   ) => {
     sitemapEntries.push({
       url: `${baseUrl}${path}`,
@@ -24,7 +25,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority,
     });
 
-    const enPath = path === '' ? '/en' : `/en${path}`;
+    if (!hasEnglish) return;
+
+    const enPath =path === '' ? '/en' : `/en${path}`;
     sitemapEntries.push({
       url: `${baseUrl}${enPath}`,
       lastModified: new Date(),
@@ -60,8 +63,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     'WebsiteDesignCompanyCairo',
   ];
 
+  // Pages that exist only in Arabic (no /en version)
+  const arabicOnly = new Set(['WebsiteDesignCompanyUAE']);
+
   geoSlugs.forEach((slug) => {
-    addLocalizedEntries(`/${slug}`, 0.8, 'weekly');
+    addLocalizedEntries(`/${slug}`, 0.8, 'weekly', !arabicOnly.has(slug));
   });
 
   // 3. صفحة الخدمات
@@ -91,10 +97,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
           if (rawSlug) {
             const lastModDate = new Date(post._updatedAt || Date.now());
+            // Sitemap URLs must be percent-encoded (Arabic slugs)
+            const encodedSlug = rawSlug.split('/').map(encodeURIComponent).join('/');
 
             // المقال باللغة العربية
             sitemapEntries.push({
-              url: `${baseUrl}/blog/${rawSlug}`,
+              url: `${baseUrl}/blog/${encodedSlug}`,
               lastModified: lastModDate,
               changeFrequency: 'weekly',
               priority: 0.6,
@@ -102,7 +110,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
             // المقال باللغة الإنجليزية
             sitemapEntries.push({
-              url: `${baseUrl}/en/blog/${rawSlug}`,
+              url: `${baseUrl}/en/blog/${encodedSlug}`,
               lastModified: lastModDate,
               changeFrequency: 'weekly',
               priority: 0.6,
