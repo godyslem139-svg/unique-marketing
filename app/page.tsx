@@ -3,13 +3,12 @@ import dynamic from 'next/dynamic';
 import HeroSection from "@/components/Hero";
 import AboutSeoSection from "@/components/AboutSeoSection";
 import PortfolioMarquee from "@/components/PortfolioMarquee";
+import { pageAlternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "شركة سيو خدمات تحسين محركات البحث SEO | Unique",
   description: "شركة سيو متخصصة في تحسين محركات البحث SEO، نساعدك على تحسين ترتيب موقعك في جوجل، زيادة الزيارات المستهدفة والوصول إلى عملاء جدد.",
-  alternates: {
-    canonical: "https://www.uniquee-ws.com", 
-  },
+  alternates: pageAlternates("/", "/en", "ar"),
 };
 
 const SeoStrategiesSection = dynamic(() => import("@/components/SeoStrategiesSection"));

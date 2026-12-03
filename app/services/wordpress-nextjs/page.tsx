@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -157,14 +158,7 @@ export const metadata: Metadata = {
     "Headless WordPress Next.js",
     "اسعار تصميم مواقع ووردبريس و Next.js",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/wordpress-nextjs",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/wordpress-nextjs",
-      en: "https://www.uniquee-ws.com/en/services/wordpress-nextjs",
-      "x-default": "https://www.uniquee-ws.com/services/wordpress-nextjs",
-    },
-  },
+  alternates: pageAlternates("/services/wordpress-nextjs", "/en/services/wordpress-nextjs", "ar"),
   openGraph: {
     title: "تصميم مواقع WordPress و Next.js — UNIQUE Digital Agency",
     description:
@@ -1580,7 +1574,7 @@ export default function WordPressNextjsPage() {
               <Link href="/services/backlinks" className="hover:text-cyan-300 transition">
                 خدمة الباك لينكس
               </Link>
-              <Link href="/egypt-web-design" className="hover:text-cyan-300 transition">
+              <Link href="/WebsiteDesignCompanyEgypt" className="hover:text-cyan-300 transition">
                 تصميم مواقع في مصر
               </Link>
               <Link href="/pricing" className="hover:text-cyan-300 transition">

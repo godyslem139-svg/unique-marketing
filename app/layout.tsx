@@ -4,6 +4,9 @@ import "./globals.css";
 import LayoutWrapper from "@/components/LayoutWrapper";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import WebMcpProvider from "@/components/WebMcpProvider";
+import { GoogleTagManager } from "@next/third-parties/google";
+
+const GTM_ID = "GTM-N2JWB3HS";
 
 const cairo = Cairo({
   subsets: ["arabic"],
@@ -36,14 +39,6 @@ export const metadata: Metadata = {
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
   metadataBase: new URL(DOMAIN),
-  alternates: {
-    canonical: "/",
-    languages: {
-      ar: "/",
-      en: "/en",
-      "x-default": "/",
-    },
-  },
   robots: {
     index: true,
     follow: true,
@@ -162,9 +157,19 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(globalSchema) }}
         />
       </head>
+      <GoogleTagManager gtmId={GTM_ID} />
       <body
         className={`bg-[#000000] text-white selection:bg-blue-600 selection:text-white ${cairo.className} antialiased overflow-x-hidden`}
       >
+        {/* GTM fallback for visitors with JavaScript disabled */}
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         <LayoutWrapper>{children}</LayoutWrapper>
         <FloatingWhatsApp />
         <WebMcpProvider />

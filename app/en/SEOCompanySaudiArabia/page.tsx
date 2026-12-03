@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -162,16 +163,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
-  metadataBase: new URL("https://marketing-beta-gold-30.vercel.app"),
-  alternates: {
-    canonical: "/en/saudi-seo",
-    languages: {
-      "en-SA": "/en/saudi-seo",
-      "ar-SA": "/saudi-seo",
-      en: "/en/saudi-seo",
-      ar: "/saudi-seo",
-    },
-  },
+  metadataBase: new URL("https://www.uniquee-ws.com"),
+  alternates: pageAlternates("/SEOCompanySaudiArabia", "/en/SEOCompanySaudiArabia", "en"),
   robots: {
     index: true,
     follow: true,
@@ -188,7 +181,7 @@ export const metadata: Metadata = {
       "SEO Company in Saudi Arabia | Dominate Google Page #1 & Scale Revenue | Unique",
     description:
       "Your strategic SEO partner in Riyadh, Jeddah, Dammam, and across KSA. Full-stack Technical SEO, Arabic & English Content Engineering, White-Hat Authority Building, and E-Commerce SEO for Salla, Zid & Shopify.",
-    url: "https://marketing-beta-gold-30.vercel.app/en/saudi-seo",
+    url: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
     siteName: "Unique Agency",
     locale: "en_SA",
     type: "website",
@@ -861,10 +854,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://marketing-beta-gold-30.vercel.app/en/saudi-seo#agency",
+    "@id": "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia#agency",
     name: "Unique Digital Agency - SEO Company in Saudi Arabia",
     alternateName: "Unique SEO Agency Riyadh, Jeddah & Dammam",
-    url: "https://marketing-beta-gold-30.vercel.app/en/saudi-seo",
+    url: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
     telephone: "+201270506511",
     description:
       "Leading SEO Company in Saudi Arabia specializing in Technical SEO, E-Commerce SEO (Salla, Zid, Shopify), Local SEO, and AI Search Optimization (GEO) across Riyadh, Jeddah, and Dammam.",
@@ -893,7 +886,7 @@ const jsonLdSchemas = [
     provider: {
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       telephone: "+201270506511",
     },
     areaServed: {
@@ -935,13 +928,13 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://marketing-beta-gold-30.vercel.app/",
+        item: "https://www.uniquee-ws.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "SEO Company in Saudi Arabia",
-        item: "https://marketing-beta-gold-30.vercel.app/en/saudi-seo",
+        item: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
       },
     ],
   },
@@ -1082,7 +1075,7 @@ export default function SaudiSeoEnglishPage() {
 
           <div className="flex items-center gap-2.5">
             <Link
-              href="/saudi-seo"
+              href="/SEOCompanySaudiArabia"
               className="hidden rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-white/10 sm:inline-block"
             >
               العربية
@@ -2043,7 +2036,7 @@ export default function SaudiSeoEnglishPage() {
                 </a>
 
                 <Link
-                  href="/saudi-seo"
+                  href="/SEOCompanySaudiArabia"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
                 >
                   <span>النسخة العربية (Arabic Version)</span>

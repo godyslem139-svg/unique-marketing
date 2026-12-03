@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,19 +150,12 @@ export const metadata: Metadata = {
     "AI Search GEO Optimization Egypt",
     "Bilingual Arabic English SEO Egypt",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en/egypt-seo",
-    languages: {
-      "en-EG": "https://www.uniquee-ws.com/en/egypt-seo",
-      "ar-EG": "https://www.uniquee-ws.com/egypt-seo",
-      "x-default": "https://www.uniquee-ws.com/egypt-seo",
-    },
-  },
+  alternates: pageAlternates("/SEOCompanyEgypt", "/en/SEOCompanyEgypt", "en"),
   openGraph: {
     title: "SEO Company in Egypt — UNIQUE Digital Agency",
     description:
       "Technical SEO, Semantic Content, Google Maps Local 3-Pack, and AI Search (GEO) engineered for Egyptian enterprises and e-commerce stores with monthly GSC reporting.",
-    url: "https://www.uniquee-ws.com/en/egypt-seo",
+    url: "https://www.uniquee-ws.com/en/SEOCompanyEgypt",
     siteName: "UNIQUE Digital Agency",
     locale: "en_EG",
     type: "website",
@@ -1078,7 +1072,7 @@ const jsonLdSchemas = [
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "UNIQUE Digital Agency — SEO Company in Egypt",
-    url: "https://www.uniquee-ws.com/en/egypt-seo",
+    url: "https://www.uniquee-ws.com/en/SEOCompanyEgypt",
     telephone: "+201270506511",
     email: "godyslem139@gmail.com",
     priceRange: "7,500 EGP - 26,000+ EGP",
@@ -1137,7 +1131,7 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 2,
         name: "SEO Company in Egypt",
-        item: "https://www.uniquee-ws.com/en/egypt-seo",
+        item: "https://www.uniquee-ws.com/en/SEOCompanyEgypt",
       },
     ],
   },
@@ -1253,7 +1247,7 @@ export default function EgyptSeoEnglishPage() {
 
           <div className="flex items-center gap-3">
             <Link
-              href="/egypt-seo"
+              href="/SEOCompanyEgypt"
               className="px-3.5 py-2 rounded-xl border border-neutral-800 bg-neutral-950 hover:border-cyan-500/50 text-xs font-bold text-neutral-200 hover:text-cyan-300 transition"
             >
               العربية
@@ -2284,16 +2278,16 @@ export default function EgyptSeoEnglishPage() {
               © {new Date().getFullYear()} UNIQUE Digital Agency — Egypt SEO &amp; Search Growth Engineering.
             </div>
             <div className="flex flex-wrap items-center gap-5">
-              <Link href="/egypt-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOCompanyEgypt" className="hover:text-cyan-300 transition">
                 شركة سيو في مصر (AR)
               </Link>
-              <Link href="/en/egypt-web-design" className="hover:text-cyan-300 transition">
+              <Link href="/en/WebsiteDesignCompanyEgypt" className="hover:text-cyan-300 transition">
                 Web Design Egypt
               </Link>
-              <Link href="/en/saudi-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOCompanySaudiArabia" className="hover:text-cyan-300 transition">
                 Saudi Arabia SEO
               </Link>
-              <Link href="/en/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 Riyadh SEO
               </Link>
             </div>

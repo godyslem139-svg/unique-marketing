@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -160,14 +161,7 @@ export const metadata: Metadata = {
     "ادارة حملات اعلانية ممولة",
     "تسويق عبر منصات التواصل الاجتماعي",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/social-media",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/social-media",
-      en: "https://www.uniquee-ws.com/en/services/social-media",
-      "x-default": "https://www.uniquee-ws.com/services/social-media",
-    },
-  },
+  alternates: pageAlternates("/services/social-media", "/en/services/social-media", "ar"),
   openGraph: {
     title: "إدارة حسابات السوشيال ميديا والريلز — UNIQUE Digital Agency",
     description:

@@ -14,8 +14,8 @@ export const UAE_PAGE_META = {
   title: "شركة سيو في الإمارات ودبي | خدمات تحسين محركات البحث SEO | Unique",
   description:
     "أقوى شركة سيو في الإمارات ودبي وأبوظبي لتصدر نتائج جوجل و ChatGPT. نقدم السيو التقني، السيو المحلي GMB، سيو المتاجر والعقارات والعيادات بعائد استثمار مضاعف.",
-  canonicalUrl: "https://marketing-beta-gold-30.vercel.app/seo-company-uae",
-  canonicalPath: "/seo-company-uae",
+  canonicalUrl: "https://www.uniquee-ws.com/SEOCompanyUAE",
+  canonicalPath: "/SEOCompanyUAE",
   siteName: "Unique Agency",
   locale: "ar_AE",
   keywords:
@@ -1069,10 +1069,10 @@ const UAE_SEO_SCHEMA_GRAPH = {
   "@graph": [
     {
       "@type": "ProfessionalService",
-      "@id": "https://marketing-beta-gold-30.vercel.app/#organization",
+      "@id": "https://www.uniquee-ws.com/#organization",
       name: "Unique Digital Agency - شركة سيو في الإمارات ودبي",
       alternateName: "وكالة يونيك لتحسين محركات البحث وتطوير المواقع في الإمارات",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       description:
         "شركة سيو متخصصة في تحسين محركات البحث SEO في الإمارات (دبي، أبوظبي، الشارقة)، نساعد الشركات والمتاجر والعيادات على تصدر نتائج جوجل ونتائج الذكاء الاصطناعي ChatGPT و Gemini وزيادة المبيعات العضوية.",
       priceRange: "3200 AED - 9500+ AED",
@@ -1099,10 +1099,10 @@ const UAE_SEO_SCHEMA_GRAPH = {
     },
     {
       "@type": "Service",
-      "@id": "https://marketing-beta-gold-30.vercel.app/#seo-service-uae",
+      "@id": "https://www.uniquee-ws.com/#seo-service-uae",
       name: "خدمات تحسين محركات البحث (SEO) في الإمارات ودبي",
       provider: {
-        "@id": "https://marketing-beta-gold-30.vercel.app/#organization",
+        "@id": "https://www.uniquee-ws.com/#organization",
       },
       serviceType: "Search Engine Optimization (SEO) & AI Search Optimization (GEO)",
       areaServed: {
@@ -1126,20 +1126,20 @@ const UAE_SEO_SCHEMA_GRAPH = {
       name: "استراتيجية تصدر نتائج جوجل في الإمارات مع شركة Unique للسيو",
       description:
         "عرض مرئي لمنهجية شركة Unique في تحسين محركات البحث السيو التقني والمحلي وتهيئة الذكاء الاصطناعي للشركات والمتاجر في دبي والإمارات.",
-      contentUrl: "https://marketing-beta-gold-30.vercel.app/vedio1.mp4",
-      embedUrl: "https://marketing-beta-gold-30.vercel.app/vedio1.mp4",
+      contentUrl: "https://www.uniquee-ws.com/vedio1.mp4",
+      embedUrl: "https://www.uniquee-ws.com/vedio1.mp4",
       uploadDate: "2026-11-01T08:00:00+04:00",
-      thumbnailUrl: "https://marketing-beta-gold-30.vercel.app/og-seo-uae.jpg",
+      thumbnailUrl: "https://www.uniquee-ws.com/og-seo-uae.jpg",
     },
     {
       "@type": "VideoObject",
       name: "الهوية الرقمية لشركة Unique - وكالة السيو والبرمجة المتقدمة",
       description:
         "فيديو الهوية الاحترافية لشركة Unique Digital Agency المتخصصة في حلول السيو والبرمجة المتقدمة في الإمارات والخليج.",
-      contentUrl: "https://marketing-beta-gold-30.vercel.app/video2.mp4",
-      embedUrl: "https://marketing-beta-gold-30.vercel.app/video2.mp4",
+      contentUrl: "https://www.uniquee-ws.com/video2.mp4",
+      embedUrl: "https://www.uniquee-ws.com/video2.mp4",
       uploadDate: "2026-11-01T08:00:00+04:00",
-      thumbnailUrl: "https://marketing-beta-gold-30.vercel.app/og-brand-unique.jpg",
+      thumbnailUrl: "https://www.uniquee-ws.com/og-brand-unique.jpg",
     },
     {
       "@type": "FAQPage",

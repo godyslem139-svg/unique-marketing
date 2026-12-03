@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,14 +150,7 @@ export const metadata: Metadata = {
     "White-Hat Backlink Building",
     "Monthly SEO Packages USD",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en/services/seo",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/seo",
-      en: "https://www.uniquee-ws.com/en/services/seo",
-      "x-default": "https://www.uniquee-ws.com/services/seo",
-    },
-  },
+  alternates: pageAlternates("/services/seo", "/en/services/seo", "en"),
   openGraph: {
     title: "SEO & AI Search (GEO) Services — UNIQUE Digital Agency",
     description:
@@ -407,25 +401,25 @@ const REGIONAL_HUBS: RegionalHubLink[] = [
   {
     country: "Egypt",
     title: "SEO Company in Egypt",
-    href: "/en/egypt-seo",
+    href: "/en/SEOCompanyEgypt",
     desc: "Cairo, New Cairo, Sheikh Zayed & Alexandria — EGP monthly SEO packages.",
   },
   {
     country: "Saudi Arabia",
     title: "SEO Company in Saudi Arabia",
-    href: "/en/saudi-seo",
+    href: "/en/SEOCompanySaudiArabia",
     desc: "Nationwide rankings & Salla/Zid e-commerce SEO across the Kingdom.",
   },
   {
     country: "Riyadh",
     title: "SEO Company in Riyadh",
-    href: "/en/riyadh-seo",
+    href: "/en/SEOcompanyinRiyadh",
     desc: "Riyadh district targeting & Google Maps Local 3-Pack with SAR plans.",
   },
   {
     country: "UAE",
     title: "SEO Company in UAE",
-    href: "/en/uae-seo",
+    href: "/en/SEOCompanyUAE",
     desc: "High-ROI corporate & e-commerce SEO for Dubai, Abu Dhabi & Sharjah.",
   },
 ];

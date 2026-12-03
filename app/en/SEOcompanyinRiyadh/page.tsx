@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -152,15 +153,7 @@ export const metadata: Metadata = {
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
   metadataBase: new URL("https://www.uniquee-ws.com"),
-  alternates: {
-    canonical: "/en/riyadh-seo",
-    languages: {
-      "en-SA": "/en/riyadh-seo",
-      "ar-SA": "/riyadh-seo",
-      en: "/en/riyadh-seo",
-      ar: "/riyadh-seo",
-    },
-  },
+  alternates: pageAlternates("/SEOcompanyinRiyadh", "/en/SEOcompanyinRiyadh", "en"),
   robots: {
     index: true,
     follow: true,
@@ -177,7 +170,7 @@ export const metadata: Metadata = {
       "SEO Company in Riyadh | Dominate Google Page #1, Maps & AI Search | Unique",
     description:
       "Your strategic SEO partner in Riyadh. Full-stack Technical SEO, Local 3-Pack Maps domination across North Riyadh, Olaya, KAFD & Industrial Cities, plus E-Commerce SEO for Salla, Zid & Shopify.",
-    url: "https://www.uniquee-ws.com/en/riyadh-seo",
+    url: "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh",
     siteName: "Unique Agency",
     locale: "en_SA",
     type: "website",
@@ -1010,10 +1003,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://www.uniquee-ws.com/en/riyadh-seo#agency",
+    "@id": "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh#agency",
     name: "Unique Digital Agency - SEO Company in Riyadh",
     alternateName: "Unique SEO Agency Riyadh, Saudi Arabia",
-    url: "https://www.uniquee-ws.com/en/riyadh-seo",
+    url: "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh",
     telephone: "+201270506511",
     description:
       "Leading SEO Company in Riyadh specializing in Technical SEO, Google Maps Local Pack domination, B2B & Industrial SEO, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Riyadh.",
@@ -1092,13 +1085,13 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 2,
         name: "SEO Company in Saudi Arabia",
-        item: "https://www.uniquee-ws.com/en/saudi-seo",
+        item: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "SEO Company in Riyadh",
-        item: "https://www.uniquee-ws.com/en/riyadh-seo",
+        item: "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh",
       },
     ],
   },
@@ -1214,7 +1207,7 @@ export default function RiyadhSeoEnglishPage() {
 
           <div className="flex items-center gap-3">
             <Link
-              href="/riyadh-seo"
+              href="/SEOcompanyinRiyadh"
               className="px-3.5 py-2 rounded-xl border border-neutral-800 bg-neutral-950 hover:border-cyan-500/50 text-xs font-bold text-neutral-200 hover:text-cyan-300 transition"
             >
               العربية
@@ -1250,7 +1243,7 @@ export default function RiyadhSeoEnglishPage() {
               Home
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-neutral-600" />
-            <Link href="/en/saudi-seo" className="hover:text-cyan-300 transition">
+            <Link href="/en/SEOCompanySaudiArabia" className="hover:text-cyan-300 transition">
               Saudi Arabia SEO
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-neutral-600" />
@@ -2276,16 +2269,16 @@ export default function RiyadhSeoEnglishPage() {
               © {new Date().getFullYear()} UNIQUE Digital Agency — Riyadh SEO &amp; Search Growth Engineering.
             </div>
             <div className="flex flex-wrap items-center gap-5">
-              <Link href="/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 شركة سيو في الرياض (AR)
               </Link>
-              <Link href="/en/saudi-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOCompanySaudiArabia" className="hover:text-cyan-300 transition">
                 Saudi Arabia SEO
               </Link>
-              <Link href="/en/jeddah-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/seocompanyjeddah" className="hover:text-cyan-300 transition">
                 Jeddah SEO
               </Link>
-              <Link href="/en/uae-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOCompanyUAE" className="hover:text-cyan-300 transition">
                 UAE SEO
               </Link>
             </div>

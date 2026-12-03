@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,14 +150,7 @@ export const metadata: Metadata = {
     "اسعار تصميم متجر الكتروني",
     "تحسين معدل التحويل للمتاجر CRO",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/e-commerce",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/e-commerce",
-      en: "https://www.uniquee-ws.com/en/services/e-commerce",
-      "x-default": "https://www.uniquee-ws.com/services/e-commerce",
-    },
-  },
+  alternates: pageAlternates("/services/e-commerce", "/en/services/e-commerce", "ar"),
   openGraph: {
     title: "تصميم متجر إلكتروني احترافي — UNIQUE Digital Agency",
     description:
@@ -1389,7 +1383,7 @@ export default function EcommerceServicePage() {
               <Link href="/en/services/e-commerce" className="hover:text-cyan-300 transition">
                 E-Commerce (EN)
               </Link>
-              <Link href="/services/mobile-apps" className="hover:text-cyan-300 transition">
+              <Link href="/services/android" className="hover:text-cyan-300 transition">
                 تطبيقات الجوال
               </Link>
               <Link href="/services/seo" className="hover:text-cyan-300 transition">

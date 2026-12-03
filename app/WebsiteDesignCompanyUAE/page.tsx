@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (WORKS OUT OF THE BOX IN NEXT.JS)
@@ -146,14 +147,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
-  metadataBase: new URL("https://marketing-beta-gold-30.vercel.app"),
-  alternates: {
-    canonical: "/uae-web-design",
-    languages: {
-      "ar-AE": "/uae-web-design",
-      ar: "/uae-web-design",
-    },
-  },
+  metadataBase: new URL("https://www.uniquee-ws.com"),
+  alternates: pageAlternates("/WebsiteDesignCompanyUAE", null, "ar"),
   robots: {
     index: true,
     follow: true,
@@ -170,7 +165,7 @@ export const metadata: Metadata = {
       "شركة تصميم مواقع إلكترونية في الإمارات | ووردبريس، Next.js، شوبيفاي، سلة، إيزي أوردر | Unique",
     description:
       "نحول فكرتك إلى موقع إلكتروني أو متجر احترافي فائق السرعة في الإمارات. تصميم مواقع ووردبريس و Next.js وصفحات هبوط ومتاجر شوبيفاي وسلة وإيزي أوردر مهيأة لتصدر جوجل ومضاعفة المبيعات.",
-    url: "https://marketing-beta-gold-30.vercel.app/uae-web-design",
+    url: "https://www.uniquee-ws.com/WebsiteDesignCompanyUAE",
     siteName: "Unique Agency",
     locale: "ar_AE",
     type: "website",
@@ -979,10 +974,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://marketing-beta-gold-30.vercel.app/uae-web-design#agency",
+    "@id": "https://www.uniquee-ws.com/WebsiteDesignCompanyUAE#agency",
     name: "Unique Digital Agency - شركة تصميم مواقع إلكترونية في الإمارات",
     alternateName: "يونيك لتصميم المواقع والمتاجر الإلكترونية والسيو في الإمارات",
-    url: "https://marketing-beta-gold-30.vercel.app/uae-web-design",
+    url: "https://www.uniquee-ws.com/WebsiteDesignCompanyUAE",
     telephone: "+201270506511",
     description:
       "شركة رائدة في تصميم وتطوير المواقع الإلكترونية في الإمارات (دبي، أبوظبي، الشارقة): تصميم مواقع ووردبريس، برمجة مواقع Next.js، تصميم صفحات هبوط، وإنشاء متاجر شوبيفاي وسلة وإيزي أوردر متوافقة مع السيو.",
@@ -1022,7 +1017,7 @@ const jsonLdSchemas = [
     provider: {
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       telephone: "+201270506511",
     },
     areaServed: {
@@ -1062,13 +1057,13 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 1,
         name: "الرئيسية",
-        item: "https://marketing-beta-gold-30.vercel.app/",
+        item: "https://www.uniquee-ws.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "شركة تصميم مواقع إلكترونية في الإمارات",
-        item: "https://marketing-beta-gold-30.vercel.app/uae-web-design",
+        item: "https://www.uniquee-ws.com/WebsiteDesignCompanyUAE",
       },
     ],
   },

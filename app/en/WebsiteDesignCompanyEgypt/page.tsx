@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -176,19 +177,12 @@ export const metadata: Metadata = {
     "Paymob Bosta E-Commerce Integration Egypt",
     "Corporate Website Design Egypt 2026",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en/egypt-web-design",
-    languages: {
-      "en-EG": "https://www.uniquee-ws.com/en/egypt-web-design",
-      "ar-EG": "https://www.uniquee-ws.com/egypt-web-design",
-      "x-default": "https://www.uniquee-ws.com/egypt-web-design",
-    },
-  },
+  alternates: pageAlternates("/WebsiteDesignCompanyEgypt", "/en/WebsiteDesignCompanyEgypt", "en"),
   openGraph: {
     title: "Web Design Company in Egypt — UNIQUE Digital Agency",
     description:
       "High-converting corporate websites and e-commerce stores engineered for speed, SEO dominance, and 100% client ownership across Cairo, Alexandria, and Egypt.",
-    url: "https://www.uniquee-ws.com/en/egypt-web-design",
+    url: "https://www.uniquee-ws.com/en/WebsiteDesignCompanyEgypt",
     siteName: "UNIQUE Digital Agency",
     locale: "en_EG",
     type: "website",
@@ -1078,7 +1072,7 @@ const jsonLdSchemas = [
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "UNIQUE Digital Agency — Web Design Company in Egypt",
-    url: "https://www.uniquee-ws.com/en/egypt-web-design",
+    url: "https://www.uniquee-ws.com/en/WebsiteDesignCompanyEgypt",
     telephone: "+201270506511",
     email: "godyslem139@gmail.com",
     priceRange: "8,500 EGP - 35,000+ EGP",
@@ -1137,7 +1131,7 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 2,
         name: "Web Design Company in Egypt",
-        item: "https://www.uniquee-ws.com/en/egypt-web-design",
+        item: "https://www.uniquee-ws.com/en/WebsiteDesignCompanyEgypt",
       },
     ],
   },
@@ -1253,7 +1247,7 @@ export default function EgyptWebDesignEnglishPage() {
 
           <div className="flex items-center gap-3">
             <Link
-              href="/egypt-web-design"
+              href="/WebsiteDesignCompanyEgypt"
               className="px-3.5 py-2 rounded-xl border border-neutral-800 bg-neutral-950 hover:border-cyan-500/50 text-xs font-bold text-neutral-200 hover:text-cyan-300 transition"
             >
               العربية
@@ -2199,16 +2193,16 @@ export default function EgyptWebDesignEnglishPage() {
               © {new Date().getFullYear()} UNIQUE Digital Agency — Web Design &amp; Development Company in Egypt.
             </div>
             <div className="flex flex-wrap items-center gap-5">
-              <Link href="/egypt-web-design" className="hover:text-cyan-300 transition">
+              <Link href="/WebsiteDesignCompanyEgypt" className="hover:text-cyan-300 transition">
                 شركة تصميم مواقع في مصر (AR)
               </Link>
-              <Link href="/en/saudi-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOCompanySaudiArabia" className="hover:text-cyan-300 transition">
                 Saudi Arabia SEO
               </Link>
-              <Link href="/en/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 Riyadh SEO
               </Link>
-              <Link href="/en/jeddah-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/seocompanyjeddah" className="hover:text-cyan-300 transition">
                 Jeddah SEO
               </Link>
             </div>

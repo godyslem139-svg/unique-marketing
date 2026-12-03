@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,14 +150,7 @@ export const metadata: Metadata = {
     "باقات السيو الشهرية",
     "سيو متاجر سلة وزد وشوبيفاي وووكومرس",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/seo",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/seo",
-      en: "https://www.uniquee-ws.com/en/services/seo",
-      "x-default": "https://www.uniquee-ws.com/services/seo",
-    },
-  },
+  alternates: pageAlternates("/services/seo", "/en/services/seo", "ar"),
   openGraph: {
     title: "خدمة تحسين محركات البحث (SEO & GEO) — UNIQUE Digital Agency",
     description:
@@ -407,19 +401,19 @@ const REGIONAL_HUBS: RegionalHubLink[] = [
   {
     country: "مصر",
     title: "شركة سيو في مصر",
-    href: "/egypt-seo",
+    href: "/SEOCompanyEgypt",
     desc: "القاهرة، التجمع، الشيخ زايد والإسكندرية — باقات بالجنيه المصري.",
   },
   {
     country: "السعودية",
     title: "شركة سيو في السعودية",
-    href: "/saudi-seo",
+    href: "/SEOCompanySaudiArabia",
     desc: "استراتيجيات تصدر وطنية وسيو متاجر سلة وزد للشركات بالمملكة.",
   },
   {
     country: "الرياض",
     title: "شركة سيو في الرياض",
-    href: "/riyadh-seo",
+    href: "/SEOcompanyinRiyadh",
     desc: "استهداف أحياء الرياض وخرائط جوجل Local 3-Pack بباقات بالريال.",
   },
   {

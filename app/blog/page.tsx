@@ -3,6 +3,7 @@ import { client } from '@/sanity/lib/client'
 import { defineQuery } from 'next-sanity'
 import Link from 'next/link'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
+import { pageAlternates } from "@/lib/seo";
 
 // 1. إجبار Next.js على تحديث الصفحة وقتياً وعدم تخزينها كصفحة قديمة
 export const dynamic = 'force-dynamic'
@@ -11,9 +12,7 @@ export const revalidate = 0
 export const metadata: Metadata = {
   title: "المدونة ومقالات الخبراء في تحسين محركات البحث | Unique",
   description: "تصفح أحدث المقالات والنصائح الاحترافية في مجال السيو (SEO)، تصميم المواقع، والتسويق الرقمي لتطوير نشاطك التجاري.",
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/blog",
-  },
+  alternates: pageAlternates("/blog", "/en/blog", "ar"),
 };
 
 // 2. إضافة الترتيب التنازلي (order(_createdAt desc)) ليظهر المقال الجديد في أول القائمة

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -153,15 +154,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
-  metadataBase: new URL("https://marketing-beta-gold-30.vercel.app"),
-  alternates: {
-    canonical: "/jeddah-seo",
-    languages: {
-      "ar-SA": "/jeddah-seo",
-      "en-SA": "/en/jeddah-seo",
-      ar: "/jeddah-seo",
-    },
-  },
+  metadataBase: new URL("https://www.uniquee-ws.com"),
+  alternates: pageAlternates("/seocompanyjeddah", "/en/seocompanyjeddah", "ar"),
   robots: {
     index: true,
     follow: true,
@@ -178,7 +172,7 @@ export const metadata: Metadata = {
       "شركة سيو في جدة | تصدر الصفحة الأولى في قوقل ونتائج AI Search | Unique",
     description:
       "شريكك الاستراتيجي في جدة لتصدر نتائج البحث وخرائط جوجل ومضاعفة المبيعات. خدمات سيو تقني ومحتوى وباك لينك آمن للشركات والعيادات والمقاولات ومتاجر سلة وزد وشوبيفاي في جدة.",
-    url: "https://marketing-beta-gold-30.vercel.app/jeddah-seo",
+    url: "https://www.uniquee-ws.com/seocompanyjeddah",
     siteName: "Unique Agency",
     locale: "ar_SA",
     type: "website",
@@ -936,10 +930,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://marketing-beta-gold-30.vercel.app/jeddah-seo#agency",
+    "@id": "https://www.uniquee-ws.com/seocompanyjeddah#agency",
     name: "Unique Digital Agency - شركة سيو في جدة",
     alternateName: "يونيك أفضل شركة تحسين محركات البحث SEO في جدة ومكة",
-    url: "https://marketing-beta-gold-30.vercel.app/jeddah-seo",
+    url: "https://www.uniquee-ws.com/seocompanyjeddah",
     telephone: "+201270506511",
     description:
       "أفضل شركة سيو في جدة متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، العيادات، المقاولات، ومتاجر سلة وزد وشوبيفاي في جدة.",
@@ -970,7 +964,7 @@ const jsonLdSchemas = [
     provider: {
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       telephone: "+201270506511",
     },
     areaServed: {
@@ -1012,19 +1006,19 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 1,
         name: "الرئيسية",
-        item: "https://marketing-beta-gold-30.vercel.app/",
+        item: "https://www.uniquee-ws.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "شركة سيو في السعودية",
-        item: "https://marketing-beta-gold-30.vercel.app/saudi-seo",
+        item: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "شركة سيو في جدة",
-        item: "https://marketing-beta-gold-30.vercel.app/jeddah-seo",
+        item: "https://www.uniquee-ws.com/seocompanyjeddah",
       },
     ],
   },
@@ -1211,7 +1205,7 @@ export default function JeddahSeoPage() {
               الرئيسية
             </Link>
             <ChevronLeft className="h-3.5 w-3.5 text-slate-600" />
-            <Link href="/saudi-seo" className="transition-colors hover:text-cyan-400">
+            <Link href="/SEOCompanySaudiArabia" className="transition-colors hover:text-cyan-400">
               شركة سيو في السعودية
             </Link>
             <ChevronLeft className="h-3.5 w-3.5 text-slate-600" />
@@ -2184,7 +2178,7 @@ export default function JeddahSeoPage() {
                 </a>
 
                 <Link
-                  href="/saudi-seo"
+                  href="/SEOCompanySaudiArabia"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
                 >
                   <span>شركة سيو في السعودية (الصفحة الرئيسية)</span>

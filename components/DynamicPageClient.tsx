@@ -86,6 +86,22 @@ const portableTextComponents = {
   }
 }
 
+// Raw HTML pasted into Sanity is sometimes a full document (<html><head><title>…).
+// Injecting that into <body> creates duplicate <head>/<body>/<title>/canonical tags,
+// so keep only the body content and drop document-level/head-only tags.
+function sanitizeEmbeddedHtml(html: string): string {
+  const bodyMatch = html.match(/<body[^>]*>([\s\S]*?)<\/body>/i)
+  const out = bodyMatch ? bodyMatch[1] : html
+
+  return out
+    .replace(/<!DOCTYPE[^>]*>/gi, '')
+    .replace(/<head[^>]*>[\s\S]*?<\/head>/gi, '')
+    .replace(/<\/?(html|head|body)[^>]*>/gi, '')
+    .replace(/<title[^>]*>[\s\S]*?<\/title>/gi, '')
+    .replace(/<style[^>]*>[\s\S]*?<\/style>/gi, '')
+    .replace(/<(meta|link|base)\b[^>]*>/gi, '')
+}
+
 export default function DynamicPageClient({ page }: { page: any }) {
   const pathname = usePathname()
   const isEnglish = pathname?.startsWith('/en')
@@ -105,7 +121,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
 
               if (!htmlContent) return null
 
-              const cleanHtml = htmlContent.replace(/<style[^>]*>[\s\S]*?<\/style>/gi, '')
+              const cleanHtml = sanitizeEmbeddedHtml(htmlContent)
 
               return (
                 <section key={index} dir={contentDir} className="w-full py-4">

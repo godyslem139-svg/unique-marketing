@@ -3,6 +3,7 @@ import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
+import { pageAlternates } from '@/lib/seo'
 
 type Props = {
   params: Promise<{ slug: string[] }>;
@@ -12,7 +13,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
   const slugArray = resolvedParams.slug;
   const fullSlug = Array.isArray(slugArray) ? slugArray.join('/') : slugArray;
-  const domain = "https://www.uniquee-ws.com";
 
   const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
 
@@ -30,9 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: title,
     description: description,
-    alternates: {
-      canonical: `${domain}/${fullSlug}`,
-    },
+    alternates: pageAlternates(`/${fullSlug}`, `/en/${fullSlug}`, "ar"),
   };
 }
 

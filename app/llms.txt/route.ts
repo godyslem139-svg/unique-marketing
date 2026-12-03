@@ -17,22 +17,22 @@ const STATIC_SERVICES_AR = [
   },
   {
     title: 'شركة سيو في مصر',
-    path: '/egypt-seo',
+    path: '/SEOCompanyEgypt',
     desc: 'خدمات تحسين محركات البحث والسيو المحلي وخرائط جوجل وسيو المتاجر في مصر بباقات شهرية تبدأ من 7,500 جنيه مصري.',
   },
   {
     title: 'شركة تصميم مواقع إلكترونية في مصر',
-    path: '/egypt-web-design',
+    path: '/WebsiteDesignCompanyEgypt',
     desc: 'تصميم مواقع Next.js وووردبريس ومتاجر WooCommerce وShopify وEasyOrder مربوطة بباي موب وفوري وبوسطة بدءاً من 8,500 جنيه مصري.',
   },
   {
     title: 'شركة سيو في السعودية',
-    path: '/saudi-seo',
+    path: '/SEOCompanySaudiArabia',
     desc: 'استراتيجيات تصدر جوجل والسيو التقني وسيو متاجر سلة وزد في المملكة العربية السعودية.',
   },
   {
     title: 'شركة سيو في الرياض',
-    path: '/riyadh-seo',
+    path: '/SEOcompanyinRiyadh',
     desc: 'خدمات تحسين محركات البحث وخرائط جوجل والذكاء الاصطناعي GEO للشركات والمتاجر في الرياض بباقات تبدأ من 1,850 ريال شهرياً.',
   },
   {
@@ -42,7 +42,7 @@ const STATIC_SERVICES_AR = [
   },
   {
     title: 'شركة تصميم مواقع في الإمارات',
-    path: '/uae-web-design',
+    path: '/WebsiteDesignCompanyUAE',
     desc: 'تصميم مواقع احترافية ومتاجر إلكترونية سريعة للشركات في دبي وأبوظبي والإمارات.',
   },
   {
@@ -60,22 +60,22 @@ const STATIC_SERVICES_EN = [
   },
   {
     title: 'SEO Company in Egypt',
-    path: '/en/egypt-seo',
+    path: '/en/SEOCompanyEgypt',
     desc: 'Search Console-verified Technical SEO, Google Maps Local 3-Pack, and E-Commerce SEO in Egypt starting at 7,500 EGP/month.',
   },
   {
     title: 'Web Design Company in Egypt',
-    path: '/en/egypt-web-design',
+    path: '/en/WebsiteDesignCompanyEgypt',
     desc: 'Ultra-fast Next.js, WordPress, WooCommerce, Shopify & EasyOrder builds with Paymob, Fawry & Bosta integration starting at 8,500 EGP.',
   },
   {
     title: 'SEO Company in Saudi Arabia',
-    path: '/en/saudi-seo',
+    path: '/en/SEOCompanySaudiArabia',
     desc: 'Enterprise SEO, Salla/Zid store optimization, and AI Search (GEO) across Saudi Arabia.',
   },
   {
     title: 'SEO Company in Riyadh',
-    path: '/en/riyadh-seo',
+    path: '/en/SEOcompanyinRiyadh',
     desc: 'Riyadh SEO, Google Maps 3-Pack, and Salla/Zid e-commerce optimization starting at 1,850 SAR/month.',
   },
   {
@@ -85,7 +85,7 @@ const STATIC_SERVICES_EN = [
   },
   {
     title: 'SEO Company in UAE',
-    path: '/en/uae-seo',
+    path: '/en/SEOCompanyUAE',
     desc: 'High-ROI SEO & AI Search optimization for Dubai, Abu Dhabi, and UAE enterprises.',
   },
   {

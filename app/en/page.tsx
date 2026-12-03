@@ -3,12 +3,11 @@ import dynamic from 'next/dynamic';
 import HeroSection from "@/components/Hero";
 import AboutSeoSection from "@/components/AboutSeoSection";
 import PortfolioMarquee from "@/components/PortfolioMarquee";
+import { pageAlternates } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "SEO Services & Search Engine Optimization Agency | Unique",
   description: "Specialized SEO agency helping you improve your Google rankings, drive targeted traffic, and acquire new customers.",
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en",
-  },
+  alternates: pageAlternates("/", "/en", "en"),
 };
 const SeoStrategiesSection = dynamic(() => import("@/components/SeoStrategiesSection"));
 const WhySeoSection = dynamic(() => import("@/components/WhySeoSection"));

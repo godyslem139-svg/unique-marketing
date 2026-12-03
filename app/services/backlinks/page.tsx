@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,14 +150,7 @@ export const metadata: Metadata = {
     "تحسين السيو الخارجي Off-Page SEO",
     "افضل خدمة باك لينك في مصر والسعودية",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/backlinks",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/backlinks",
-      en: "https://www.uniquee-ws.com/en/services/backlinks",
-      "x-default": "https://www.uniquee-ws.com/services/backlinks",
-    },
-  },
+  alternates: pageAlternates("/services/backlinks", "/en/services/backlinks", "ar"),
   openGraph: {
     title: "خدمة بناء الباك لينكس القوية والآمنة — UNIQUE Digital Agency",
     description:
@@ -1467,10 +1461,10 @@ export default function BacklinksServicePage() {
               <Link href="/en/services/backlinks" className="hover:text-cyan-300 transition">
                 Backlinks Service (EN)
               </Link>
-              <Link href="/egypt-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOCompanyEgypt" className="hover:text-cyan-300 transition">
                 شركة سيو في مصر
               </Link>
-              <Link href="/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 شركة سيو في الرياض
               </Link>
               <Link href="/pricing" className="hover:text-cyan-300 transition">

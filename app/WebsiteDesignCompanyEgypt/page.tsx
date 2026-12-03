@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -176,19 +177,12 @@ export const metadata: Metadata = {
     "شركة تصميم مواقع ووردبريس في مصر",
     "تكلفة انشاء موقع الكتروني في مصر 2026",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/egypt-web-design",
-    languages: {
-      "ar-EG": "https://www.uniquee-ws.com/egypt-web-design",
-      "en-EG": "https://www.uniquee-ws.com/en/egypt-web-design",
-      "x-default": "https://www.uniquee-ws.com/egypt-web-design",
-    },
-  },
+  alternates: pageAlternates("/WebsiteDesignCompanyEgypt", "/en/WebsiteDesignCompanyEgypt", "ar"),
   openGraph: {
     title: "شركة تصميم مواقع الكترونية في مصر — UNIQUE Digital Agency",
     description:
       "مواقع شركات ومتاجر إلكترونية مصممة للسرعة والتحويل وتصدر جوجل في مصر، مع ربط بوابات الدفع المصرية وملكية كاملة 100%.",
-    url: "https://www.uniquee-ws.com/egypt-web-design",
+    url: "https://www.uniquee-ws.com/WebsiteDesignCompanyEgypt",
     siteName: "UNIQUE Digital Agency",
     locale: "ar_EG",
     type: "website",
@@ -1078,7 +1072,7 @@ const jsonLdSchemas = [
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "UNIQUE Digital Agency — شركة تصميم مواقع الكترونية في مصر",
-    url: "https://www.uniquee-ws.com/egypt-web-design",
+    url: "https://www.uniquee-ws.com/WebsiteDesignCompanyEgypt",
     telephone: "+201270506511",
     email: "godyslem139@gmail.com",
     priceRange: "8,500 EGP - 35,000+ EGP",
@@ -1137,7 +1131,7 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 2,
         name: "شركة تصميم مواقع الكترونية في مصر",
-        item: "https://www.uniquee-ws.com/egypt-web-design",
+        item: "https://www.uniquee-ws.com/WebsiteDesignCompanyEgypt",
       },
     ],
   },
@@ -1253,7 +1247,7 @@ export default function EgyptWebDesignPage() {
 
           <div className="flex items-center gap-3">
             <Link
-              href="/en/egypt-web-design"
+              href="/en/WebsiteDesignCompanyEgypt"
               className="px-3.5 py-2 rounded-xl border border-neutral-800 bg-neutral-950 hover:border-cyan-500/50 text-xs font-bold text-neutral-200 hover:text-cyan-300 transition"
             >
               English
@@ -2199,16 +2193,16 @@ export default function EgyptWebDesignPage() {
               © {new Date().getFullYear()} UNIQUE Digital Agency — شركة تصميم مواقع الكترونية في مصر.
             </div>
             <div className="flex flex-wrap items-center gap-5">
-              <Link href="/en/egypt-web-design" className="hover:text-cyan-300 transition">
+              <Link href="/en/WebsiteDesignCompanyEgypt" className="hover:text-cyan-300 transition">
                 Web Design Egypt (EN)
               </Link>
-              <Link href="/saudi-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOCompanySaudiArabia" className="hover:text-cyan-300 transition">
                 شركة سيو في السعودية
               </Link>
-              <Link href="/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 شركة سيو في الرياض
               </Link>
-              <Link href="/jeddah-seo" className="hover:text-cyan-300 transition">
+              <Link href="/seocompanyjeddah" className="hover:text-cyan-300 transition">
                 شركة سيو في جدة
               </Link>
             </div>

@@ -1,4 +1,12 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
+import { pageAlternates } from '@/lib/seo';
+
+export const metadata: Metadata = {
+  title: 'Portfolio | Web Design & SEO Projects | Unique',
+  description: 'Explore Unique Agency projects in web design, SEO, and digital marketing for clients across Egypt, Saudi Arabia, and the UAE.',
+  alternates: pageAlternates('/portfolio', '/en/portfolio', 'en'),
+};
 
 export default function EnPortfolioPage() {
   const projects = [

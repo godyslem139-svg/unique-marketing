@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -162,16 +163,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
-  metadataBase: new URL("https://marketing-beta-gold-30.vercel.app"),
-  alternates: {
-    canonical: "/en/uae-seo",
-    languages: {
-      "en-AE": "/en/uae-seo",
-      "ar-AE": "/uae-seo",
-      en: "/en/uae-seo",
-      ar: "/uae-seo",
-    },
-  },
+  metadataBase: new URL("https://www.uniquee-ws.com"),
+  alternates: pageAlternates("/SEOCompanyUAE", "/en/SEOCompanyUAE", "en"),
   robots: {
     index: true,
     follow: true,
@@ -188,7 +181,7 @@ export const metadata: Metadata = {
       "SEO Company in UAE | Dominate Google.ae Page #1 & Scale Revenue | Unique",
     description:
       "Your strategic SEO partner in Dubai, Abu Dhabi, Sharjah, and across the Emirates. Full-stack Technical SEO, Multilingual Content Engineering (up to 7 languages), White-Hat Digital PR, and E-Commerce SEO.",
-    url: "https://marketing-beta-gold-30.vercel.app/en/uae-seo",
+    url: "https://www.uniquee-ws.com/en/SEOCompanyUAE",
     siteName: "Unique Agency",
     locale: "en_AE",
     type: "website",
@@ -854,10 +847,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://marketing-beta-gold-30.vercel.app/en/uae-seo#agency",
+    "@id": "https://www.uniquee-ws.com/en/SEOCompanyUAE#agency",
     name: "Unique Digital Agency - SEO Company in UAE",
     alternateName: "Unique SEO Agency Dubai, Abu Dhabi & Sharjah",
-    url: "https://marketing-beta-gold-30.vercel.app/en/uae-seo",
+    url: "https://www.uniquee-ws.com/en/SEOCompanyUAE",
     telephone: "+201270506511",
     description:
       "Leading SEO Company in the UAE specializing in Technical SEO, Multilingual SEO (up to 7 languages), E-Commerce SEO (Shopify, WooCommerce, Salla), Local SEO, and AI Search Optimization (GEO) across Dubai, Abu Dhabi, and Sharjah.",
@@ -887,7 +880,7 @@ const jsonLdSchemas = [
     provider: {
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       telephone: "+201270506511",
     },
     areaServed: {
@@ -929,13 +922,13 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://marketing-beta-gold-30.vercel.app/",
+        item: "https://www.uniquee-ws.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "SEO Company in UAE",
-        item: "https://marketing-beta-gold-30.vercel.app/en/uae-seo",
+        item: "https://www.uniquee-ws.com/en/SEOCompanyUAE",
       },
     ],
   },
@@ -1076,7 +1069,7 @@ export default function UaeSeoEnglishPage() {
 
           <div className="flex items-center gap-2.5">
             <Link
-              href="/uae-seo"
+              href="/SEOCompanyUAE"
               className="hidden rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-white/10 sm:inline-block"
             >
               العربية
@@ -2041,7 +2034,7 @@ export default function UaeSeoEnglishPage() {
                 </a>
 
                 <Link
-                  href="/uae-web-design"
+                  href="/WebsiteDesignCompanyUAE"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
                 >
                   <span>UAE Web Design Services</span>

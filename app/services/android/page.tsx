@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,14 +150,7 @@ export const metadata: Metadata = {
     "تصميم تطبيق توصيل وحجز",
     "تحسين ظهور التطبيقات ASO",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/android",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/android",
-      en: "https://www.uniquee-ws.com/en/services/android",
-      "x-default": "https://www.uniquee-ws.com/services/android",
-    },
-  },
+  alternates: pageAlternates("/services/android", "/en/services/android", "ar"),
   openGraph: {
     title: "تصميم وتطوير تطبيقات الجوال (Android & iOS) — UNIQUE Digital Agency",
     description:

@@ -3,13 +3,12 @@ import { client } from '@/sanity/lib/client'
 import { defineQuery } from 'next-sanity'
 import Link from 'next/link'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
+import { pageAlternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "SEO Blog & Expert Articles | Unique",
   description: "Browse the latest articles and expert tips on SEO, web design, and digital marketing to grow your business.",
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en/blog",
-  },
+  alternates: pageAlternates("/blog", "/en/blog", "en"),
 };
 
 const BLOG_INDEX_QUERY = defineQuery(`

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 interface IconProps {
   className?: string;
 }
@@ -135,14 +136,7 @@ export const metadata: Metadata = {
     "Meta CAPI TikTok Pixel E-Commerce Tracking",
     "E-Commerce Packages USD",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en/services/e-commerce",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/e-commerce",
-      en: "https://www.uniquee-ws.com/en/services/e-commerce",
-      "x-default": "https://www.uniquee-ws.com/services/e-commerce",
-    },
-  },
+  alternates: pageAlternates("/services/e-commerce", "/en/services/e-commerce", "en"),
   openGraph: {
     title: "Professional E-Commerce Store Design — UNIQUE Digital Agency",
     description:

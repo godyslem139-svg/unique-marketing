@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,14 +150,7 @@ export const metadata: Metadata = {
     "High DA Diverse Backlinks",
     "UNIQUE Digital Agency Backlinks",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/en/services/backlinks",
-    languages: {
-      en: "https://www.uniquee-ws.com/en/services/backlinks",
-      ar: "https://www.uniquee-ws.com/services/backlinks",
-      "x-default": "https://www.uniquee-ws.com/services/backlinks",
-    },
-  },
+  alternates: pageAlternates("/services/backlinks", "/en/services/backlinks", "en"),
   openGraph: {
     title: "Organic White-Hat Backlinks Service — UNIQUE Digital Agency",
     description:
@@ -1466,10 +1460,10 @@ export default function BacklinksServiceEnglishPage() {
               <Link href="/services/backlinks" className="hover:text-cyan-300 transition">
                 خدمة الباك لينكس (AR)
               </Link>
-              <Link href="/en/egypt-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOCompanyEgypt" className="hover:text-cyan-300 transition">
                 Egypt SEO
               </Link>
-              <Link href="/en/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 Riyadh SEO
               </Link>
               <Link href="/en/pricing" className="hover:text-cyan-300 transition">

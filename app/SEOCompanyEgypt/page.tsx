@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -149,19 +150,12 @@ export const metadata: Metadata = {
     "تصدر نتائج بحث جوجل مصر",
     "تحسين الظهور في ChatGPT وAI Overviews",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/egypt-seo",
-    languages: {
-      "ar-EG": "https://www.uniquee-ws.com/egypt-seo",
-      "en-EG": "https://www.uniquee-ws.com/en/egypt-seo",
-      "x-default": "https://www.uniquee-ws.com/egypt-seo",
-    },
-  },
+  alternates: pageAlternates("/SEOCompanyEgypt", "/en/SEOCompanyEgypt", "ar"),
   openGraph: {
     title: "شركة سيو في مصر — UNIQUE Digital Agency",
     description:
       "استراتيجيات سيو تقني ومحتوى دلالي وسيو محلي لمضاعفة زياراتك ومبيعاتك من جوجل في مصر بنتائج موثقة وتقارير Search Console شهرية.",
-    url: "https://www.uniquee-ws.com/egypt-seo",
+    url: "https://www.uniquee-ws.com/SEOCompanyEgypt",
     siteName: "UNIQUE Digital Agency",
     locale: "ar_EG",
     type: "website",
@@ -1078,7 +1072,7 @@ const jsonLdSchemas = [
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "UNIQUE Digital Agency — شركة سيو في مصر",
-    url: "https://www.uniquee-ws.com/egypt-seo",
+    url: "https://www.uniquee-ws.com/SEOCompanyEgypt",
     telephone: "+201270506511",
     email: "godyslem139@gmail.com",
     priceRange: "7,500 EGP - 26,000+ EGP",
@@ -1137,7 +1131,7 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 2,
         name: "شركة سيو في مصر",
-        item: "https://www.uniquee-ws.com/egypt-seo",
+        item: "https://www.uniquee-ws.com/SEOCompanyEgypt",
       },
     ],
   },
@@ -1253,7 +1247,7 @@ export default function EgyptSeoPage() {
 
           <div className="flex items-center gap-3">
             <Link
-              href="/en/egypt-seo"
+              href="/en/SEOCompanyEgypt"
               className="px-3.5 py-2 rounded-xl border border-neutral-800 bg-neutral-950 hover:border-cyan-500/50 text-xs font-bold text-neutral-200 hover:text-cyan-300 transition"
             >
               English
@@ -2290,16 +2284,16 @@ export default function EgyptSeoPage() {
               © {new Date().getFullYear()} UNIQUE Digital Agency — شركة سيو في مصر وتحسين محركات البحث.
             </div>
             <div className="flex flex-wrap items-center gap-5">
-              <Link href="/en/egypt-seo" className="hover:text-cyan-300 transition">
+              <Link href="/en/SEOCompanyEgypt" className="hover:text-cyan-300 transition">
                 SEO Company in Egypt (EN)
               </Link>
-              <Link href="/egypt-web-design" className="hover:text-cyan-300 transition">
+              <Link href="/WebsiteDesignCompanyEgypt" className="hover:text-cyan-300 transition">
                 شركة تصميم مواقع في مصر
               </Link>
-              <Link href="/saudi-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOCompanySaudiArabia" className="hover:text-cyan-300 transition">
                 شركة سيو في السعودية
               </Link>
-              <Link href="/riyadh-seo" className="hover:text-cyan-300 transition">
+              <Link href="/SEOcompanyinRiyadh" className="hover:text-cyan-300 transition">
                 شركة سيو في الرياض
               </Link>
             </div>

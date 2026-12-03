@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -151,16 +152,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
-  metadataBase: new URL("https://marketing-beta-gold-30.vercel.app"),
-  alternates: {
-    canonical: "/en/jeddah-seo",
-    languages: {
-      "en-SA": "/en/jeddah-seo",
-      "ar-SA": "/jeddah-seo",
-      en: "/en/jeddah-seo",
-      ar: "/jeddah-seo",
-    },
-  },
+  metadataBase: new URL("https://www.uniquee-ws.com"),
+  alternates: pageAlternates("/seocompanyjeddah", "/en/seocompanyjeddah", "en"),
   robots: {
     index: true,
     follow: true,
@@ -177,7 +170,7 @@ export const metadata: Metadata = {
       "SEO Company in Jeddah | Dominate Google Page #1, Maps & AI Search | Unique",
     description:
       "Your strategic SEO partner in Jeddah and Makkah Province. Full-stack Technical SEO, Local 3-Pack Maps domination across Jeddah districts, and E-Commerce SEO for Salla, Zid & Shopify.",
-    url: "https://marketing-beta-gold-30.vercel.app/en/jeddah-seo",
+    url: "https://www.uniquee-ws.com/en/seocompanyjeddah",
     siteName: "Unique Agency",
     locale: "en_SA",
     type: "website",
@@ -934,10 +927,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://marketing-beta-gold-30.vercel.app/en/jeddah-seo#agency",
+    "@id": "https://www.uniquee-ws.com/en/seocompanyjeddah#agency",
     name: "Unique Digital Agency - SEO Company in Jeddah",
     alternateName: "Unique SEO Agency Jeddah & Makkah Province",
-    url: "https://marketing-beta-gold-30.vercel.app/en/jeddah-seo",
+    url: "https://www.uniquee-ws.com/en/seocompanyjeddah",
     telephone: "+201270506511",
     description:
       "Leading SEO Company in Jeddah specializing in Technical SEO, Google Maps Local Pack domination, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Jeddah and Makkah.",
@@ -968,7 +961,7 @@ const jsonLdSchemas = [
     provider: {
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       telephone: "+201270506511",
     },
     areaServed: {
@@ -1010,19 +1003,19 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://marketing-beta-gold-30.vercel.app/",
+        item: "https://www.uniquee-ws.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "SEO Company in Saudi Arabia",
-        item: "https://marketing-beta-gold-30.vercel.app/en/saudi-seo",
+        item: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "SEO Company in Jeddah",
-        item: "https://marketing-beta-gold-30.vercel.app/en/jeddah-seo",
+        item: "https://www.uniquee-ws.com/en/seocompanyjeddah",
       },
     ],
   },
@@ -1163,7 +1156,7 @@ export default function JeddahSeoEnglishPage() {
 
           <div className="flex items-center gap-2.5">
             <Link
-              href="/jeddah-seo"
+              href="/seocompanyjeddah"
               className="hidden rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-white/10 sm:inline-block"
             >
               العربية
@@ -1211,7 +1204,7 @@ export default function JeddahSeoEnglishPage() {
               Home
             </Link>
             <ChevronRight className="h-3.5 w-3.5 text-slate-600" />
-            <Link href="/en/saudi-seo" className="transition-colors hover:text-cyan-400">
+            <Link href="/en/SEOCompanySaudiArabia" className="transition-colors hover:text-cyan-400">
               SEO Company in Saudi Arabia
             </Link>
             <ChevronRight className="h-3.5 w-3.5 text-slate-600" />
@@ -2189,7 +2182,7 @@ export default function JeddahSeoEnglishPage() {
                 </a>
 
                 <Link
-                  href="/jeddah-seo"
+                  href="/seocompanyjeddah"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
                 >
                   <span>النسخة العربية (Arabic Jeddah SEO)</span>

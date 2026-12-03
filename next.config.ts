@@ -3,6 +3,22 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // Old short URLs that were used in canonical/hreflang tags but never existed as routes
+      ...[
+        ["riyadh-seo", "SEOcompanyinRiyadh"],
+        ["jeddah-seo", "seocompanyjeddah"],
+        ["saudi-seo", "SEOCompanySaudiArabia"],
+        ["uae-seo", "SEOCompanyUAE"],
+        ["seo-company-uae", "SEOCompanyUAE"],
+        ["uae-web-design", "WebsiteDesignCompanyUAE"],
+        ["egypt-seo", "SEOCompanyEgypt"],
+        ["egypt-web-design", "WebsiteDesignCompanyEgypt"],
+      ].flatMap(([from, to]) => [
+        { source: `/${from}`, destination: `/${to}`, permanent: true },
+        { source: `/en/${from}`, destination: `/en/${to}`, permanent: true },
+      ]),
+      { source: "/services/mobile-apps", destination: "/services/android", permanent: true },
+      { source: "/en/services/mobile-apps", destination: "/en/services/android", permanent: true },
       {
         source: '/blog/أفضل-شركة-سيو',
         destination: '/SEOCompanyEgypt',

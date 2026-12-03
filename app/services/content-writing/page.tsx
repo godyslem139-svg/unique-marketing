@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -150,14 +151,7 @@ export const metadata: Metadata = {
     "اسعار كتابة المحتوى التسويقي",
     "كتابة محتوى عربي وانجليزي",
   ],
-  alternates: {
-    canonical: "https://www.uniquee-ws.com/services/content-writing",
-    languages: {
-      ar: "https://www.uniquee-ws.com/services/content-writing",
-      en: "https://www.uniquee-ws.com/en/services/content-writing",
-      "x-default": "https://www.uniquee-ws.com/services/content-writing",
-    },
-  },
+  alternates: pageAlternates("/services/content-writing", "/en/services/content-writing", "ar"),
   openGraph: {
     title: "كتابة محتوى المواقع الإلكترونية والسوشيال ميديا — UNIQUE Digital Agency",
     description:

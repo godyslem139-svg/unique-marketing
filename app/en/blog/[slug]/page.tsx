@@ -4,6 +4,7 @@ import DynamicPageClient from '@/components/DynamicPageClient'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
+import { pageAlternates } from '@/lib/seo'
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -14,7 +15,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // فك تشفير الرابط لضمان قراءة الحروف العربية والرموز بشكل صحيح
   const rawSlug = decodeURIComponent(resolvedParams.slug);
   const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`;
-  const domain = "https://www.uniquee-ws.com";
 
   const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
 
@@ -24,9 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${title} | Unique Blog`,
     description: description,
-    alternates: {
-      canonical: `${domain}/en/blog/${rawSlug.replace('blog/', '')}`,
-    },
+    alternates: pageAlternates(`/blog/${rawSlug.replace("blog/", "")}`, `/en/blog/${rawSlug.replace("blog/", "")}`, "en"),
   };
 }
 

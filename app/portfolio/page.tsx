@@ -1,4 +1,12 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
+import { pageAlternates } from '@/lib/seo';
+
+export const metadata: Metadata = {
+  title: 'أعمالنا | معرض مشاريع تصميم المواقع والسيو | Unique',
+  description: 'تصفح أعمال وكالة Unique في تصميم المواقع وتحسين محركات البحث والتسويق الرقمي لعملاء في مصر والسعودية والإمارات.',
+  alternates: pageAlternates('/portfolio', '/en/portfolio', 'ar'),
+};
 
 export default function PortfolioPage() {
   const projects = [

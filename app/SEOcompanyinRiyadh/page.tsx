@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -155,14 +156,7 @@ export const metadata: Metadata = {
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
   metadataBase: new URL("https://www.uniquee-ws.com"),
-  alternates: {
-    canonical: "/riyadh-seo",
-    languages: {
-      "ar-SA": "/riyadh-seo",
-      "en-SA": "/en/riyadh-seo",
-      ar: "/riyadh-seo",
-    },
-  },
+  alternates: pageAlternates("/SEOcompanyinRiyadh", "/en/SEOcompanyinRiyadh", "ar"),
   robots: {
     index: true,
     follow: true,
@@ -179,7 +173,7 @@ export const metadata: Metadata = {
       "شركة سيو في الرياض | تصدر الصفحة الأولى في قوقل ونتائج AI Search | Unique",
     description:
       "شريكك الاستراتيجي في الرياض لتصدر نتائج البحث وخرائط جوجل ومضاعفة المبيعات. خدمات سيو تقني ومحتوى وباك لينك آمن للشركات، المصانع، العيادات، العقارات، ومتاجر سلة وزد وشوبيفاي في الرياض.",
-    url: "https://www.uniquee-ws.com/riyadh-seo",
+    url: "https://www.uniquee-ws.com/SEOcompanyinRiyadh",
     siteName: "Unique Agency",
     locale: "ar_SA",
     type: "website",
@@ -1012,10 +1006,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://www.uniquee-ws.com/riyadh-seo#agency",
+    "@id": "https://www.uniquee-ws.com/SEOcompanyinRiyadh#agency",
     name: "Unique Digital Agency - شركة سيو في الرياض",
     alternateName: "يونيك أفضل شركة تحسين محركات البحث SEO في الرياض",
-    url: "https://www.uniquee-ws.com/riyadh-seo",
+    url: "https://www.uniquee-ws.com/SEOcompanyinRiyadh",
     telephone: "+201270506511",
     description:
       "أفضل شركة سيو في الرياض متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، المصانع، العيادات، العقارات، ومتاجر سلة وزد وشوبيفاي في الرياض.",
@@ -1094,13 +1088,13 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 2,
         name: "شركة سيو في السعودية",
-        item: "https://www.uniquee-ws.com/saudi-seo",
+        item: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "شركة سيو في الرياض",
-        item: "https://www.uniquee-ws.com/riyadh-seo",
+        item: "https://www.uniquee-ws.com/SEOcompanyinRiyadh",
       },
     ],
   },
@@ -1287,7 +1281,7 @@ export default function RiyadhSeoPage() {
               الرئيسية
             </Link>
             <ChevronLeft className="h-3.5 w-3.5 text-slate-600" />
-            <Link href="/saudi-seo" className="transition-colors hover:text-cyan-400">
+            <Link href="/SEOCompanySaudiArabia" className="transition-colors hover:text-cyan-400">
               شركة سيو في السعودية
             </Link>
             <ChevronLeft className="h-3.5 w-3.5 text-slate-600" />
@@ -2364,7 +2358,7 @@ export default function RiyadhSeoPage() {
                 </a>
 
                 <Link
-                  href="/saudi-seo"
+                  href="/SEOCompanySaudiArabia"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
                 >
                   <span>شركة سيو في السعودية (الصفحة الرئيسية)</span>

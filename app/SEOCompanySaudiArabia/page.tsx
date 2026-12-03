@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
 // 0. BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL LIBRARY NEEDED)
@@ -166,14 +167,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
   publisher: "UNIQUE",
-  metadataBase: new URL("https://marketing-beta-gold-30.vercel.app"),
-  alternates: {
-    canonical: "/saudi-seo",
-    languages: {
-      "ar-SA": "/saudi-seo",
-      ar: "/saudi-seo",
-    },
-  },
+  metadataBase: new URL("https://www.uniquee-ws.com"),
+  alternates: pageAlternates("/SEOCompanySaudiArabia", "/en/SEOCompanySaudiArabia", "ar"),
   robots: {
     index: true,
     follow: true,
@@ -190,7 +185,7 @@ export const metadata: Metadata = {
       "شركة سيو في السعودية | تصدر الصفحة الأولى في جوجل وضاعف مبيعاتك | Unique",
     description:
       "شريكك الاستراتيجي لتصدر نتائج بحث جوجل في الرياض وجدة والدمام وكافة مدن المملكة. خدمات سيو متكاملة للشركات ومتاجر سلة وزد وشوبيفاي ومواقع ووردبريس و Next.js.",
-    url: "https://marketing-beta-gold-30.vercel.app/saudi-seo",
+    url: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
     siteName: "Unique Agency",
     locale: "ar_SA",
     type: "website",
@@ -877,10 +872,10 @@ const jsonLdSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "@id": "https://marketing-beta-gold-30.vercel.app/saudi-seo#agency",
+    "@id": "https://www.uniquee-ws.com/SEOCompanySaudiArabia#agency",
     name: "Unique Digital Agency - شركة سيو في السعودية",
     alternateName: "يونيك أفضل شركة تحسين محركات البحث SEO في السعودية والرياض وجدة",
-    url: "https://marketing-beta-gold-30.vercel.app/saudi-seo",
+    url: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
     telephone: "+201270506511",
     description:
       "أفضل شركة سيو في السعودية متخصصة في تحسين محركات البحث SEO للشركات والمتاجر الإلكترونية (سلة، زد، شوبيفاي، ووردبريس، Next.js) في الرياض وجدة والدمام وكافة مدن المملكة.",
@@ -919,7 +914,7 @@ const jsonLdSchemas = [
     provider: {
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
-      url: "https://marketing-beta-gold-30.vercel.app",
+      url: "https://www.uniquee-ws.com",
       telephone: "+201270506511",
     },
     areaServed: {
@@ -961,13 +956,13 @@ const jsonLdSchemas = [
         "@type": "ListItem",
         position: 1,
         name: "الرئيسية",
-        item: "https://marketing-beta-gold-30.vercel.app/",
+        item: "https://www.uniquee-ws.com/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "شركة سيو في السعودية",
-        item: "https://marketing-beta-gold-30.vercel.app/saudi-seo",
+        item: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
       },
     ],
   },
@@ -2066,7 +2061,7 @@ export default function SaudiSeoPage() {
                 </a>
 
                 <Link
-                  href="/uae-web-design"
+                  href="/WebsiteDesignCompanyUAE"
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-white/10"
                 >
                   <span>خدمات تصميم المواقع والمتاجر</span>
