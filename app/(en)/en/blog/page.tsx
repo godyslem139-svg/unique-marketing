@@ -7,6 +7,9 @@ import Link from 'next/link'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { pageAlternates } from "@/lib/seo";
 
+// ISR: served from the edge cache; new posts show up within 10 minutes.
+export const revalidate = 600
+
 export const metadata: Metadata = {
   title: "SEO Blog & Expert Articles | Unique",
   description: "Browse the latest articles and expert tips on SEO, web design, and digital marketing to grow your business.",

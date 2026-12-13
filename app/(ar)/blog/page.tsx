@@ -7,9 +7,8 @@ import Link from 'next/link'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { pageAlternates } from "@/lib/seo";
 
-// 1. إجبار Next.js على تحديث الصفحة وقتياً وعدم تخزينها كصفحة قديمة
-export const dynamic = 'force-dynamic'
-export const revalidate = 0
+// ISR: served from the edge cache; new posts show up within 10 minutes.
+export const revalidate = 600
 
 export const metadata: Metadata = {
   title: "المدونة ومقالات الخبراء في تحسين محركات البحث | Unique",
@@ -32,10 +31,10 @@ const BLOG_INDEX_QUERY = defineQuery(`
 `)
 
 export default async function BlogIndexPage() {
-  // 3. تعطيل الـ CDN والـ Cache أثناء الجلب لقراءة البيانات الحية من Sanity فوراً
+  // Fresh (non-CDN) data at each 10-minute revalidation, so new posts are never missed
   const posts = await client
     .withConfig({ useCdn: false })
-    .fetch(BLOG_INDEX_QUERY, {}, { cache: 'no-store' })
+    .fetch(BLOG_INDEX_QUERY)
     .catch(() => [])
 
   return (

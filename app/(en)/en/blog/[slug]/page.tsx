@@ -5,6 +5,11 @@ import type { Metadata } from 'next'
 import { fitTitle, pageAlternates } from '@/lib/seo'
 import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd } from '@/lib/blog'
 import { metadataOverride } from '@/lib/metadata-overrides'
+import { blogStaticParams } from '@/lib/static-params'
+
+// ISR: prerendered at build, served from the edge cache, refreshed at most every 10 minutes.
+export const revalidate = 600
+export const generateStaticParams = blogStaticParams
 
 type Props = {
   params: Promise<{ slug: string }>;

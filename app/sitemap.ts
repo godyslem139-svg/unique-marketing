@@ -9,6 +9,9 @@ const client = createClient({
   useCdn: true,
 });
 
+// Refresh every 10 minutes so new Sanity posts appear without a redeploy.
+export const revalidate = 600;
+
 // Google ignores priority/changefreq, and a build-time lastmod on every URL
 // teaches it to distrust lastmod, so pages only carry lastmod when it is a
 // real edit date (blog posts from Sanity).
