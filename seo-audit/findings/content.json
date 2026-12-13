@@ -1,0 +1,29 @@
+{
+ "content_quality_score": 52,
+ "eeat": {"experience": 40, "expertise": 45, "authoritativeness": 38, "trustworthiness": 58, "weighted": 46, "note": "internal model, not Google weights"},
+ "ai_citation_readiness": 55,
+ "content_quality_py": {"sample": "SEOCompanyCairo (AR)", "filler_score": 0, "ai_pattern_score": 0, "information_density": 0.124, "repetition_score": 4, "overall_quality": 75, "flags": ["low-density"], "coverage": "non_latin_alphabetic; phrase lists English-only, advisory only"},
+ "metadata_template_py": {"pages_checked": 92, "templated_count": 0, "site_risk": "low", "shared_cta_phrases": {}, "flag_counts": {"brand-suffix-in-description": 7}, "caveat": "script does not catch exact-duplicate descriptions; manual check found 37 pages sharing 3 descriptions"},
+ "location_uniqueness": {"gate": "60% unique", "method": "5-gram shingles after masking city names, each page vs union of its template siblings", "SEOCompany_thin_5": "97-99% unique", "WebsiteDesign_8": "91-97% unique", "verdict": "PASS on lexical uniqueness; FAIL on substance (generic claims, minimal local evidence, 450-1300 words vs 4000-5400 on flagship pages)", "unique_ar_only_checked": true},
+ "findings": [
+  {"id":"C1","severity":"high","area":"metadata","finding":"37 pages share 3 descriptions: 13 EN city pages carry the Arabic SEO-agency description 'شركة سيو متخصصة...' (including EN web design pages), 12 AR + 12 EN blog posts share one generic description each","fix":"Unique descriptions; see metadata-rows.csv"},
+  {"id":"C2","severity":"high","area":"language","finding":"EN pages contain Arabic: 13 meta descriptions, en/WebsiteDesignCompanyKuwait H1 in Arabic, en/blog/seo-agency-services H1 in Arabic","fix":"Translate/localize"},
+  {"id":"C3","severity":"high","area":"thin","finding":"Contact (62/65 words), media (35/38), portfolio (166/160) are thin; portfolio has no named client, case study or result","fix":"Add case studies with named clients/metrics, testimonials, contact form details, office hours, map; media needs transcripts/captions"},
+  {"id":"C4","severity":"high","area":"eeat","finding":"No named author, bio, credentials or dates on any blog post; no Article/BlogPosting or Person schema; author meta = 'UNIQUE Digital Agency'; About page has no team names/photos; claims (15+ years since 2011, 850+ projects, 99% satisfaction, 1,200 keywords) unsourced","fix":"Named expert authors with bios, datePublished/dateModified, reviewer, verifiable case studies"},
+  {"id":"C5","severity":"high","area":"fact_consistency","finding":"Stats conflict: About says 99% satisfaction and 850+ projects; /SEOCompanyCairo says 98% satisfaction and +150 first-page sites, +300% traffic (unsourced); home/about 'Egypt-Gulf' vs per-city identical claims","fix":"Single source of truth for claims; cite evidence"},
+  {"id":"C6","severity":"medium","area":"location","finding":"~24 templated city pages (450-1300 words) are lexically unique but generic: same section skeleton, emoji bullets, no local case studies, addresses, client names or market data; 14 inlinks each (footer only). Flagship pages (Egypt/UAE/KSA/Riyadh/Jeddah) 4000-5500 words create a quality cliff. Quality gate: 30+ location pages WARNING","fix":"Consolidate weak Cairo/Alexandria/Dubai/Sharjah/Kuwait pages or add 800+ words local proof each; do not add more city pages"},
+  {"id":"C7","severity":"medium","area":"headings","finding":"Templated city pages have 2-5 H1s (SEOCompanySharjah 5, WD Sharjah 5, WD Cairo/Dubai/Kuwait 4); blog seo-company, keyword-research-claude-semrush-guide and CSS design post have 0 H1 (AR+EN); en/blog/seo-agency-services H1 in wrong language","fix":"Exactly one H1 per page"},
+  {"id":"C8","severity":"medium","area":"title","finding":"/WebsiteDesignCompanySaudiArabia title is 163 chars and identical to its meta description; 13 SEO/WD AR city titles share suffix 'تصدر نتائج بحث جوجل وزيادة المبيعات'; EN WD city titles 66-74 chars (truncated); en/blog/is-seo-right title 94 chars; Arabic titles on blogs with 'Unique' suffix inconsistent","fix":"Rewrite, keep <=60 chars"},
+  {"id":"C9","severity":"medium","area":"blog","finding":"12 posts per language, 925-3800 words, but 'seo-agency-services' (942) and 'what-seo' (1072) are short for head terms; blog inlinks 1-6 (near-orphans), a CSS tutorial and Claude/Semrush guide are off-topic for service-buying intent; topical overlap/cannibalisation among seo-company, trusted-seo-company, seo-agency-services, how-agency-works","fix":"Merge overlapping posts, add internal links from service/city pages, add first-hand data"},
+  {"id":"C10","severity":"medium","area":"404","finding":"/en/WebsiteDesignCompanyUAE returns 404 (14 inlinks) while AR counterpart exists","fix":"Restore or 301"},
+  {"id":"C11","severity":"low","area":"ai_citation","finding":"Strong: FAQ sections, question headings, answer-first lists, service pages 1800-2300 words. Weak: no dated/sourced statistics, no named entities/authors, no llms.txt evaluated here, claims unattributed","fix":"Add citations, definitions, dated stats, author entities"},
+  {"id":"C12","severity":"info","area":"schema","finding":"FAQPage on many pages: rich results retired May 2026; keep only for content value"},
+  {"id":"C13","severity":"info","area":"service_pages","finding":"Services pages (1800-2300 words) meet the 800-word floor; pricing pages (934-959 words) fine; homepage 4994 words"}
+ ],
+ "fact_contradictions": [
+  {"claim":"client satisfaction","values":["99% (/about)","98% (/SEOCompanyCairo)"]},
+  {"claim":"results volume","values":["850+ projects, 1,200 keywords in top (/about)","+150 sites on page 1 (/SEOCompanyCairo)"]}
+ ],
+ "metadata_rows_file": "findings/metadata-rows.csv",
+ "metadata_rows_count": 20
+}

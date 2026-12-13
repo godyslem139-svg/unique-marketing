@@ -1,0 +1,16 @@
+{
+ "category":"Schema / Structured Data","score":52,
+ "pages_checked":["/","/SEOCompanyEgypt","/SEOCompanyCairo","/services/seo","/blog/seo-pricing","/en/blog/seo-pricing"],
+ "detected":{"sitewide":["Organization","WebSite","ProfessionalService"],"page_level":["ProfessionalService(dup, no @id)","Service","FAQPage","BreadcrumbList"],"blog_article_in_dom":false},
+ "findings":[
+  {"severity":"critical","issue":"Logo/image https://www.uniquee-ws.com/logo.png returns 404 (live asset /logo.webp)"},
+  {"severity":"critical","issue":"No Article/BlogPosting in DOM on blog posts; Article JSON-LD exists only in RSC payload string with staging domain marketing-beta-gold-30.vercel.app (canonical, author url, @id)"},
+  {"severity":"high","issue":"Duplicate/unlinked entities: second ProfessionalService on Egypt page, bare Organization provider on Service"},
+  {"severity":"high","issue":"Organization has no sameAs despite social links"},
+  {"severity":"medium","issue":"Templated location pages lack BreadcrumbList/Service; geo generic Cairo; personal Gmail in schema; unverifiable priceRange"},
+  {"severity":"medium","issue":"Identical full entity graph repeated on all ~87 pages"},
+  {"severity":"info","issue":"FAQPage present on location/service pages; no Google rich result since 2026-05-07"}
+ ],
+ "unconfirmed_facts":["Final logo file","LinkedIn company page URL","Business email","Real geo coordinates for Nasr City","Full street address","priceRange","Current Offer prices (USD 250/450/850; EGP 7500/14500/26000)","Blog author Person and credentials","Article images","Real dateModified","Role of second WhatsApp number +201273327311"],
+ "fixes":["fixes/01-organization-schema.jsonld","fixes/02-page-schema.jsonld","fixes/02-page-schema-NOTES.md"]
+}

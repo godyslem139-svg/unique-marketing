@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.uniquee-ws.com/services/seo#service",
+      "name": "خدمة تحسين محركات البحث (SEO & GEO)",
+      "serviceType": "Search Engine Optimization (SEO) & Generative Engine Optimization (GEO)",
+      "url": "https://www.uniquee-ws.com/services/seo",
+      "provider": { "@id": "https://www.uniquee-ws.com/#organization" },
+      "areaServed": [
+        { "@type": "Country", "name": "Egypt" },
+        { "@type": "Country", "name": "Saudi Arabia" },
+        { "@type": "Country", "name": "United Arab Emirates" },
+        { "@type": "Country", "name": "Kuwait" }
+      ],
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.uniquee-ws.com/services/seo#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://www.uniquee-ws.com/" },
+        { "@type": "ListItem", "position": 2, "name": "تحسين محركات البحث", "item": "https://www.uniquee-ws.com/services/seo" }
+      ]
+    }
+  ]
+}

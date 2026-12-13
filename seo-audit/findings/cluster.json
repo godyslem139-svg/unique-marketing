@@ -1,0 +1,661 @@
+{
+ "data_source": "unmeasured_discovery + 8 WebSearch queries; PAA boxes not visible so questions are label inferred_question / question-mining fallback",
+ "keyword_opportunities": [
+  {
+   "keyword": "شركة سيو في مصر",
+   "cluster": "SEO agency - Egypt",
+   "intent": "commercial",
+   "est_difficulty": "High (Clutch ~148 Egypt listings, directories, agencies)",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "directories, local pack likely, Clutch/LinkedIn",
+   "recommended_action": "Differentiate /SEOCompanyEgypt with proof (cases, pricing ranges); fix single H1/title",
+   "target_url": "https://www.uniquee-ws.com/SEOCompanyEgypt"
+  },
+  {
+   "keyword": "شركة سيو في القاهرة",
+   "cluster": "SEO agency - Egypt",
+   "intent": "commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "local pack likely",
+   "recommended_action": "Rewrite templated Cairo page to 60%+ unique content (districts, Nasr City office, cases)",
+   "target_url": "https://www.uniquee-ws.com/SEOCompanyCairo"
+  },
+  {
+   "keyword": "شركة سيو في الإسكندرية",
+   "cluster": "SEO agency - Egypt",
+   "intent": "commercial",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "local intent, fewer strong agencies expected",
+   "recommended_action": "Expand Alexandria page with local proof; interlink from Egypt hub",
+   "target_url": "https://www.uniquee-ws.com/SEOCompanyAlexandria"
+  },
+  {
+   "keyword": "أفضل شركة تحسين محركات البحث في السعودية",
+   "cluster": "SEO agency - KSA",
+   "intent": "commercial",
+   "est_difficulty": "High (self-promo listicles + SEO Sherpa, Mtsdr etc.)",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "listicles, agency pages",
+   "recommended_action": "Strengthen KSA/Riyadh/Jeddah pages with Saudi cases, Arabic reviews; one primary page per city",
+   "target_url": "https://www.uniquee-ws.com/SEOCompanySaudiArabia"
+  },
+  {
+   "keyword": "شركة سيو في الرياض",
+   "cluster": "SEO agency - KSA",
+   "intent": "commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "local pack",
+   "recommended_action": "Keep rich page; add case study and internal links from KSA hub",
+   "target_url": "https://www.uniquee-ws.com/SEOcompanyinRiyadh"
+  },
+  {
+   "keyword": "شركة سيو في جدة",
+   "cluster": "SEO agency - KSA",
+   "intent": "commercial",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "local pack",
+   "recommended_action": "Standardise URL casing (/seocompanyjeddah); add case/proof",
+   "target_url": "https://www.uniquee-ws.com/seocompanyjeddah"
+  },
+  {
+   "keyword": "SEO company Dubai",
+   "cluster": "SEO agency - UAE",
+   "intent": "commercial",
+   "est_difficulty": "Very high (Clutch 20+ pages of Dubai agencies)",
+   "opportunity": "Low",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "Clutch directories dominate",
+   "recommended_action": "Do not chase head term; target Arabic + niche (Arabic SEO Dubai) instead; deepen Dubai page",
+   "target_url": "https://www.uniquee-ws.com/en/SEOCompanyDubai"
+  },
+  {
+   "keyword": "شركة سيو في الكويت",
+   "cluster": "SEO agency - Kuwait",
+   "intent": "commercial",
+   "est_difficulty": "Medium (unverified)",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "unverified",
+   "recommended_action": "Deepen thin Kuwait page; add Kuwait-specific FAQs/cases",
+   "target_url": "https://www.uniquee-ws.com/SEOCompanyKuwait"
+  },
+  {
+   "keyword": "شركة تصميم مواقع في القاهرة",
+   "cluster": "Web design",
+   "intent": "commercial",
+   "est_difficulty": "High (Yellow Pages, Clutch, Alex Up, Holool)",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "directories, Yellow Pages",
+   "recommended_action": "Rewrite templated page; add portfolio proof and pricing ranges",
+   "target_url": "https://www.uniquee-ws.com/WebsiteDesignCompanyCairo"
+  },
+  {
+   "keyword": "شركة تصميم مواقع في السعودية",
+   "cluster": "Web design",
+   "intent": "commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "agency pages",
+   "recommended_action": "Fix 163-char title; differentiate from Riyadh/Jeddah pages",
+   "target_url": "https://www.uniquee-ws.com/WebsiteDesignCompanySaudiArabia"
+  },
+  {
+   "keyword": "Web design company UAE",
+   "cluster": "Web design",
+   "intent": "commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "directories",
+   "recommended_action": "Fix 404 /en/WebsiteDesignCompanyUAE first (14 inlinks)",
+   "target_url": "https://www.uniquee-ws.com/en/WebsiteDesignCompanyUAE"
+  },
+  {
+   "keyword": "تصميم متجر إلكتروني (سلة / زد / ووردبريس)",
+   "cluster": "E-commerce",
+   "intent": "commercial/transactional",
+   "est_difficulty": "Medium-high (Khamsat freelancer pages dominate)",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "marketplace pages",
+   "recommended_action": "Create Gulf e-commerce service page + comparison post (Salla vs Zid vs WooCommerce)",
+   "target_url": "NEW /services/ecommerce or blog"
+  },
+  {
+   "keyword": "أسعار خدمات السيو / كم تكلفة السيو",
+   "cluster": "SEO pricing",
+   "intent": "commercial investigation",
+   "est_difficulty": "Medium (results mostly foreign USD pages; no Egyptian EGP rates seen)",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "articles; vendor pricing pages",
+   "recommended_action": "Add EGP/SAR/AED ranges and package table to pricing post; keep primary target",
+   "target_url": "https://www.uniquee-ws.com/blog/seo-pricing"
+  },
+  {
+   "keyword": "ما هو السيو SEO",
+   "cluster": "SEO basics",
+   "intent": "informational",
+   "est_difficulty": "Very high (generic head term)",
+   "opportunity": "Low",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "featured snippet/AI Overview likely",
+   "recommended_action": "Keep as basics spoke; add definitions + internal links; do not target head term alone",
+   "target_url": "https://www.uniquee-ws.com/blog/what-seo"
+  },
+  {
+   "keyword": "كيف تختار شركة سيو موثوقة",
+   "cluster": "Choosing agency",
+   "intent": "commercial investigation",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "articles, PAA likely",
+   "recommended_action": "Make pillar-quality; add H1/meta; link to city pages",
+   "target_url": "https://www.uniquee-ws.com/blog/trusted-seo-company"
+  },
+  {
+   "keyword": "أسئلة تسأل لشركة السيو قبل التعاقد",
+   "cluster": "Choosing agency",
+   "intent": "commercial investigation",
+   "est_difficulty": "Low-medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "list articles",
+   "recommended_action": "Unique meta; link to trusted-seo-company and contact",
+   "target_url": "https://www.uniquee-ws.com/blog/questions-to-ask-seo-agency"
+  },
+  {
+   "keyword": "السيو أم الإعلانات المدفوعة (SEO vs PPC)",
+   "cluster": "SEO vs paid",
+   "intent": "commercial investigation",
+   "est_difficulty": "Medium-high (global content dominates in English; Arabic thinner)",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "articles, snippets",
+   "recommended_action": "Expand is-seo-right post or create dedicated Arabic SEO-vs-Ads post with timelines",
+   "target_url": "https://www.uniquee-ws.com/blog/is-seo-right-for-your-business"
+  },
+  {
+   "keyword": "تحسين الظهور في ذكاء اصطناعي GEO / AEO بالعربي",
+   "cluster": "AI search",
+   "intent": "informational/commercial",
+   "est_difficulty": "Medium (Gulf agencies like RankRush, Webtonic, Arab SEO active; Arabic content scarce)",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "agency blogs, AI Overviews",
+   "recommended_action": "New pillar post + service page; the site already mentions 'ai search' (9 pages)",
+   "target_url": "NEW /blog/geo-aeo-arabic-guide"
+  },
+  {
+   "keyword": "بحث الكلمات المفتاحية بالعربي",
+   "cluster": "SEO basics",
+   "intent": "informational",
+   "est_difficulty": "Medium",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "tutorials",
+   "recommended_action": "Fix missing H1; link from what-seo and services/seo",
+   "target_url": "https://www.uniquee-ws.com/blog/keyword-research-claude-semrush-guide"
+  },
+  {
+   "keyword": "تصميم موقع باستخدام CSS",
+   "cluster": "Web design (off-core)",
+   "intent": "informational",
+   "est_difficulty": "High (tutorial sites)",
+   "opportunity": "Low",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "tutorials, W3Schools-type",
+   "recommended_action": "Low fit with agency intent; keep but link to web-design service or consolidate",
+   "target_url": "https://www.uniquee-ws.com/blog/%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D9%84%D8%BA%D8%A9-css"
+  },
+  {
+   "keyword": "SEO agency services what does an SEO company do",
+   "cluster": "SEO agency (EN)",
+   "intent": "informational/commercial",
+   "est_difficulty": "Medium",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "articles",
+   "recommended_action": "Expand thin post (925 words) and de-duplicate from seo-company",
+   "target_url": "https://www.uniquee-ws.com/en/blog/seo-agency-services"
+  },
+  {
+   "keyword": "SEO company vs freelancer",
+   "cluster": "Choosing agency (EN)",
+   "intent": "commercial investigation",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "articles",
+   "recommended_action": "Add comparison table; link into hub",
+   "target_url": "https://www.uniquee-ws.com/en/blog/seo-company-vs-freelancer"
+  },
+  {
+   "keyword": "SEO company in Egypt",
+   "cluster": "SEO agency - Egypt (EN)",
+   "intent": "commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "Clutch, directories",
+   "recommended_action": "Create/strengthen EN Egypt page parity (AR SEOCompanyEgypt exists; EN appears limited)",
+   "target_url": "https://www.uniquee-ws.com/en/SEOCompanyEgypt"
+  },
+  {
+   "keyword": "باك لينك / بناء الروابط شركة",
+   "cluster": "Backlinks",
+   "intent": "commercial",
+   "est_difficulty": "Medium-high",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking-verified (no GSC)",
+   "serp_features": "service pages",
+   "recommended_action": "No dedicated content seen in blog; build service explainer",
+   "target_url": "NEW /services/backlinks or blog"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "كم تكلفة خدمات السيو في مصر والخليج؟",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial (blog/seo-pricing; no EGP/SAR/AED check)",
+   "target_url": "https://www.uniquee-ws.com/blog/seo-pricing",
+   "serp_format": "table + short answer"
+  },
+  {
+   "question": "كم يستغرق ظهور نتائج السيو؟",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial",
+   "target_url": "/blog/is-seo-right-for-your-business",
+   "serp_format": "paragraph snippet (SERP: 6-18 months typical per vendor sources)"
+  },
+  {
+   "question": "ما الفرق بين السيو والإعلانات المدفوعة؟",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial",
+   "target_url": "https://www.uniquee-ws.com/blog/is-seo-right-for-your-business",
+   "serp_format": "comparison table"
+  },
+  {
+   "question": "كيف أختار شركة سيو موثوقة؟",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "decision",
+   "answered_on_site": "yes",
+   "target_url": "https://www.uniquee-ws.com/blog/trusted-seo-company",
+   "serp_format": "numbered list"
+  },
+  {
+   "question": "هل أحتاج شركة سيو أم مستقل؟",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "yes",
+   "target_url": "https://www.uniquee-ws.com/blog/seo-company-vs-freelancer",
+   "serp_format": "comparison table"
+  },
+  {
+   "question": "ما هو السيو وكيف يعمل؟",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "yes",
+   "target_url": "https://www.uniquee-ws.com/blog/what-seo",
+   "serp_format": "definition snippet"
+  },
+  {
+   "question": "كيف أظهر في إجابات ChatGPT وAI Overviews؟",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "no",
+   "target_url": "NEW GEO/AEO guide",
+   "serp_format": "step list"
+  },
+  {
+   "question": "ما الفرق بين SEO وGEO وAEO؟",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "no",
+   "target_url": "NEW GEO/AEO guide",
+   "serp_format": "definition + table"
+  },
+  {
+   "question": "كم تكلفة تصميم متجر إلكتروني؟",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "NEW e-commerce page",
+   "serp_format": "price table"
+  },
+  {
+   "question": "سلة أم زد أم ووردبريس لمتجري؟",
+   "source_type": "autocomplete_or_forum",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "NEW comparison post",
+   "serp_format": "comparison table (Khamsat service listings seen as demand signal only)"
+  },
+  {
+   "question": "كيف أعرف أن شركة السيو تنفذ ما وعدت به؟ (أخطاء التعاقد)",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "decision",
+   "answered_on_site": "yes",
+   "target_url": "https://www.uniquee-ws.com/blog/common-mistakes-hiring-seo-agency",
+   "serp_format": "list"
+  },
+  {
+   "question": "كيف يتم بحث الكلمات المفتاحية للمواقع العربية؟",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "yes",
+   "target_url": "https://www.uniquee-ws.com/blog/keyword-research-claude-semrush-guide",
+   "serp_format": "step list"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "Organic results seen on WebSearch for 'أفضل شركة تحسين محركات البحث في السعودية', 'شركة سيو في مصر', 'شركة تصميم مواقع في القاهرة' and GEO/AEO queries; observations come from search snippets only (competitor pages not fetched, so depth/schema not verified).",
+  "competitors": [
+   {
+    "name": "SEO Sherpa (seosherpa.com)",
+    "markets": "KSA/Gulf",
+    "observed": [
+     "Dedicated Arabic KSA services page (/sa-ar/services-ksa/)",
+     "Dedicated Arabic pricing page (/ar/pricing/), custom quotes only",
+     "Dedicated GEO service page (/geo/)",
+     "Content on SEO vs paid timelines",
+     "Claims '12+ years' and large revenue figures (unverified self-claims)"
+    ]
+   },
+   {
+    "name": "Holool2030 (holool2030.com)",
+    "markets": "Egypt/Gulf",
+    "observed": [
+     "Arabic industry-vertical SEO content (shipping, industrial) with 2026-2027 dating",
+     "Dedicated page 'corporate website design Egypt and Gulf'",
+     "Tag/taxonomy pages ranking for vertical keywords"
+    ]
+   },
+   {
+    "name": "RankRush KSA (rankrushksa.com)",
+    "markets": "KSA",
+    "observed": [
+     "Dedicated GEO service page and 'AEO vs GEO in Saudi' blog",
+     "Arabic entity content, schema, citation-building positioning"
+    ]
+   }
+  ],
+  "comparison_dimensions": {
+   "landing_pages": "Competitors: service x market x language pages; uniquee-ws: strong city page set (~40) but about half templated",
+   "depth": "Competitors: vertical/industry pages; uniquee-ws: no industry pages (real estate, clinics, e-commerce, shipping)",
+   "pricing_clarity": "SEO Sherpa has a pricing page (no figures); uniquee-ws has a pricing blog post only, with no local-currency ranges verified",
+   "ai_search_gap": "Competitors have GEO/AEO pages; uniquee-ws has no dedicated GEO/AEO offer (mentions 'ai search' on 9 pages)",
+   "proof": "Competitors cite Clutch/TechBehemoths reviews; uniquee-ws /portfolio is 166 words, /media 35 words",
+   "tools_assets": "No calculators, audit tool or lead magnet seen on uniquee-ws"
+  }
+ },
+ "content_gaps": [
+  {
+   "topic": "GEO/AEO (AI search visibility) in Arabic",
+   "gap_type": "competitor/format gap",
+   "funnel_stage": "awareness-consideration",
+   "why_it_matters": "Competitors already sell it; Arabic LLM citation is a differentiator",
+   "recommended_format": "pillar guide + service page",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Industry SEO verticals (real estate, clinics, e-commerce, shipping)",
+   "gap_type": "topic gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Holool-style vertical pages capture high-intent long tails",
+   "recommended_format": "service-vertical landing pages",
+   "priority": "High",
+   "effort": "High"
+  },
+  {
+   "topic": "Local-currency SEO pricing (EGP/SAR/AED) and packages",
+   "gap_type": "commercial gap",
+   "funnel_stage": "consideration-decision",
+   "why_it_matters": "No Egyptian EGP rates surfaced in search; pricing intent is high",
+   "recommended_format": "expanded pricing page + table",
+   "priority": "High",
+   "effort": "Low"
+  },
+  {
+   "topic": "Case studies and portfolio proof",
+   "gap_type": "trust/E-E-A-T gap",
+   "funnel_stage": "decision",
+   "why_it_matters": "/portfolio is 166 words; competitors cite reviews",
+   "recommended_format": "3-5 case studies with metrics",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "E-commerce store design (Salla/Zid/WooCommerce) for Gulf",
+   "gap_type": "topic gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Service offered but no content; Khamsat freelancers dominate",
+   "recommended_format": "service page + comparison post",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Backlinks / link building explainer",
+   "gap_type": "service-content gap",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Service offered but no blog coverage",
+   "recommended_format": "guide + service page",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Technical/local SEO for Arabic (RTL, hreflang, Google Business Profile)",
+   "gap_type": "topic gap",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Authoritative niche content for agency expertise",
+   "recommended_format": "guides",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "SEO vs paid ads decision content (AR)",
+   "gap_type": "comparison gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Common question; existing post only partially covers",
+   "recommended_format": "dedicated post",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Web design cluster content (WordPress vs Next.js, cost, timeline)",
+   "gap_type": "topic gap",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Only one off-core CSS tutorial supports web design pages",
+   "recommended_format": "3 posts",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Unique meta descriptions/H1 on all 24 posts",
+   "gap_type": "on-page",
+   "funnel_stage": "all",
+   "why_it_matters": "All posts share one generic description; 2 posts have no H1",
+   "recommended_format": "fix templates",
+   "priority": "High",
+   "effort": "Low"
+  }
+ ],
+ "hub_and_spoke": {
+  "note": "Both AR (/blog/<slug>) and EN (/en/blog/<slug>) mirrors share structure; link within language and cross-link via hreflang/language switcher.",
+  "clusters": [
+   {
+    "name": "A. Choosing an SEO agency",
+    "pillar": "/blog/trusted-seo-company",
+    "pillar_target_kw": "كيف تختار شركة سيو موثوقة",
+    "spokes": [
+     "questions-to-ask-seo-agency",
+     "common-mistakes-hiring-seo-agency",
+     "seo-company-vs-freelancer",
+     "seo-pricing"
+    ],
+    "money_pages": [
+     "/services/seo",
+     "/SEOCompanyEgypt",
+     "/SEOCompanySaudiArabia"
+    ]
+   },
+   {
+    "name": "B. SEO fundamentals and process",
+    "pillar": "/blog/what-seo",
+    "pillar_target_kw": "ما هو السيو",
+    "spokes": [
+     "how-an-seo-agency-works-stages-from-audit-to-ranking",
+     "seo-agency-services",
+     "keyword-research-claude-semrush-guide",
+     "is-seo-right-for-your-business"
+    ],
+    "money_pages": [
+     "/services/seo"
+    ]
+   },
+   {
+    "name": "C. Web design (new)",
+    "pillar": "NEW /blog/website-design-cost-guide",
+    "spokes": [
+     "css post (re-link)",
+     "WordPress vs Next.js (new)",
+     "Salla vs Zid vs WooCommerce (new)"
+    ],
+    "money_pages": [
+     "/WebsiteDesignCompany* pages"
+    ]
+   },
+   {
+    "name": "D. AI search (new)",
+    "pillar": "NEW /blog/geo-aeo-arabic-guide",
+    "spokes": [
+     "AEO vs GEO vs SEO (new)",
+     "Arabic schema/entity guide (new)"
+    ],
+    "money_pages": [
+     "/services/seo"
+    ]
+   }
+  ],
+  "mandatory_links": "Every spoke links to its pillar and the pillar links to each spoke (bidirectional). Posts currently have 1-6 inlinks; target at least 3 contextual inlinks per spoke plus pillar. how-an-seo-agency-works (1 inlink AR/EN), seo-agency-services EN (1), seo-pricing EN (1), CSS EN (1) are the weakest.",
+  "recommended_links": "Spoke to spoke within cluster A (questions-to-ask <-> common-mistakes <-> vs-freelancer); B (what-seo -> how-agency-works -> keyword-research).",
+  "cross_cluster": "Pricing -> trusted-seo-company; is-seo-right -> seo-pricing; each blog post -> relevant city money page (Egypt/KSA/UAE) via a 'work with us' module; city pages -> pillar A and pricing post.",
+  "cannibalization": [
+   "/blog/seo-company ('أفضل شركة سيو') overlaps /blog/trusted-seo-company, /SEOCompanyEgypt and homepage on 'شركة سيو'/'best SEO company': re-scope seo-company to a roundup of regional options or merge (301) into trusted-seo-company.",
+   "/blog/seo-agency-services (942 words) overlaps /services/seo and seo-company: expand with service-by-service detail or consolidate into /services/seo.",
+   "City pages SEOCompanyCairo/Egypt/Alexandria: differentiate on location-specific signals to avoid near-duplicate templates (discovery found 'seo company' on 18 pages incl. 9 city pages + 8 blog posts).",
+   "Note: overlap judgments are on-site/title-based; the SERP-overlap matrix was not run in Audit Mode."
+  ],
+  "limitations": "No GSC, no measured volume/difficulty. Difficulty and opportunity are qualitative, based on a few SERP snippets. Claims about competitors come from search-result summaries, not fetched pages."
+ },
+ "category_findings": {
+  "score_hint": "Fair",
+  "top_issues": [
+   "Blog has 12 posts per language, all sharing a generic meta description; 2 with no H1",
+   "Weak internal linking: blog inlinks 1-6",
+   "~Half of ~40 city pages templated",
+   "No GEO/AEO, vertical, e-commerce or proof content"
+  ]
+ }
+}

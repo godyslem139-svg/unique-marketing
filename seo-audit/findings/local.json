@@ -1,0 +1,11 @@
+{"category":"Local SEO","score":41,"business_type":"SAB/single HQ (Nasr City, Cairo)","vertical":"digital agency (ProfessionalService)","dimensions":{"gbp":5,"reviews":3,"onpage":11,"nap_citations":8,"schema":6,"links":8},"findings":[
+{"severity":"critical","issue":"Doorway-page risk: ~25 templated city pages (450-1300 words) for cities without physical presence","fix":"Consolidate/noindex or enrich with unique local content; do not imply offices"},
+{"severity":"critical","issue":"No GBP signals (no Maps embed/link/review widget)","fix":"Create/verify GBP, add link and hasMap"},
+{"severity":"high","issue":"Incomplete address (no street) and geo 30.0444,31.2357 is central Cairo, 4 decimals","fix":"Full address, 5-decimal accurate geo"},
+{"severity":"high","issue":"Gmail address in schema on all pages; second WhatsApp number not in schema","fix":"Domain email; add to contactPoint"},
+{"severity":"high","issue":"No aggregateRating/reviews/third-party review profiles","fix":"Build Google, Clutch, Trustpilot reviews"},
+{"severity":"medium","issue":"No sameAs, openingHoursSpecification; city pages share identical schema without areaServed city","fix":"Add them"},
+{"severity":"medium","issue":"404 /en/WebsiteDesignCompanyUAE; 163-char AR title; inconsistent slugs","fix":"Fix"},
+{"severity":"medium","issue":"Citations unverified","fix":"Build regional directories"},
+{"severity":"info","issue":"FAQPage rich results retired May 2026","fix":"none"}],
+"limitations":"No DataForSEO/GBP data; citations, reviews, rankings not verified."}

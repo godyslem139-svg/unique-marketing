@@ -1,0 +1,7 @@
+{"sxo":{"keyword":"شركة سيو","serp_confidence":"low-medium","serp_dominant_type":"agency service/landing page; directories for 'في مصر' queries",
+"mismatch":[{"url":"/","severity":"MEDIUM"},{"url":"/SEOCompanyEgypt","severity":"MEDIUM"},{"url":"/WebsiteDesignCompanyEgypt","severity":"MEDIUM"},{"url":"/blog/seo-company","severity":"HIGH"}],
+"cannibalization":{"keyword":"شركة سيو","urls":["/","/services/seo","/SEOCompanyEgypt","/blog/seo-company"],"recommended_target":"/SEOCompanyEgypt"},
+"sxo_gap_score":{"/SEOCompanyEgypt":58,"/WebsiteDesignCompanyEgypt":58,"/":57},
+"personas":[{"name":"price-comparing SME owner","score":74},{"name":"skeptical e-commerce manager","score":62},{"name":"Gulf buyer","score":55},{"name":"beginner learner","score":50},{"name":"agency-list shopper","score":58},{"name":"web design buyer","score":66}],
+"question_signals":{"source":"Question-mining fallback (live Google PAA box hidden in WebSearch)","questions":["How much does an SEO company cost in Egypt?","How to choose a reliable SEO company?","What services does an SEO company provide?","SEO company vs freelancer?","How long until SEO results appear?"]},
+"limitations":["no ordered SERP","no GSC","no rendered UX review","no wireframes"]}}

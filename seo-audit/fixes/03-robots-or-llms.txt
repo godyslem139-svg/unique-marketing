@@ -1,0 +1,18 @@
+# ===== robots.txt (paste at https://www.uniquee-ws.com/robots.txt) =====
+# Content-Signal is a DRAFT preference (Cloudflare policy + IETF draft; checked 2026-09-23). Google does not act on it.
+# The signal values below are a placeholder policy: owner must confirm (training=no, search=yes, ai-input=yes).
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Sitemap now uses the canonical www host (was apex, which redirects)
+Sitemap: https://www.uniquee-ws.com/sitemap.xml
+
+# ===== llms.txt =====
+# /llms.txt already exists (200, 10272 bytes, Lighthouse rule: pass). No rewrite needed.
+# Optional hygiene edits (format only, not a ranking factor):
+#  1. Line 6: change "- Website: https://www.uniquee-ws.com" to "- [Website](https://www.uniquee-ws.com): Canonical Arabic homepage"
+#  2. Rename "## Optional & Machine-Readable Endpoints" to "## Optional"
+#  3. Move the contact bullets and "Pricing Overview" prose above the first H2 (or keep as is; informational only)
+#  4. Replace the two percent-encoded-redirecting Arabic-slug blog URLs (308) with their final URLs
+#  5. Owner decision: llms.txt publishes a personal gmail address (godyslem139@gmail.com) and prices; confirm intended and keep prices in sync with pages
