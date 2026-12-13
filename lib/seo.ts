@@ -50,6 +50,23 @@ export function publicBlogSlug(storedSlug: string): string {
  * Builds a self-referencing canonical plus reciprocal hreflang links
  * for a page that exists in Arabic (root) and optionally English (/en).
  */
+/** Pages that exist only in Arabic (their /en URL redirects back to Arabic). */
+export const ARABIC_ONLY_PAGES = new Set(["WebsiteDesignCompanyUAE"]);
+
+/**
+ * The same page in the other language, for the header/footer language links,
+ * or null when that version does not exist. Mirrors the hreflang alternates.
+ */
+export function languageSwitchPath(pathname: string): { href: string; lang: "ar" | "en" } | null {
+  const isEnglish = pathname === "/en" || pathname.startsWith("/en/");
+  const arPath = isEnglish ? pathname.slice(3) || "/" : pathname;
+  if (isEnglish) return { href: arPath, lang: "ar" };
+  if (arPath.startsWith("/studio")) return null;
+  const firstSegment = decodeURIComponent(arPath.split("/")[1] ?? "");
+  if (ARABIC_ONLY_PAGES.has(firstSegment)) return null;
+  return { href: arPath === "/" ? "/en" : `/en${arPath}`, lang: "en" };
+}
+
 export function pageAlternates(
   arPath: string,
   enPath: string | null,

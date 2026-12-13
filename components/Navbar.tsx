@@ -2,12 +2,12 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { useRouter, usePathname } from "next/navigation";
+import { usePathname } from "next/navigation";
+import { languageSwitchPath } from "@/lib/seo";
 import ar from "@/messages/ar.json";
 import en from "@/messages/en.json";
 
 export default function Navbar() {
-  const router = useRouter();
   const pathname = usePathname();
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -18,15 +18,7 @@ export default function Navbar() {
   const locale = isEnglish ? "en" : "ar";
   const t: any = locale === "ar" ? ar : en;
 
-  const toggleLanguage = () => {
-    if (isEnglish) {
-      const newPath = pathname.replace(/^\/en/, "") || "/";
-      router.push(newPath);
-    } else {
-      const newPath = `/en${pathname === "/" ? "" : pathname}`;
-      router.push(newPath);
-    }
-  };
+  const languageLink = languageSwitchPath(pathname);
 
   const getLocalizedPath = (path: string) => {
     if (path === "/") return isEnglish ? "/en" : "/";
@@ -98,14 +90,18 @@ export default function Navbar() {
             </a>
           </div>
 
-          <button
-            onClick={toggleLanguage}
-            className="px-3 py-2 rounded-xl bg-[#000000] border border-blue-500/50 text-blue-400 text-xs font-bold hover:bg-blue-600/20 transition flex items-center gap-1.5 shadow-[0_0_10px_rgba(30,58,138,0.3)]"
-            title="تغيير اللغة / Change Language"
-          >
-            <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-            <span>{locale === "ar" ? "English" : "عربي"}</span>
-          </button>
+{languageLink && (
+            <Link
+              href={languageLink.href}
+              hrefLang={languageLink.lang}
+              lang={languageLink.lang}
+              className="px-3 py-2 rounded-xl bg-[#000000] border border-blue-500/50 text-blue-400 text-xs font-bold hover:bg-blue-600/20 transition flex items-center gap-1.5 shadow-[0_0_10px_rgba(30,58,138,0.3)]"
+              title={locale === "ar" ? "View this page in English" : "عرض هذه الصفحة بالعربية"}
+            >
+              <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+              <span>{locale === "ar" ? "English" : "عربي"}</span>
+            </Link>
+          )}
 
           <Link
             href={getLocalizedPath("/contact")}

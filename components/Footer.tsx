@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { languageSwitchPath } from "@/lib/seo";
 import ar from "@/messages/ar.json";
 import en from "@/messages/en.json";
 
@@ -11,6 +12,7 @@ export default function Footer() {
   const isEnglish = pathname?.startsWith("/en");
   const locale = isEnglish ? "en" : "ar";
 
+  const languageLink = languageSwitchPath(pathname ?? "/");
   const t: any = locale === "ar" ? ar : en;
   const data = t.Footer;
 
@@ -153,8 +155,18 @@ export default function Footer() {
 
         </div>
 
-        <div className="mt-16 pt-8 border-t border-white/5 text-center text-gray-500 text-sm">
-          {data.rights}
+        <div className="mt-16 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-gray-500 text-sm">
+          <span>{data.rights}</span>
+          {languageLink && (
+            <Link
+              href={languageLink.href}
+              hrefLang={languageLink.lang}
+              lang={languageLink.lang}
+              className="px-4 py-2 rounded-xl border border-white/10 hover:border-blue-500 text-gray-300 hover:text-white transition"
+            >
+              {locale === "ar" ? "English version" : "النسخة العربية"}
+            </Link>
+          )}
         </div>
 
       </div>

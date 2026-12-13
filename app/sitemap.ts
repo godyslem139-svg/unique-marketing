@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { createClient } from '@sanity/client';
-import { SITE_URL, publicBlogSlug } from '@/lib/seo';
+import { SITE_URL, publicBlogSlug, ARABIC_ONLY_PAGES } from '@/lib/seo';
 
 const client = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'ff1dwnu5',
@@ -50,9 +50,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   // Pages that exist only in Arabic (no /en version)
-  const arabicOnly = new Set(['WebsiteDesignCompanyUAE']);
 
-  geoSlugs.forEach((slug) => addLocalizedEntries(`/${slug}`, !arabicOnly.has(slug)));
+  geoSlugs.forEach((slug) => addLocalizedEntries(`/${slug}`, !ARABIC_ONLY_PAGES.has(slug)));
 
   // 3. صفحات الخدمات
   [
