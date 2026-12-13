@@ -9,7 +9,8 @@ import { optimizedImageUrl, optimizeImagesInHtml } from '@/lib/image'
 
 const portableTextComponents = {
   block: {
-    h1: ({ children }: any) => <h1 className="text-3xl md:text-5xl font-black text-white mt-10 mb-6 tracking-tight text-start">{children}</h1>,
+    // Rich text in cards/splits/hero subtitles must never add a second H1 to the page
+    h1: ({ children }: any) => <h2 className="text-3xl md:text-5xl font-black text-white mt-10 mb-6 tracking-tight text-start">{children}</h2>,
     h2: ({ children }: any) => <h2 className="text-2xl md:text-4xl font-extrabold text-white mt-8 mb-4 tracking-tight border-b border-neutral-800 pb-3 text-start">{children}</h2>,
     h3: ({ children }: any) => <h3 className="text-xl md:text-2xl font-bold text-blue-400 mt-6 mb-3 text-start">{children}</h3>,
     normal: ({ children }: any) => <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-6 text-start">{children}</p>,
@@ -103,15 +104,53 @@ function sanitizeEmbeddedHtml(html: string): string {
     .replace(/<(meta|link|base)\b[^>]*>/gi, '')
 }
 
+// Keep only the first <h1> (or none) in embedded HTML; the rest become <h2>.
+function limitH1(html: string, keepFirst: boolean): string {
+  let kept = !keepFirst
+  return html.replace(/<(\/?)h1(\b[^>]*)>/gi, (_m, slash: string, attrs: string) => {
+    if (slash) return kept ? `</h2>` : `</h1>`
+    if (!kept) { kept = true; return `<h1${attrs}>` }
+    return `<h2${attrs}>`
+  })
+}
+
+// Index of the section that owns the page's single H1: the first hero with a title,
+// otherwise the first embedded-HTML section that contains an <h1>.
+type H1Candidate = {
+  _type?: string
+  title?: { ar?: string; en?: string }
+  htmlAr?: string
+  htmlEn?: string
+}
+
+function h1OwnerIndex(sections: H1Candidate[] | undefined, lang: 'ar' | 'en', isEnglish: boolean): number {
+  if (!sections) return -1
+  const hero = sections.findIndex((s) => s?._type === 'heroSection' && (s.title?.[lang] || s.title?.en || s.title?.ar))
+  if (hero !== -1) return hero
+  return sections.findIndex((s) => {
+    if (s?._type !== 'rawHtmlSection') return false
+    const html = isEnglish ? (s.htmlEn?.trim() ? s.htmlEn : s.htmlAr) : (s.htmlAr || s.htmlEn)
+    return typeof html === 'string' && /<h1\b/i.test(html)
+  })
+}
+
 export default function DynamicPageClient({ page }: { page: any }) {
   const pathname = usePathname()
   const isEnglish = pathname?.startsWith('/en')
   const lang = isEnglish ? 'en' : 'ar'
+  const h1Owner = h1OwnerIndex(page.sections, lang, Boolean(isEnglish))
+  // Pages whose content has no H1 at all get the page title as their single H1
+  const fallbackH1 = h1Owner === -1 ? (page.pageTitle?.[lang] || page.pageTitle?.ar || page.pageTitle?.en) : null
 
   return (
     <div className={`w-full text-white ${lang === 'ar' ? 'rtl' : 'ltr'}`} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
-      
+
       <div className="w-full space-y-12 pb-16">
+        {fallbackH1 && (
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-white leading-snug text-start">
+            {fallbackH1}
+          </h1>
+        )}
         {page.sections?.map((section: any, index: number) => {
           switch (section._type) {
             
@@ -122,7 +161,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
 
               if (!htmlContent) return null
 
-              const cleanHtml = sanitizeEmbeddedHtml(htmlContent)
+              const cleanHtml = limitH1(sanitizeEmbeddedHtml(htmlContent), index === h1Owner)
 
               return (
                 <section key={index} dir={contentDir} className="w-full py-4">
@@ -363,11 +402,15 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       </span>
                     )}
 
-                    {titleText && (
-                      <h1 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight tracking-tight text-center">
-                        {titleText}
-                      </h1>
-                    )}
+                    {titleText && (() => {
+                      // Only the first hero is the page H1; later heroes are section headings
+                      const HeroHeading = index === h1Owner ? 'h1' : 'h2'
+                      return (
+                        <HeroHeading className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight tracking-tight text-center">
+                          {titleText}
+                        </HeroHeading>
+                      )
+                    })()}
 
                     {subtitleContent && (
                       <div className="text-gray-300 text-base md:text-lg max-w-3xl mx-auto leading-relaxed mb-8 text-start">

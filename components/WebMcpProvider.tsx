@@ -174,7 +174,7 @@ export default function WebMcpProvider() {
       execute: async () => ({
         name: "UNIQUE Digital Agency",
         website: DOMAIN,
-        email: "godyslem139@gmail.com",
+        email: "info@uniquee-ws.com",
         whatsapp_primary: "+201270506511",
         whatsapp_secondary: "+201202987700",
         languages: ["Arabic (RTL)", "English (LTR)"],

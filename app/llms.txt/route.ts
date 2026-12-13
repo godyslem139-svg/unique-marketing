@@ -1,4 +1,5 @@
 import { client } from '@/sanity/lib/client'
+import { publicBlogSlug } from '@/lib/seo'
 import { defineQuery } from 'next-sanity'
 
 // إعادة توليد الملف تلقائياً كل ساعة لالتقاط أحدث مقالات وصفحات Sanity
@@ -153,7 +154,7 @@ export async function GET() {
     '## Official Brand & Contact Information',
     `- Website: ${DOMAIN}`,
     '- WhatsApp & Direct Phone: +201270506511 (01270506511)',
-    '- Email: godyslem139@gmail.com',
+    '- Email: info@uniquee-ws.com',
     '- Languages: Arabic (RTL) & English (LTR)',
     '- Primary Markets: Egypt (Cairo, Alexandria), Saudi Arabia (Riyadh, Jeddah), UAE (Dubai, Abu Dhabi)',
     '',
@@ -204,7 +205,8 @@ export async function GET() {
   if (blogPosts.length > 0) {
     lines.push('', '## Blog Articles — Arabic (/blog/<slug>)')
     for (const post of blogPosts) {
-      const cleanSlug = post.slug?.current?.replace(/^\/?blog\//, '')
+      const storedSlug = post.slug?.current?.replace(/^\/?blog\//, '')
+      const cleanSlug = storedSlug ? publicBlogSlug(storedSlug) : storedSlug
       if (!cleanSlug) continue
       const title = cleanLine(post.pageTitle?.ar || post.pageTitle?.en, cleanSlug)
       const desc = cleanLine(post.description)
@@ -215,7 +217,8 @@ export async function GET() {
 
     lines.push('', '## Blog Articles — English (/en/blog/<slug>)')
     for (const post of blogPosts) {
-      const cleanSlug = post.slug?.current?.replace(/^\/?blog\//, '')
+      const storedSlug = post.slug?.current?.replace(/^\/?blog\//, '')
+      const cleanSlug = storedSlug ? publicBlogSlug(storedSlug) : storedSlug
       if (!cleanSlug) continue
       const title = cleanLine(post.pageTitle?.en || post.pageTitle?.ar, cleanSlug)
       const desc = cleanLine(post.description)

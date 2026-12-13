@@ -1,10 +1,10 @@
-import { client } from '@/sanity/lib/client'
-import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
-import { fitTitle, pageAlternates, canonicalizeHosts } from '@/lib/seo'
+import { fitTitle, pageAlternates } from '@/lib/seo'
+import { fetchBlogPost, aliasRedirectSlug } from '@/lib/blog'
+import { metadataOverride } from '@/lib/metadata-overrides'
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -14,9 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
   // فك تشفير الرابط لضمان قراءة الحروف العربية والرموز بشكل صحيح
   const rawSlug = decodeURIComponent(resolvedParams.slug);
-  const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`;
 
-  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
+  const page = await fetchBlogPost(rawSlug);
 
   if (!page) {
     return { robots: { index: false, follow: true } };
@@ -27,9 +26,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     page?.seo?.metaDescription?.en ||
     `${page?.pageTitle?.en || title}: an expert guide from the Unique SEO and digital marketing blog.`;
 
+  const override = metadataOverride(`/en/blog/${rawSlug.replace('blog/', '')}`);
+
   return {
-    title: fitTitle(title, [' | Unique Blog', ' | Unique']),
-    description: description,
+    title: override?.title ?? fitTitle(title, [' | Unique Blog', ' | Unique']),
+    description: override?.description ?? description,
     alternates: pageAlternates(`/blog/${rawSlug.replace("blog/", "")}`, `/en/blog/${rawSlug.replace("blog/", "")}`, "en"),
   };
 }
@@ -38,9 +39,11 @@ export default async function EnBlogPostPage({ params }: Props) {
   const resolvedParams = await params
   // فك تشفير الرابط لضمان قراءة الحروف العربية والرموز بشكل صحيح
   const rawSlug = decodeURIComponent(resolvedParams.slug)
-  const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`
 
-  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }))
+  const aliasTarget = aliasRedirectSlug(rawSlug)
+  if (aliasTarget) permanentRedirect(`/en/blog/${aliasTarget}`)
+
+  const page = await fetchBlogPost(rawSlug)
 
   if (!page) {
     notFound()

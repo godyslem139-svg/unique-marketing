@@ -1074,7 +1074,7 @@ const jsonLdSchemas = [
     name: "UNIQUE Digital Agency — شركة سيو في مصر",
     url: "https://www.uniquee-ws.com/SEOCompanyEgypt",
     telephone: "+201270506511",
-    email: "godyslem139@gmail.com",
+    email: "info@uniquee-ws.com",
     priceRange: "7,500 EGP - 26,000+ EGP",
     areaServed: [
       { "@type": "Country", name: "Egypt" },

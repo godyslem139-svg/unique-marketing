@@ -1,11 +1,11 @@
-import { client } from '@/sanity/lib/client'
 import { optimizedImageUrl } from '@/lib/image'
-import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
-import { fitTitle, pageAlternates, canonicalizeHosts } from '@/lib/seo'
+import { fitTitle, pageAlternates } from '@/lib/seo'
+import { fetchBlogPost, aliasRedirectSlug } from '@/lib/blog'
+import { metadataOverride } from '@/lib/metadata-overrides'
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -14,9 +14,8 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
   const rawSlug = decodeURIComponent(resolvedParams.slug);
-  const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`;
 
-  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
+  const page = await fetchBlogPost(rawSlug);
 
   if (!page) {
     return { robots: { index: false, follow: true } };
@@ -27,9 +26,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     page?.seo?.metaDescription?.ar ||
     `${page?.pageTitle?.ar || title}: دليل عملي من مدونة Unique للسيو والتسويق الرقمي.`;
 
+  const override = metadataOverride(`/blog/${rawSlug.replace('blog/', '')}`);
+
   return {
-    title: fitTitle(title, [' | مدونة Unique', ' | Unique']),
-    description: description,
+    title: override?.title ?? fitTitle(title, [' | مدونة Unique', ' | Unique']),
+    description: override?.description ?? description,
     alternates: pageAlternates(`/blog/${rawSlug.replace("blog/", "")}`, `/en/blog/${rawSlug.replace("blog/", "")}`, "ar"),
   };
 }
@@ -37,9 +38,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BlogPostPage({ params }: Props) {
   const resolvedParams = await params
   const rawSlug = decodeURIComponent(resolvedParams.slug)
-  const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`
 
-  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }))
+  const aliasTarget = aliasRedirectSlug(rawSlug)
+  if (aliasTarget) permanentRedirect(`/blog/${aliasTarget}`)
+
+  const page = await fetchBlogPost(rawSlug)
 
   if (!page) {
     notFound()

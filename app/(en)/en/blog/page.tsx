@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { publicBlogSlug } from '@/lib/seo'
 import { optimizedImageUrl } from '@/lib/image'
 import { client } from '@/sanity/lib/client'
 import { defineQuery } from 'next-sanity'
@@ -39,7 +40,7 @@ export default async function EnBlogIndexPage() {
             {posts.map((post: any, idx: number) => {
               const title = post.pageTitle?.en || post.pageTitle?.ar || 'Untitled Article'
               const currentSlug = post.slug?.current || ''
-              const rawSlug = currentSlug.startsWith('blog/') ? currentSlug.replace('blog/', '') : currentSlug
+              const rawSlug = publicBlogSlug(currentSlug.startsWith('blog/') ? currentSlug.replace('blog/', '') : currentSlug)
 
               if (!rawSlug) return null
 

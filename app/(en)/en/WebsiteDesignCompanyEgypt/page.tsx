@@ -1074,7 +1074,7 @@ const jsonLdSchemas = [
     name: "UNIQUE Digital Agency — Web Design Company in Egypt",
     url: "https://www.uniquee-ws.com/en/WebsiteDesignCompanyEgypt",
     telephone: "+201270506511",
-    email: "godyslem139@gmail.com",
+    email: "info@uniquee-ws.com",
     priceRange: "8,500 EGP - 35,000+ EGP",
     areaServed: [
       { "@type": "Country", name: "Egypt" },

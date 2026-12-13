@@ -5,6 +5,9 @@ import { usePathname } from "next/navigation";
 import ar from "@/messages/ar.json";
 import en from "@/messages/en.json";
 
+// Pages with no English version: link the Arabic page instead of a redirecting /en URL
+const ARABIC_ONLY_PAGES = new Set(['WebsiteDesignCompanyUAE'])
+
 export default function GeoKeywordsSection() {
   const pathname = usePathname();
   const isEnglish = pathname?.startsWith("/en");
@@ -44,7 +47,7 @@ export default function GeoKeywordsSection() {
           {data.items.map((item: any, index: number) => (
             <Link
               key={index}
-              href={isEnglish ? `/en/${item.slug}` : `/${item.slug}`}
+              href={isEnglish && !ARABIC_ONLY_PAGES.has(item.slug) ? `/en/${item.slug}` : `/${item.slug}`}
               className="group relative px-6 py-4 rounded-2xl bg-gradient-to-r from-[#0a0f1d] to-[#050505] border border-blue-500/30 hover:border-blue-500 hover:bg-blue-600 transition-all duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.8)] hover:shadow-[0_0_30px_rgba(59,130,246,0.7)] flex items-center justify-center text-center overflow-hidden"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>

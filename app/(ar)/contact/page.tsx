@@ -81,8 +81,8 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-zinc-400">البريد الإلكتروني</h4>
-                  <a href="mailto:godyslem139@gmail.com" className="text-white font-extrabold text-base hover:text-blue-400 transition">
-                    godyslem139@gmail.com
+                  <a href="mailto:info@uniquee-ws.com" className="text-white font-extrabold text-base hover:text-blue-400 transition">
+                    info@uniquee-ws.com
                   </a>
                 </div>
               </div>

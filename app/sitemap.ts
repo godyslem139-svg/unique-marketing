@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { createClient } from '@sanity/client';
-import { SITE_URL } from '@/lib/seo';
+import { SITE_URL, publicBlogSlug } from '@/lib/seo';
 
 const client = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'ff1dwnu5',
@@ -74,7 +74,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         if (!rawSlug) return;
 
         // Sitemap URLs must be percent-encoded (Arabic slugs)
-        const encodedSlug = rawSlug.split('/').map(encodeURIComponent).join('/');
+        const encodedSlug = publicBlogSlug(rawSlug).split('/').map(encodeURIComponent).join('/');
         addLocalizedEntries(`/blog/${encodedSlug}`, true, post._updatedAt ? new Date(post._updatedAt) : undefined);
       });
     }

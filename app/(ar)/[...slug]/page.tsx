@@ -4,6 +4,7 @@ import DynamicPageClient from '@/components/DynamicPageClient'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { pageAlternates, canonicalizeHosts } from '@/lib/seo'
+import { metadataOverride } from '@/lib/metadata-overrides'
 
 type Props = {
   params: Promise<{ slug: string[] }>;
@@ -27,9 +28,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     page?.seo?.metaDescription?.ar ||
     `${page?.pageTitle?.ar || title}: خدمات سيو وتصميم مواقع وتسويق رقمي من Unique. اطلب استشارة مجانية الآن.`;
 
+  const override = metadataOverride(`/${fullSlug}`);
+
   return {
-    title: title,
-    description: description,
+    title: override?.title ?? title,
+    description: override?.description ?? description,
     alternates: pageAlternates(`/${fullSlug}`, `/en/${fullSlug}`, "ar"),
   };
 }
