@@ -4,7 +4,7 @@ import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { fitTitle, pageAlternates } from '@/lib/seo'
-import { fetchBlogPost, aliasRedirectSlug } from '@/lib/blog'
+import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd } from '@/lib/blog'
 import { metadataOverride } from '@/lib/metadata-overrides'
 
 type Props = {
@@ -56,8 +56,21 @@ export default async function BlogPostPage({ params }: Props) {
     page?.ogImage?.asset?.url ||
     null;
 
+  const articleSchema = blogPostingJsonLd(
+    page,
+    `/blog/${rawSlug.replace(/^blog\//, '').split('/').map(encodeURIComponent).join('/')}`,
+    'ar',
+    featuredImageUrl
+  )
+
   return (
     <div className="min-h-screen bg-[#000000] text-white rtl py-10 md:py-16" dir="rtl">
+      {articleSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
+        />
+      )}
       {/* الحاوية الرئيسية للمقال بدون أي شريط أو سكشن جانبي */}
       <div className="max-w-[1050px] mx-auto px-4 sm:px-6 lg:px-8">
         <main className="w-full">

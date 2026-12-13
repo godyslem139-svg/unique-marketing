@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "White-Hat Backlinks Service | 100–500 Links from $5 — UNIQUE",
+    "White-Hat Backlinks Service | UNIQUE",
   description:
-    "Boost Domain Authority (DA/DR) and climb Google rankings safely with UNIQUE's 100% manual organic backlink packages. 20 authority platform types (Web 2.0, Guest Posts, Wiki, Directory, Medium, Github, Pinterest) with full Excel reporting starting at $5.",
+    "Safe, relevant backlinks from real websites, with a transparent report for every link. Packages for new sites and online stores.",
   keywords: [
     "Organic Backlinks Service",
     "Buy Safe White-Hat Backlinks",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/backlinks", "/en/services/backlinks", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "Organic White-Hat Backlinks Service — UNIQUE Digital Agency",
     description:
       "100 to 500 manually placed organic backlinks across 20 authority platform types with natural anchor diversity and verified Excel reports.",

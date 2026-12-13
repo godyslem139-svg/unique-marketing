@@ -3,7 +3,7 @@ import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { fitTitle, pageAlternates } from '@/lib/seo'
-import { fetchBlogPost, aliasRedirectSlug } from '@/lib/blog'
+import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd } from '@/lib/blog'
 import { metadataOverride } from '@/lib/metadata-overrides'
 
 type Props = {
@@ -49,8 +49,21 @@ export default async function EnBlogPostPage({ params }: Props) {
     notFound()
   }
 
+  const articleSchema = blogPostingJsonLd(
+    page,
+    `/en/blog/${rawSlug.replace(/^blog\//, '').split('/').map(encodeURIComponent).join('/')}`,
+    'en',
+    null
+  )
+
   return (
     <div className="min-h-screen bg-black text-white ltr" dir="ltr">
+      {articleSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
+        />
+      )}
       <div className="max-w-[1050px] mx-auto px-4 md:px-8 py-12">
         <main className="w-full">
           <DynamicPageClient page={page} />

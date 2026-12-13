@@ -177,6 +177,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title:
       "SEO Company in UAE | Dominate Google.ae Page #1 & Scale Revenue | Unique",
     description:

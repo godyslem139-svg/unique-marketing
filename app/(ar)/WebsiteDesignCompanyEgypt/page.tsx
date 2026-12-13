@@ -179,6 +179,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/WebsiteDesignCompanyEgypt", "/en/WebsiteDesignCompanyEgypt", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "شركة تصميم مواقع الكترونية في مصر — UNIQUE Digital Agency",
     description:
       "مواقع شركات ومتاجر إلكترونية مصممة للسرعة والتحويل وتصدر جوجل في مصر، مع ربط بوابات الدفع المصرية وملكية كاملة 100%.",

@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "تصميم تطبيقات الجوال Android & iOS | Flutter — UNIQUE",
+    "تصميم تطبيقات الجوال Android وiOS | Flutter | Unique",
   description:
-    "شركة تصميم وبرمجة تطبيقات الجوال (أندرويد وآيفون) في مصر والسعودية والإمارات والكويت. تطوير بتقنيات Flutter وReact Native وNative، لوحة تحكم سحابية، ربط بوابات الدفع (مدى، Apple Pay، Paymob، فوري)، ملكية 100% للسورس كود ورفع كامل على Google Play وApp Store.",
+    "تطوير تطبيقات أندرويد وiOS بتقنية Flutter بتصميم سهل ولوحة تحكم ونشر على المتاجر.",
   keywords: [
     "تصميم وتطوير تطبيقات الجوال",
     "شركة برمجة تطبيقات جوال",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/android", "/en/services/android", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "تصميم وتطوير تطبيقات الجوال (Android & iOS) — UNIQUE Digital Agency",
     description:
       "حوّل فكرتك أو متجرك إلى تطبيق جوال فائق السرعة على أندرويد وآيفون مع لوحة تحكم شاملة، ملكية كاملة للكود، ونشر معتمد على المتاجر.",

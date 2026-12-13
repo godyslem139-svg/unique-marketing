@@ -63,6 +63,12 @@ const OVERRIDES: Record<string, MetaOverride> = {
     description:
       "What SEO costs in Egypt and the Gulf: monthly vs project pricing models, factors that change the price, and how to judge a proposal.",
   },
+  // Second audit (2026-12-13): 94-char title and a description duplicated from /en/blog/trusted-seo-company
+  "/en/blog/is-seo-right-for-your-business": {
+    title: "Is SEO Right for Your Business? Key Signs | UNIQUE",
+    description:
+      "When SEO is worth the investment: the business signals, timelines and budgets that decide it.",
+  },
 };
 
 /** Returns the audit's title/description for a path such as "/en/SEOCompanyCairo", if any. */

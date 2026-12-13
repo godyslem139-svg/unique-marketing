@@ -144,9 +144,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "تصميم مواقع WordPress و Next.js | سرعة +99 — UNIQUE",
+    "تصميم مواقع WordPress وNext.js | Unique",
   description:
-    "شركة متخصصة في تصميم وبرمجة مواقع WordPress وNext.js وHeadless CMS في مصر والسعودية والإمارات. مقارنة شاملة بين التقنيتين، سرعة Core Web Vitals +98، ربط بوابات الدفع العربية، وباقات شفافة تبدأ من $220.",
+    "مواقع شركات سريعة بووردبريس وNext.js، متجاوبة مع الجوال ومهيأة لمحركات البحث. اطلب عرض سعر.",
   keywords: [
     "تصميم مواقع WordPress و Next.js",
     "شركة تصميم مواقع ووردبريس",
@@ -160,6 +160,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/wordpress-nextjs", "/en/services/wordpress-nextjs", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "تصميم مواقع WordPress و Next.js — UNIQUE Digital Agency",
     description:
       "نبني مواقع WordPress نظيفة وسريعة ومنصات Next.js 16 فائقة الأداء مع لوحة تحكم Sanity CMS وملكية كاملة 100%.",

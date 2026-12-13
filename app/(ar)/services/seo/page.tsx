@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "خدمة تحسين محركات البحث SEO | تصدر جوجل و GEO — UNIQUE",
+    "خدمة تحسين محركات البحث SEO وGEO | Unique",
   description:
-    "خدمة تحسين محركات البحث (SEO & GEO) الشاملة للشركات والمتاجر الإلكترونية في مصر والسعودية والإمارات والكويت. سيو تقني، محتوى دلالي، خرائط جوجل، باك لينكس آمن، وتقارير Search Console موثقة بباقات تبدأ من $250 شهرياً.",
+    "خدمات سيو تقنية ومحتوى وروابط مع تحسين الظهور في محركات الذكاء الاصطناعي (GEO) لمصر والسعودية والإمارات والكويت.",
   keywords: [
     "خدمة تحسين محركات البحث",
     "تحسين محركات البحث SEO",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/seo", "/en/services/seo", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "خدمة تحسين محركات البحث (SEO & GEO) — UNIQUE Digital Agency",
     description:
       "حوّل بحث جوجل وChatGPT إلى قناة مبيعات مستدامة عبر استراتيجية سيو هندسية شاملة ونتائج موثقة في Google Search Console.",

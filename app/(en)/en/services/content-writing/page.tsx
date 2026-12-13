@@ -137,9 +137,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "Website & Social Media Content Writing | SEO — UNIQUE",
+    "Website & Social Media Content Writing | UNIQUE",
   description:
-    "100% human-edited website copywriting, SEO & AI Search (GEO) blog articles, e-commerce product descriptions, and monthly social media calendars & Reels scripts in English and Arabic (MSA, Gulf & Egyptian) starting at $120/month.",
+    "SEO-friendly website copy, blog articles and social media content in Arabic and English.",
   keywords: [
     "Website Content Writing Services",
     "Social Media Content Writing Agency",
@@ -153,6 +153,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/content-writing", "/en/services/content-writing", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "Website & Social Media Content Writing — UNIQUE Digital Agency",
     description:
       "100% original human-crafted copy engineered to rank on Google & AI Overviews and turn readers into paying customers.",

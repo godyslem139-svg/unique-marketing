@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "SEO & AI Search (GEO) Services | Rank #1 on Google — UNIQUE",
+    "SEO & AI Search (GEO) Services | UNIQUE",
   description:
-    "Full-funnel Search Engine Optimization (SEO) & Generative Engine Optimization (GEO) for businesses and e-commerce stores across Egypt, Saudi Arabia, UAE & Kuwait. Technical SEO, Semantic Content, Local 3-Pack, White-Hat Backlinks & verified Search Console reporting starting at $250/month.",
+    "Technical SEO, content and white-hat links, plus AI search (GEO) visibility for businesses in Egypt, Saudi Arabia, UAE and Kuwait.",
   keywords: [
     "SEO Services",
     "Search Engine Optimization Agency",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/seo", "/en/services/seo", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "SEO & AI Search (GEO) Services — UNIQUE Digital Agency",
     description:
       "Turn Google Search and ChatGPT into a predictable revenue channel with engineered Technical SEO, Semantic Content, and verified Search Console growth.",

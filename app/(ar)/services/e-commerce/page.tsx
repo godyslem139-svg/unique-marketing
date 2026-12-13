@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "تصميم متجر إلكتروني | Shopify وسلة وزد وNext.js — UNIQUE",
+    "تصميم متجر إلكتروني | Shopify وسلة وزد وNext.js | Unique",
   description:
-    "خدمة تصميم وإنشاء متجر إلكتروني احترافي جاهز للبيع من اليوم الأول في مصر والسعودية والإمارات والكويت. ربط بوابات الدفع (مدى، Apple Pay، تابي وتمارا، Paymob، فوري) وشركات الشحن، تتبع البيكسل وGA4، وتهيئة سيو المنتجات بباقات تبدأ من $290.",
+    "تصميم متاجر إلكترونية سريعة على Shopify وسلة وزد وNext.js مع ربط الدفع والشحن وتهيئة السيو من أول يوم.",
   keywords: [
     "تصميم متجر الكتروني احترافي",
     "شركة تصميم متاجر الكترونية",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/e-commerce", "/en/services/e-commerce", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "تصميم متجر إلكتروني احترافي — UNIQUE Digital Agency",
     description:
       "متجر إلكتروني فائق السرعة ومهيأ للتحويل والإعلانات والسيو على WooCommerce أو Shopify أو سلة/زد أو Next.js مع ربط الدفع والشحن بالكامل.",

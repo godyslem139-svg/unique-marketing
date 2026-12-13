@@ -168,6 +168,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title:
       "شركة سيو في جدة | تصدر الصفحة الأولى في قوقل ونتائج AI Search | Unique",
     description:

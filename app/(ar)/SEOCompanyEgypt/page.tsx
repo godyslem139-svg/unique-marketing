@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/SEOCompanyEgypt", "/en/SEOCompanyEgypt", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "شركة سيو في مصر — UNIQUE Digital Agency",
     description:
       "استراتيجيات سيو تقني ومحتوى دلالي وسيو محلي لمضاعفة زياراتك ومبيعاتك من جوجل في مصر بنتائج موثقة وتقارير Search Console شهرية.",

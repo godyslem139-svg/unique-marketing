@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "خدمة باك لينكس آمن White-Hat | باقات من $5 — UNIQUE",
+    "خدمة باك لينكس White-Hat آمنة | Unique",
   description:
-    "ارفع قوة الدومين (DA/DR) وتصدر نتائج جوجل مع خدمة بناء الباك لينكس المتنوعة واليدوية من UNIQUE. 20 نوع منصة عالمية وعربية (Web 2.0، جست بست، جوجل سايت، نوشن، ميديم، ويكي، Quora) وتقرير تسليم كامل بباقات تبدأ من 5 دولار.",
+    "روابط خلفية آمنة من مواقع حقيقية ذات صلة بمجالك، مع تقرير شفاف لكل رابط. باقات تناسب المواقع الناشئة والمتاجر.",
   keywords: [
     "خدمة بناء باك لينكس",
     "شراء باك لينك قوي وآمن",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/backlinks", "/en/services/backlinks", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "خدمة بناء الباك لينكس القوية والآمنة — UNIQUE Digital Agency",
     description:
       "باقات باك لينكس متنوعة ومضمونة الأمان (100 إلى 500 رابط خلفي عبر 20 منصة عالمية) لرفع ترتيب موقعك في جوجل وتقوية سلطته الرقمية.",

@@ -137,9 +137,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "كتابة محتوى المواقع والسوشيال ميديا | SEO — UNIQUE",
+    "كتابة محتوى المواقع والسوشيال ميديا | Unique",
   description:
-    "خدمة كتابة محتوى المواقع الإلكترونية، مقالات السيو المتوافقة مع جوجل والذكاء الاصطناعي (GEO)، وصف منتجات المتاجر، وخطط محتوى السوشيال ميديا وسكريبتات الريلز بالعربية (فصحى، خليجي، مصري) والإنجليزية بباقات تبدأ من $120 شهرياً.",
+    "كتابة محتوى مواقع ومقالات وسوشيال ميديا متوافق مع السيو، بلغة عربية وإنجليزية احترافية.",
   keywords: [
     "كتابة محتوى المواقع الالكترونية",
     "كتابة محتوى السوشيال ميديا",
@@ -153,6 +153,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/content-writing", "/en/services/content-writing", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "كتابة محتوى المواقع الإلكترونية والسوشيال ميديا — UNIQUE Digital Agency",
     description:
       "محتوى بشري أصلي 100% يجمع بين تصدر جوجل وAI Overviews وإقناع العميل بالشراء عبر موقعك وحسابات السوشيال ميديا.",

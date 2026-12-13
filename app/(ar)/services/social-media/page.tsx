@@ -148,9 +148,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "إدارة حسابات السوشيال ميديا | تصميمات، ريلز وإعلانات ممولة تبدأ من $110 — UNIQUE",
+    "إدارة حسابات السوشيال ميديا وإنتاج الريلز | Unique",
   description:
-    "خدمة إدارة حسابات السوشيال ميديا الاحترافية للشركات والمتاجر في مصر والسعودية والإمارات والكويت. تصميمات إبداعية، فيديوهات ريلز، خطة محتوى، جدولة ونشر، إدارة التفاعلات، وتقارير شهرية بباقات تبدأ من $110 شهرياً.",
+    "إدارة حسابات السوشيال ميديا: خطة محتوى، تصميمات، ريلز وإعلانات ممولة مع تقرير شهري.",
   keywords: [
     "ادارة حسابات السوشيال ميديا",
     "شركة ادارة سوشيال ميديا",
@@ -163,6 +163,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/social-media", "/en/services/social-media", "ar"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "إدارة حسابات السوشيال ميديا والريلز — UNIQUE Digital Agency",
     description:
       "حوّل حساباتك على إنستجرام وفيسبوك وتيك توك وسناب شات إلى قناة مبيعات مستمرة بباقات شاملة تبدأ من $110 شهرياً.",

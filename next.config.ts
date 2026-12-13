@@ -6,6 +6,18 @@ const nextConfig: NextConfig = {
     // Default largest size is 3840px; next/image puts it in `src`, which crawlers download.
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
   },
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [
       // Old short URLs that were used in canonical/hreflang tags but never existed as routes
@@ -24,6 +36,11 @@ const nextConfig: NextConfig = {
       ]),
       // The UAE web-design page exists only in Arabic; the English URL was linked sitewide and returned 404
       { source: "/en/WebsiteDesignCompanyUAE", destination: "/WebsiteDesignCompanyUAE", permanent: true },
+      // Old blog slugs that articles linked to (404 in the second audit)
+      ...["", "/en"].flatMap((p) => [
+        { source: `${p}/blog/how-seo-company-works`, destination: `${p}/blog/how-an-seo-agency-works-stages-from-audit-to-ranking`, permanent: true },
+        { source: `${p}/blog/monthly-seo-report-guide`, destination: `${p}/blog/seo-reports-what-to-receive-monthly`, permanent: true },
+      ]),
       { source: "/services/mobile-apps", destination: "/services/android", permanent: true },
       { source: "/en/services/mobile-apps", destination: "/en/services/android", permanent: true },
       {

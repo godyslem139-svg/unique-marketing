@@ -38,6 +38,8 @@ export const PAGE_QUERY = defineQuery(`
         }
       }
     },
-    seo
+    seo,
+    _createdAt,
+    _updatedAt
   }
 `)

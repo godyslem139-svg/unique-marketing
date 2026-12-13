@@ -136,9 +136,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "Mobile App Development (Android & iOS) | Flutter — UNIQUE",
+    "Mobile App Development (Android & iOS) | UNIQUE",
   description:
-    "Custom Android & iOS mobile app development across Egypt, Saudi Arabia, UAE & Kuwait. Flutter, React Native & Native Swift/Kotlin apps with cloud admin panels, Mada/Apple Pay/Paymob integration, 100% source code ownership, and full Google Play & App Store publishing.",
+    "Android and iOS apps built with Flutter: clean UX, admin dashboard and store publishing.",
   keywords: [
     "Mobile App Development Agency",
     "Android and iOS App Design",
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/android", "/en/services/android", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "Mobile App Design & Development (Android & iOS) — UNIQUE Digital Agency",
     description:
       "Turn your idea or online store into a 60 FPS Android & iOS mobile app with a cloud admin panel, 100% source code ownership, and full store launch.",

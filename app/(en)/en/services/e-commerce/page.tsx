@@ -122,9 +122,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "E-Commerce Store Design | Shopify, Salla & Next.js — UNIQUE",
+    "E-Commerce Store Design | Shopify, Salla & Next.js | UNIQUE",
   description:
-    "High-converting e-commerce store design & development across Egypt, Saudi Arabia, UAE & Kuwait. Mada, Apple Pay, Tabby/Tamara, Paymob & Fawry integration, automated shipping, Meta CAPI & GA4 tracking, and Product Schema SEO starting at $290.",
+    "Fast online stores on Shopify, Salla, Zid and Next.js, with payments, shipping and SEO set up from day one.",
   keywords: [
     "E-Commerce Store Design Agency",
     "WooCommerce Store Development",
@@ -138,6 +138,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/e-commerce", "/en/services/e-commerce", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "Professional E-Commerce Store Design — UNIQUE Digital Agency",
     description:
       "Launch a fast, conversion-engineered online store on WooCommerce, Shopify, Salla/Zid, or Next.js with full payment, shipping, pixel, and SEO setup.",

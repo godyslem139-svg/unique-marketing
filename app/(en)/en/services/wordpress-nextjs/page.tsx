@@ -144,9 +144,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "WordPress & Next.js Development | 99/100 Speed — UNIQUE",
+    "WordPress & Next.js Development | UNIQUE",
   description:
-    "Specialized WordPress, WooCommerce, Next.js 16 + Sanity CMS, and Headless web development agency serving Egypt, Saudi Arabia & UAE. 98+ Core Web Vitals, zero-loss WP-to-Next.js migrations, and transparent USD packages starting at $220.",
+    "Fast, mobile-first company websites on WordPress and Next.js, built search-ready. Request a quote.",
   keywords: [
     "WordPress and Next.js Web Development",
     "Next.js Development Agency",
@@ -160,6 +160,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/wordpress-nextjs", "/en/services/wordpress-nextjs", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "WordPress & Next.js Web Development — UNIQUE Digital Agency",
     description:
       "Clean, fast WordPress websites and ultra-fast Next.js 16 + Sanity CMS platforms engineered for Google SEO, AI Search (GEO), and 100% ownership.",

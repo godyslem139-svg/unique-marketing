@@ -179,6 +179,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/WebsiteDesignCompanyEgypt", "/en/WebsiteDesignCompanyEgypt", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "Web Design Company in Egypt — UNIQUE Digital Agency",
     description:
       "High-converting corporate websites and e-commerce stores engineered for speed, SEO dominance, and 100% client ownership across Cairo, Alexandria, and Egypt.",

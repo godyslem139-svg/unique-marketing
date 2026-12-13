@@ -148,9 +148,9 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "Social Media Management & Reels Production | Starting at $110/mo — UNIQUE",
+    "Social Media Management & Reels | UNIQUE",
   description:
-    "Full-service social media management for brands and stores across Egypt, Saudi Arabia, UAE & Kuwait. Creative designs, short-form Reels, monthly calendars, scheduling, community management & reporting starting at $110/month.",
+    "Social media management: content plans, designs, reels and paid ads with monthly reporting.",
   keywords: [
     "Social Media Management Agency",
     "Social Media Marketing Packages USD",
@@ -163,6 +163,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/services/social-media", "/en/services/social-media", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "Social Media Management & Reels Production — UNIQUE Digital Agency",
     description:
       "Turn Instagram, Facebook, TikTok, and Snapchat into a consistent sales channel with all-in-one monthly management starting at $110.",

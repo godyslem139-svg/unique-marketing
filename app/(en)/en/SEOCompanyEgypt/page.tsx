@@ -135,7 +135,7 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "SEO Company in Egypt | Google #1 & AI Search — UNIQUE",
+    "SEO Company in Egypt | Google & AI Search Visibility — UNIQUE",
   description:
     "Top SEO company in Egypt delivering Search Console-verified growth, Google Maps Local 3-Pack rankings, WooCommerce/Shopify e-commerce SEO, and AI Search (GEO) across Cairo & Alexandria. Transparent USD packages starting at $250/month.",
   keywords: [
@@ -152,6 +152,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates("/SEOCompanyEgypt", "/en/SEOCompanyEgypt", "en"),
   openGraph: {
+    images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "SEO Company in Egypt — UNIQUE Digital Agency",
     description:
       "Technical SEO, Semantic Content, Google Maps Local 3-Pack, and AI Search (GEO) engineered for Egyptian enterprises and e-commerce stores with monthly GSC reporting.",
