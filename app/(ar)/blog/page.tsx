@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { publicBlogSlug } from '@/lib/seo'
-import { optimizedImageUrl } from '@/lib/image'
+import { sanityImgProps } from '@/lib/image'
 import { client } from '@/sanity/lib/client'
 import { defineQuery } from 'next-sanity'
 import Link from 'next/link'
@@ -64,7 +64,7 @@ export default async function BlogIndexPage() {
                     {heroVideoFile ? (
                       <video src={heroVideoFile} className="w-full h-full object-cover group-hover:scale-105 transition duration-500" muted playsInline />
                     ) : heroImg ? (
-                      <img src={optimizedImageUrl(heroImg, 800)} loading="lazy" alt={title} className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                      <img {...sanityImgProps(heroImg, { maxWidth: 800, sizes: '(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw' })} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center text-neutral-600 text-xs">
                         [صورة المقال]

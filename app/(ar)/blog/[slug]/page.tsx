@@ -1,4 +1,4 @@
-import { optimizedImageUrl } from '@/lib/image'
+import { sanityImgProps } from '@/lib/image'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
@@ -80,7 +80,7 @@ export default async function BlogPostPage({ params }: Props) {
               <div className="p-4 sm:p-6 pb-0">
                 <div className="w-full h-[240px] sm:h-[360px] md:h-[440px] relative overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-950">
                   <img
-                    src={optimizedImageUrl(featuredImageUrl, 1200)}
+                    {...sanityImgProps(featuredImageUrl, { maxWidth: 1200, sizes: '(max-width: 1050px) 100vw, 1000px', priority: true })}
                     alt={page?.pageTitle?.ar || 'صورة المقال'}
                     className="w-full h-full object-cover"
                   />

@@ -151,6 +151,8 @@ export default function MediaGallery() {
               >
                 <img
                   src={video.thumbnail}
+                  loading="lazy"
+                  decoding="async"
                   alt={video.title}
                   className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 opacity-85 group-hover:opacity-100"
                 />
