@@ -348,7 +348,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     technicalSpecs: ["WordPress CMS", "Elementor Pro", "Custom Theme Styling", "RankMath SEO", "Cloudflare CDN", "WebP Image Optimization"],
     idealSectors: ["مواقع الشركات والمؤسسات", "العيادات والمراكز الطبية", "شركات المقاولات والصيانة", "مكاتب المحاماة والاستشارات", "المدونات والمجلات الرقمية"],
     deliveryTime: "7 إلى 12 يوم عمل",
-    startingPriceAED: "3,500 درهم إماراتي",
+    startingPriceAED: "$290",
     whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن تصميم موقع ووردبريس احترافي لشركتي في الإمارات.",
   },
   {
@@ -371,7 +371,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     technicalSpecs: ["Next.js 16 (App Router)", "TypeScript", "Tailwind CSS", "Sanity CMS v3", "next-intl (7 Languages)", "Vercel Edge Network"],
     idealSectors: ["شركات التطوير والوساطة العقارية", "شركات السياحة واليخوت والسفاري", "الشركات القابضة والعلامات الكبرى", "المنصات الخدمية والتطبيقات السحابية"],
     deliveryTime: "10 إلى 20 يوم عمل",
-    startingPriceAED: "5,900 درهم إماراتي",
+    startingPriceAED: "$365",
     whatsappMsg: "مرحباً شركة Unique، أرغب في تطوير موقع إلكتروني مخصص بتقنية Next.js فائق السرعة ومتوافق مع السيو في الإمارات.",
   },
   {
@@ -394,7 +394,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     technicalSpecs: ["Ultra-Fast Next.js / HTML5 / Elementor", "Server-Side Pixel Tracking", "CRO Funnel Layout", "Direct WhatsApp API", "Mobile-First UI"],
     idealSectors: ["الحملات الإعلانية للمنتجات والعروض", "عيادات التجميل والأسنان والليزر", "حملات العقارات ومشاريع الخارطة", "خدمات الصيانة والتنظيف والسيارات"],
     deliveryTime: "3 إلى 5 أيام عمل",
-    startingPriceAED: "1,500 درهم إماراتي",
+    startingPriceAED: "$220",
     whatsappMsg: "مرحباً شركة Unique، أرغب في تصميم صفحة هبوط إعلانية (Landing Page) عالية التحويل لحملاتي في الإمارات.",
   },
   {
@@ -417,7 +417,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     technicalSpecs: ["Shopify Liquid / OS 2.0", "Headless Next.js Storefront", "Tabby & Tamara Integration", "Stripe UAE & Paymob", "Shopify SEO"],
     idealSectors: ["براندات العطور والبخور والتجميل", "متاجر الأزياء والعبايات والمجوهرات", "الإلكترونيات والإكسسوارات", "المتاجر المستهدفة للسوق الإماراتي والعالمي"],
     deliveryTime: "7 إلى 14 يوم عمل",
-    startingPriceAED: "3,900 درهم إماراتي",
+    startingPriceAED: "$365",
     whatsappMsg: "مرحباً شركة Unique، أرغب في إنشاء وتصميم متجر شوبيفاي (Shopify) احترافي متكامل في الإمارات.",
   },
   {
@@ -440,7 +440,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     technicalSpecs: ["Salla Twilight Engine", "Custom CSS3 & JS Styling", "Tabby & Tamara Ready", "GCC Shipping Sync", "Salla SEO Optimization"],
     idealSectors: ["التجار ورواد الأعمال في الإمارات والخليج", "متاجر الهدايا والمنتجات المتنوعة", "متاجر القهوة والتمور والمواد الغذائية", "المنتجات الرقمية والبطاقات"],
     deliveryTime: "5 إلى 10 أيام عمل",
-    startingPriceAED: "2,400 درهم إماراتي",
+    startingPriceAED: "$290",
     whatsappMsg: "مرحباً شركة Unique، أرغب في تصميم وتخصيص متجر احترافي على منصة سلة (Salla) في الإمارات.",
   },
   {
@@ -463,7 +463,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     technicalSpecs: ["EasyOrder Platform", "One-Page COD Funnel", "Bundle & Upsell Rules", "CAPI & Pixels Integration", "Google Sheets & Courier Sync"],
     idealSectors: ["تجار الدفع عند الاستلام (COD) في الإمارات", "المسوقون بالأداء وDropshipping", "منتجات الترند والأجهزة المنزلية والتجميل", "العروض السريعة والباقات الترويجية"],
     deliveryTime: "3 إلى 7 أيام عمل",
-    startingPriceAED: "1,800 درهم إماراتي",
+    startingPriceAED: "$220",
     whatsappMsg: "مرحباً شركة Unique، أرغب في تصميم وتجهيز متجر إيزي أوردر (EasyOrder) احترافي للبيع في الإمارات.",
   },
 ];
@@ -808,7 +808,7 @@ const PRICING_PACKAGES_AED: PricingPackageAED[] = [
     id: "pkg-landing-easyorder",
     name: "باقة صفحات الهبوط ومتاجر البيع السريع (Landing Page / EasyOrder)",
     platformTag: "Landing Pages & EasyOrder COD",
-    priceAED: "1,650",
+    priceAED: "$220",
     subtitle: "الحل الأسرع والأقوى لإطلاق حملاتك الإعلانية على تيك توك وسناب شات وجوجل في الإمارات ومضاعفة الطلبات اليومية.",
     isFeatured: false,
     features: [
@@ -824,13 +824,13 @@ const PRICING_PACKAGES_AED: PricingPackageAED[] = [
       "ضبط كامل للـ Meta Tags و OpenGraph للمشاركة الاحترافية",
     ],
     bonusIncluded: "دعم فني مجاني لمدة شهرين + تعديلات مرنة لتحسين أداء الحملة",
-    whatsappOrderMsg: "مرحباً شركة Unique، أرغب في طلب (باقة صفحات الهبوط / متجر إيزي أوردر) بسعر 1,650 درهم.",
+    whatsappOrderMsg: "مرحباً شركة Unique، أرغب في طلب (باقة صفحات الهبوط / متجر إيزي أوردر) بسعر $220.",
   },
   {
     id: "pkg-wordpress-salla",
     name: "باقة مواقع الشركات ومتاجر سلة (WordPress Pro / Salla)",
     platformTag: "WordPress & Elementor Pro / Salla Store",
-    priceAED: "3,400",
+    priceAED: "$290",
     subtitle: "مثالية للشركات الخدمية والعيادات والمقاولات (ووردبريس) أو التجار الباحثين عن متجر سلة مخصص بالكامل في الإمارات.",
     isFeatured: false,
     features: [
@@ -846,13 +846,13 @@ const PRICING_PACKAGES_AED: PricingPackageAED[] = [
       "ضغط الصور وتهيئة الكاش لتحقيق سرعة 95+ على الهواتف وسطح المكتب",
     ],
     bonusIncluded: "دعم فني مجاني لمدة 3 أشهر + فيديو شرح كامل لإدارة الموقع أو المتجر",
-    whatsappOrderMsg: "مرحباً شركة Unique، أرغب في طلب (باقة موقع ووردبريس / متجر سلة الاحترافية) بسعر 3,400 درهم.",
+    whatsappOrderMsg: "مرحباً شركة Unique، أرغب في طلب (باقة موقع ووردبريس / متجر سلة الاحترافية) بسعر $290.",
   },
   {
     id: "pkg-nextjs-shopify-pro",
     name: "باقة القمة: مواقع Next.js المخصصة ومتاجر شوبيفاي (Next.js / Shopify Pro)",
     platformTag: "Next.js 16 Custom / Full Shopify Store + Advanced SEO",
-    priceAED: "5,900",
+    priceAED: "$365",
     subtitle: "الاختيار الأول للشركات الطموحة والبراندات في دبي وأبوظبي الباحثة عن أقصى سرعة (99/100)، فخامة التصميم، وتصدر نتائج جوجل.",
     isFeatured: true,
     features: [
@@ -869,7 +869,7 @@ const PRICING_PACKAGES_AED: PricingPackageAED[] = [
       "تهيئة المحتوى والترويسات (H1-H3) لتصدر الكلمات المفتاحية التنافسية في الإمارات",
     ],
     bonusIncluded: "دعم فني مجاني لمدة 6 أشهر + ملكية كاملة 100% للكود المصدري والحسابات",
-    whatsappOrderMsg: "مرحباً شركة Unique، أرغب في حجز (باقة القمة: موقع Next.js / متجر شوبيفاي المتكامل) بسعر 5,900 درهم.",
+    whatsappOrderMsg: "مرحباً شركة Unique، أرغب في حجز (باقة القمة: موقع Next.js / متجر شوبيفاي المتكامل) بسعر $365.",
   },
 ];
 
@@ -991,7 +991,7 @@ const jsonLdSchemas = [
       { "@type": "City", name: "Umm Al Quwain" },
       { "@type": "Country", name: "United Arab Emirates" },
     ],
-    priceRange: "AED 1500 - AED 15000",
+    priceRange: "$220 - $365+",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -1197,7 +1197,7 @@ export default function UaeWebDesignPage() {
               تغطية مدن الإمارات
             </a>
             <a href="#pricing-section" className="transition-colors hover:text-amber-400">
-              الباقات والأسعار (AED)
+              الباقات والأسعار (USD)
             </a>
             <a href="#faq-section" className="transition-colors hover:text-cyan-400">
               الأسئلة الشائعة
@@ -2167,7 +2167,7 @@ export default function UaeWebDesignPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 11: TRANSPARENT PRICING PACKAGES IN AED
+          SECTION 11: TRANSPARENT PRICING PACKAGES IN USD
       ===================================================================== */}
       <section
         id="pricing-section"
@@ -2175,7 +2175,7 @@ export default function UaeWebDesignPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="باقات استثمارية واضحة وشاملة بالدرهم الإماراتي"
+            badge="باقات استثمارية واضحة وشاملة بالدولار الأمريكي"
             title="أسعار وباقات تصميم المواقع والمتاجر"
             highlightedWord="وصفحات الهبوط في الإمارات"
             subtitle="اختر الباقة المناسبة لمشروعك وتواصل معنا مباشرة عبر واتساب للبدء فوراً. جميع الباقات تشمل تهيئة السيو، التوافق مع الجوال، والملكية الكاملة."
@@ -2215,7 +2215,7 @@ export default function UaeWebDesignPage() {
                         {pkg.priceAED}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        درهم إماراتي
+                        دولار
                       </span>
                     </div>
                   </div>

@@ -18,8 +18,8 @@ export default function HomePricing() {
       title: pText.basicTitle || 'الباقة الأساسية',
       subtitle: pText.basicSub || 'إدارة احترافية لحضورك وزيادة مبيعاتك',
       image: '/price.webp',
-      price: '6,000',
-      oldPrice: '10,000',
+      price: '110',
+      oldPrice: '180',
       badge: pText.badgeDiscount40 || 'خصم 40%',
       features: [
         locale === 'ar' ? 'إدارة السوشيال ميديا' : 'Social Media Management',
@@ -32,8 +32,8 @@ export default function HomePricing() {
       title: pText.proTitle || 'الباقة الاحترافية',
       subtitle: pText.proSub || 'إدارة احترافية لحضورك وزيادة مبيعاتك',
       image: '/pricee.webp',
-      price: '9,000',
-      oldPrice: '12,000',
+      price: '165',
+      oldPrice: '220',
       badge: pText.badgeDiscount25 || 'خصم 25%',
       features: [
         locale === 'ar' ? 'إدارة السوشيال ميديا' : 'Social Media Management',
@@ -46,8 +46,8 @@ export default function HomePricing() {
       title: pText.eliteTitle || 'باقة النخبة',
       subtitle: pText.eliteSub || 'باقة النخبة لأقوى حضور وتفاعل',
       image: '/priceee.webp',
-      price: '11,000',
-      oldPrice: '15,000',
+      price: '200',
+      oldPrice: '275',
       badge: pText.badgeDiscount27 || 'خصم 27%',
       features: [
         locale === 'ar' ? 'إدارة السوشيال ميديا' : 'Social Media Management',
@@ -60,14 +60,14 @@ export default function HomePricing() {
       title: pText.reelsTitle || 'باقات الريلز',
       subtitle: pText.reelsSub || 'محتوى احترافي وجودة عالية وتفاعل أكبر',
       image: '/priceeee.webp',
-      price: '75 - 1500',
+      price: '1.5 - 27',
       oldPrice: '',
       badge: pText.badgeReels || 'عروض الريلز',
       features: [
-        locale === 'ar' ? 'ريلز واحد (75 جنيه)' : 'Single Reel (75 EGP)',
-        locale === 'ar' ? 'باقة 10 ريلز (700 جنيه - وفر 50ج)' : '10 Reels (700 EGP - Save 50)',
-        locale === 'ar' ? 'باقة 20 ريلز (1200 جنيه - وفر 300ج)' : '20 Reels (1200 EGP - Save 300)',
-        locale === 'ar' ? 'باقة 30 ريلز (1500 جنيه - وفر 750ج)' : '30 Reels (1500 EGP - Save 750)',
+        locale === 'ar' ? 'ريلز واحد ($1.5)' : 'Single Reel ($1.5)',
+        locale === 'ar' ? 'باقة 10 ريلز ($12 - وفر $3)' : '10 Reels ($12 - Save $3)',
+        locale === 'ar' ? 'باقة 20 ريلز ($22 - وفر $8)' : '20 Reels ($22 - Save $8)',
+        locale === 'ar' ? 'باقة 30 ريلز ($27 - وفر $18)' : '30 Reels ($27 - Save $18)',
       ]
     },
   ];
@@ -119,7 +119,7 @@ export default function HomePricing() {
                   
                   <div className={`flex items-baseline gap-2 mb-4 bg-black/40 p-3 rounded-xl border border-neutral-800 ${locale === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <span className="text-2xl font-black text-blue-400">{pkg.price}</span>
-                    <span className="text-xs text-zinc-400">{locale === 'ar' ? 'جنيه' : 'EGP'}</span>
+                    <span className="text-xs text-zinc-400">{locale === 'ar' ? 'دولار' : 'USD'}</span>
                     {pkg.oldPrice && <span className={`text-xs text-red-400 line-through ${locale === 'ar' ? 'mr-auto' : 'ml-auto'}`}>{pkg.oldPrice}</span>}
                   </div>
 

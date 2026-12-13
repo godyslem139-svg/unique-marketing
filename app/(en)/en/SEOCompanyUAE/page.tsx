@@ -725,8 +725,8 @@ const UAE_SEO_PACKAGES_AED: UaeSeoPackageAED[] = [
     id: "aed-en-growth",
     packageName: "UAE Growth & Local SEO Plan",
     badgeText: "Ideal for Emerging Businesses, Clinics & Service Websites in UAE",
-    priceAED: "2,200",
-    billingCycle: "AED / Month (Flexible — No Lock-In Contracts)",
+    priceAED: "$250",
+    billingCycle: "USD / Month (Flexible — No Lock-In Contracts)",
     idealFor: "Service companies, medical clinics, law firms, and local businesses in Dubai, Abu Dhabi, or Sharjah",
     isPopular: false,
     keywordsCount: "Up to 20 High-Intent Commercial & Local Keywords in UAE",
@@ -743,14 +743,14 @@ const UAE_SEO_PACKAGES_AED: UaeSeoPackageAED[] = [
       "Internal linking silo setup & WebP/AVIF image compression",
     ],
     reportingAndSupport: "Detailed monthly Google Search Console report + Direct WhatsApp support",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (UAE Growth & Local SEO Plan - 2,200 AED/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (UAE Growth & Local SEO Plan - $250/mo).",
   },
   {
     id: "aed-en-domination",
     packageName: "Market Domination & E-Commerce SEO Plan",
     badgeText: "Most Popular for Dubai/Abu Dhabi Companies & Shopify / Salla Stores",
-    priceAED: "3,800",
-    billingCycle: "AED / Month (Complete Revenue-Driven Bilingual SEO Suite)",
+    priceAED: "$450",
+    billingCycle: "USD / Month (Complete Revenue-Driven Bilingual SEO Suite)",
     idealFor: "E-Commerce stores (Shopify, WooCommerce, Salla), real estate brokers, aesthetic clinics, and B2B firms",
     isPopular: true,
     keywordsCount: "Up to 45 Competitive Bilingual (EN/AR) Commercial Keywords in UAE",
@@ -767,14 +767,14 @@ const UAE_SEO_PACKAGES_AED: UaeSeoPackageAED[] = [
       "Monthly competitor tracking & new keyword opportunity capture on Google.ae",
     ],
     reportingAndSupport: "Bi-weekly & monthly verified GSC/GA4 reports + Dedicated Account Manager on WhatsApp",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (UAE Market Domination & E-Commerce SEO Plan - 3,800 AED/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (UAE Market Domination & E-Commerce SEO Plan - $450/mo).",
   },
   {
     id: "aed-en-enterprise",
     packageName: "Enterprise & Multilingual Authority Plan",
     badgeText: "For Real Estate Developers, Mega Stores & Multilingual Portals",
-    priceAED: "6,500",
-    billingCycle: "AED / Month (Custom Full-Scale UAE & Global Leadership)",
+    priceAED: "$850",
+    billingCycle: "USD / Month (Custom Full-Scale UAE & Global Leadership)",
     idealFor: "Large e-commerce brands, off-plan real estate portals, luxury yacht/travel platforms, and multi-branch groups",
     isPopular: false,
     keywordsCount: "Unlimited Keyword Clusters (80+ Priority Commercial Terms Across Languages)",
@@ -791,7 +791,7 @@ const UAE_SEO_PACKAGES_AED: UaeSeoPackageAED[] = [
       "Custom live ROI, lead attribution, and Google Search Console performance dashboard",
     ],
     reportingAndSupport: "Weekly strategy calls & live reporting + 24/7 VIP engineering & SEO support",
-    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (UAE Enterprise & Multilingual SEO Plan - 6,500 AED/mo).",
+    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (UAE Enterprise & Multilingual SEO Plan - $850/mo).",
   },
 ];
 
@@ -864,7 +864,7 @@ const jsonLdSchemas = [
       { "@type": "City", name: "Umm Al Quwain" },
       { "@type": "Country", name: "United Arab Emirates" },
     ],
-    priceRange: "AED 2200 - AED 6500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -889,7 +889,7 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "UAE Monthly SEO Packages (AED)",
+      name: "UAE Monthly SEO Packages (USD)",
       itemListElement: UAE_SEO_PACKAGES_AED.map((pkg) => ({
         "@type": "Offer",
         itemOffered: {
@@ -897,8 +897,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "AED",
-        price: pkg.priceAED.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceAED.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1060,7 +1060,7 @@ export default function UaeSeoEnglishPage() {
               7 Emirates
             </a>
             <a href="#pricing-aed" className="transition-colors hover:text-amber-400">
-              Pricing (AED)
+              Pricing (USD)
             </a>
             <a href="#faq-uae" className="transition-colors hover:text-cyan-400">
               FAQ
@@ -1845,7 +1845,7 @@ export default function UaeSeoEnglishPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 9: TRANSPARENT SEO PACKAGES IN UAE DIRHAMS (AED)
+          SECTION 9: TRANSPARENT SEO PACKAGES IN US DOLLARS (USD)
       ===================================================================== */}
       <section
         id="pricing-aed"
@@ -1855,7 +1855,7 @@ export default function UaeSeoEnglishPage() {
           <SectionHeader
             badge="Transparent Investment — High-ROI Monthly Plans"
             title="UAE SEO Packages & Pricing"
-            highlightedWord="in UAE Dirhams (AED)"
+            highlightedWord="in US Dollars (USD)"
             subtitle="Choose the plan aligned with your growth goals in Dubai, Abu Dhabi, or Sharjah and message our engineering & SEO team on WhatsApp to start today."
           />
 
@@ -1892,7 +1892,7 @@ export default function UaeSeoEnglishPage() {
                         {pkg.priceAED}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        AED / Month
+                        USD / Month
                       </span>
                     </div>
                     <p className="mt-1.5 text-[11px] font-bold text-emerald-300">

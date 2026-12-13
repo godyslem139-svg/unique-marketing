@@ -164,7 +164,7 @@ export const metadata: Metadata = {
   title:
     "Web Design Company in Egypt | Next.js & WordPress — UNIQUE",
   description:
-    "Top web design and development company in Egypt building ultra-fast Next.js, WordPress, WooCommerce, Shopify & EasyOrder websites. 98+ PageSpeed, Paymob, Fawry, InstaPay & Bosta integration, and transparent EGP packages starting at 8,500 EGP.",
+    "Top web design and development company in Egypt building ultra-fast Next.js, WordPress, WooCommerce, Shopify & EasyOrder websites. 98+ PageSpeed, Paymob, Fawry, InstaPay & Bosta integration, and transparent USD packages starting at $220.",
   keywords: [
     "Web Design Company in Egypt",
     "Best Web Development Agency Egypt",
@@ -322,8 +322,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "egp",
-    value: "8,500 EGP",
-    title: "Transparent EGP Packages",
+    value: "$220",
+    title: "Transparent USD Packages",
     subtitle: "Clear pricing for corporate sites & stores with Paymob, Fawry, InstaPay, ValU, and Bosta ready.",
     accent: "amber",
   },
@@ -904,8 +904,8 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
     id: "starter-corporate",
     packageName: "Starter Corporate Package",
     badgeText: "Startups & Service Firms",
-    priceEGP: "8,500",
-    billingCycle: "EGP / One-Time Payment",
+    priceEGP: "$220",
+    billingCycle: "USD / One-Time Payment",
     idealFor:
       "Ideal for corporate profiles, clinics, consulting offices, and service companies needing a fast, credible, SEO-ready web presence.",
     isPopular: false,
@@ -923,14 +923,14 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
       "Google Analytics GA4 & Google Search Console connected",
     ],
     ownershipAndSupport: "100% full ownership + 3 months complimentary technical support.",
-    whatsappMsg: "Hello UNIQUE! I would like to inquire about the Starter Corporate Package (8,500 EGP).",
+    whatsappMsg: "Hello UNIQUE! I would like to inquire about the Starter Corporate Package ($220).",
   },
   {
     id: "growth-store-pro",
     packageName: "Growth Store / Bilingual Pro",
     badgeText: "Most Popular in Egypt",
-    priceEGP: "18,500",
-    billingCycle: "EGP / One-Time Payment",
+    priceEGP: "$290",
+    billingCycle: "USD / One-Time Payment",
     idealFor:
       "Best for Egyptian e-commerce brands or growing companies requiring a full online store or bilingual AR/EN corporate site built for ads & SEO.",
     isPopular: true,
@@ -948,14 +948,14 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
       "Domain + high-performance hosting + SSL + business emails (Year 1)",
     ],
     ownershipAndSupport: "100% full ownership + team training + 6 months complimentary support.",
-    whatsappMsg: "Hello UNIQUE! I want to book the Growth Store / Bilingual Pro Package (18,500 EGP).",
+    whatsappMsg: "Hello UNIQUE! I want to book the Growth Store / Bilingual Pro Package ($290).",
   },
   {
     id: "enterprise-nextjs",
     packageName: "Enterprise Custom (Next.js)",
     badgeText: "Real Estate, Export & Portals",
-    priceEGP: "35,000",
-    billingCycle: "EGP / Starting From",
+    priceEGP: "$750",
+    billingCycle: "USD / Starting From",
     idealFor:
       "Engineered for real estate developers, export factories, multilingual tourism portals, and enterprises demanding peak speed & custom Next.js + Sanity.",
     isPopular: false,
@@ -973,7 +973,7 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
       "Custom API integrations with local/international payment & ERP tools",
     ],
     ownershipAndSupport: "Full GitHub repository handover + 12 months priority support & maintenance.",
-    whatsappMsg: "Hello UNIQUE! I want to discuss an Enterprise Custom Next.js project (starting 35,000 EGP).",
+    whatsappMsg: "Hello UNIQUE! I want to discuss an Enterprise Custom Next.js project (starting $750).",
   },
 ];
 
@@ -981,7 +981,7 @@ const EGYPT_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "Egypt Market Pricing",
     q: "How much does a professional website cost in Egypt in 2026?",
-    a: "In Egypt, professional corporate websites typically range from 8,500 to 18,000 EGP, full e-commerce stores integrated with Paymob and Bosta range from 15,000 to 35,000 EGP, and custom-engineered Next.js platforms for real estate, export, or multilingual tourism start from 35,000 EGP depending on scope.",
+    a: "In Egypt, professional corporate websites typically range from $220 to $290, full e-commerce stores integrated with Paymob and Bosta range from $290 to $750, and custom-engineered Next.js platforms for real estate, export, or multilingual tourism start from $750 depending on scope.",
   },
   {
     tag: "Choosing Your Stack",
@@ -1004,7 +1004,7 @@ const EGYPT_WEB_FAQS: EgyptWebFaq[] = [
   {
     id: "faq-1",
     category: "Pricing & Scope",
-    question: "Do your EGP packages include domain, hosting, and SSL security?",
+    question: "Do your USD packages include domain, hosting, and SSL security?",
     answer:
       "Yes. Our web design packages include an official .com domain, fast reliable hosting, HTTPS/SSL security certificate, and branded business emails for the first year, with transparent annual renewal rates shared upfront.",
   },
@@ -1075,7 +1075,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/en/WebsiteDesignCompanyEgypt",
     telephone: "+201270506511",
     email: "info@uniquee-ws.com",
-    priceRange: "8,500 EGP - 35,000+ EGP",
+    priceRange: "$220 - $750+",
     areaServed: [
       { "@type": "Country", name: "Egypt" },
       { "@type": "City", name: "Cairo" },
@@ -1095,12 +1095,12 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Egypt Web Design & E-Commerce Packages (EGP)",
+      name: "Egypt Web Design & E-Commerce Packages (USD)",
       itemListElement: EGYPT_WEB_PACKAGES_EGP.map((pkg) => ({
         "@type": "Offer",
         name: pkg.packageName,
-        price: pkg.priceEGP.replace(/,/g, ""),
-        priceCurrency: "EGP",
+        price: pkg.priceEGP.replace(/[^0-9.]/g, ""),
+        priceCurrency: "USD",
         description: pkg.idealFor,
       })),
     },
@@ -1238,7 +1238,7 @@ export default function EgyptWebDesignEnglishPage() {
               QA Standards
             </a>
             <a href="#packages" className="hover:text-cyan-300 transition">
-              EGP Packages
+              USD Packages
             </a>
             <a href="#faq" className="hover:text-cyan-300 transition">
               FAQ
@@ -1346,7 +1346,7 @@ export default function EgyptWebDesignEnglishPage() {
                   href="#packages"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl border border-neutral-700 hover:border-cyan-400/60 bg-neutral-950 text-white font-bold text-base transition"
                 >
-                  <span>View EGP Packages</span>
+                  <span>View USD Packages</span>
                   <ArrowRight className="w-4 h-4 text-cyan-400" />
                 </a>
               </div>
@@ -1863,7 +1863,7 @@ export default function EgyptWebDesignEnglishPage() {
                     ✓ [Ownership] Client Domain + SSL + Full Source Code Handover Verified
                   </div>
                   <div className="text-blue-300">
-                    ✓ [Schema JSON-LD] ProfessionalService + OfferCatalog (EGP) + FAQ Valid
+                    ✓ [Schema JSON-LD] ProfessionalService + OfferCatalog (USD) + FAQ Valid
                   </div>
                   <div className="text-amber-300">
                     ✓ [Multilingual] en-EG (LTR) &lt;-&gt; ar-EG (RTL) Reciprocal Hreflang Ready
@@ -1965,14 +1965,14 @@ export default function EgyptWebDesignEnglishPage() {
       </section>
 
       {/* ====================================================================
-          10. TRANSPARENT EGP PACKAGES
+          10. TRANSPARENT USD PACKAGES
       ==================================================================== */}
       <section id="packages" className="py-20 lg:py-24 border-b border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Transparent Egypt Pricing"
             title="Web Design & Store Packages"
-            highlight="in Egyptian Pounds (EGP)"
+            highlight="in US Dollars (USD)"
             subtitle="Clear scope, 100% ownership, and zero hidden fees. Pick the package that matches your growth stage."
           />
 
@@ -2071,7 +2071,7 @@ export default function EgyptWebDesignEnglishPage() {
             badge="AI Search & Founder Q&A"
             title="Questions Egyptian Founders Ask"
             highlight="ChatGPT & Google Before Hiring"
-            subtitle="Direct, structured answers on 2026 EGP pricing, choosing your tech stack, payment gateways, and full ownership."
+            subtitle="Direct, structured answers on 2026 USD pricing, choosing your tech stack, payment gateways, and full ownership."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-20">
@@ -2150,7 +2150,7 @@ export default function EgyptWebDesignEnglishPage() {
           <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#0B1730] via-[#070D1A] to-[#051418] border border-blue-500/35 p-8 sm:p-12 lg:p-14 text-center shadow-2xl shadow-blue-950/50">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs font-bold text-emerald-300 mb-6">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Free Technical Consultation + Detailed EGP Quote Within 24 Hours</span>
+              <span>Free Technical Consultation + Detailed USD Quote Within 24 Hours</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight mb-5">
@@ -2163,7 +2163,7 @@ export default function EgyptWebDesignEnglishPage() {
             <p className="text-base sm:text-lg text-neutral-300 max-w-2xl mx-auto leading-relaxed mb-9">
               Message us on WhatsApp with your business details and our engineering team will
               recommend the highest-ROI stack (Next.js, WordPress, or Shopify) with a transparent
-              EGP timeline and quote.
+              timeline and USD quote.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">

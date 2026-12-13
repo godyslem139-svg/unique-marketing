@@ -743,8 +743,8 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
     id: "sar-pkg-growth",
     packageName: "باقة الانطلاق والنمو (Starter & Local SEO)",
     badgeText: "مثالية للشركات الناشئة والعيادات والمواقع الخدمية",
-    priceSAR: "1,850",
-    billingCycle: "ريال سعودي / شهرياً (بدون عقود احتكار طويلة)",
+    priceSAR: "$250",
+    billingCycle: "دولار / شهرياً (بدون عقود احتكار طويلة)",
     idealFor: "المواقع الخدمية، الشركات الناشئة، العيادات، والأنشطة المحلية في الرياض أو جدة أو الدمام",
     isPopular: false,
     keywordsCount: "استهداف حتى 20 كلمة مفتاحية شرائية ومحلية",
@@ -761,14 +761,14 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "بناء خطة الربط الداخلي وتحسين الصور بصيغ WebP الحديثة",
     ],
     reportingAndSupport: "تقرير أداء شهري مفصل من Google Search Console + تواصل مباشر عبر واتساب",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة الانطلاق والنمو للسيو في السعودية - 1,850 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة الانطلاق والنمو للسيو في السعودية - $250 شهرياً).",
   },
   {
     id: "sar-pkg-domination",
     packageName: "باقة السيطرة والتصدر (Pro Business & E-Commerce SEO)",
     badgeText: "الأكثر طلباً للشركات الطموحة ومتاجر سلة وزد وشوبيفاي",
-    priceSAR: "3,200",
-    billingCycle: "ريال سعودي / شهرياً (خطة شاملة لتصدر السوق السعودي)",
+    priceSAR: "$450",
+    billingCycle: "دولار / شهرياً (خطة شاملة لتصدر السوق السعودي)",
     idealFor: "المتاجر الإلكترونية (سلة، زد، شوبيفاي)، شركات المقاولات والعقارات، والمراكز الطبية الكبرى",
     isPopular: true,
     keywordsCount: "استهداف حتى 45 كلمة مفتاحية تنافسية وشرائية في المملكة",
@@ -785,14 +785,14 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "تحليل شهري لتحركات المنافسين واقتناص الفرص والكلمات الجديدة في السوق السعودي",
     ],
     reportingAndSupport: "تقارير أداء نصف شهرية وشهرية موثقة من GSC & GA4 + مدير مشروع مخصص على واتساب",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة السيطرة والتصدر للسيو في السعودية - 3,200 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة السيطرة والتصدر للسيو في السعودية - $450 شهرياً).",
   },
   {
     id: "sar-pkg-enterprise",
     packageName: "باقة الهيمنة والمؤسسات الكبرى (Enterprise & Mega Stores)",
     badgeText: "للمتاجر الضخمة والمنصات الكبرى والسيطرة الوطنية الشاملة",
-    priceSAR: "5,500",
-    billingCycle: "ريال سعودي / شهرياً (حلول مخصصة للعلامات الرائدة)",
+    priceSAR: "$850",
+    billingCycle: "دولار / شهرياً (حلول مخصصة للعلامات الرائدة)",
     idealFor: "المتاجر الكبرى ذات مئات المنتجات، البوابات العقارية والسياحية، والشركات متعددة الفروع واللغات",
     isPopular: false,
     keywordsCount: "استهداف مفتوح (80+ كلمة مفتاحية وعناقيد بحثية كاملة)",
@@ -809,7 +809,7 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "لوحة تحكم وتقارير لحظية لمتابعة نمو الزيارات، الترتيب، والعائد المالي على الاستثمار (ROI)",
     ],
     reportingAndSupport: "اجتماعات وتقارير أسبوعية مباشرة + دعم فني واستشاري VIP على مدار الساعة",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن (باقة الهيمنة والمؤسسات الكبرى للسيو في السعودية - 5,500 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن (باقة الهيمنة والمؤسسات الكبرى للسيو في السعودية - $850 شهرياً).",
   },
 ];
 
@@ -888,7 +888,7 @@ const jsonLdSchemas = [
       { "@type": "City", name: "Madinah" },
       { "@type": "Country", name: "Saudi Arabia" },
     ],
-    priceRange: "SAR 1850 - SAR 5500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -931,8 +931,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "SAR",
-        price: pkg.priceSAR.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceSAR.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1096,7 +1096,7 @@ export default function SaudiSeoPage() {
               الرياض وجدة والمدن
             </a>
             <a href="#pricing-sar" className="transition-colors hover:text-amber-400">
-              الباقات بالريال (SAR)
+              الباقات بالدولار (USD)
             </a>
             <a href="#faq-ksa" className="transition-colors hover:text-emerald-400">
               الأسئلة الشائعة
@@ -1875,7 +1875,7 @@ export default function SaudiSeoPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 9: TRANSPARENT SEO PACKAGES IN SAUDI RIYALS (SAR)
+          SECTION 9: TRANSPARENT SEO PACKAGES IN US DOLLARS (USD)
       ===================================================================== */}
       <section
         id="pricing-sar"
@@ -1885,7 +1885,7 @@ export default function SaudiSeoPage() {
           <SectionHeader
             badge="استثمار شفاف وعائد مضاعف بدون رسوم خفية"
             title="باقات وأسعار السيو في السعودية"
-            highlightedWord="بالريال السعودي (SAR)"
+            highlightedWord="بالدولار الأمريكي (USD)"
             subtitle="اختر الباقة المناسبة لحجم موقعك أو متجرك الإلكتروني وتواصل معنا عبر واتساب لبدء العمل فوراً."
           />
 
@@ -1922,7 +1922,7 @@ export default function SaudiSeoPage() {
                         {pkg.priceSAR}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        ريال سعودي / شهرياً
+                        دولار / شهرياً
                       </span>
                     </div>
                     <p className="mt-1.5 text-[11px] font-bold text-cyan-300">

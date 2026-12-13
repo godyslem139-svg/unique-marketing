@@ -773,8 +773,8 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
     id: "jed-pkg-starter",
     packageName: "باقة جدة المحلية والانطلاق (Local & Starter SEO)",
     badgeText: "مثالية للعيادات، المكاتب، والشركات الخدمية في جدة",
-    priceSAR: "1,850",
-    billingCycle: "ريال سعودي / شهرياً (بدون عقود إلزامية طويلة)",
+    priceSAR: "$250",
+    billingCycle: "دولار / شهرياً (بدون عقود إلزامية طويلة)",
     idealFor: "الشركات الخدمية، العيادات، المطاعم، والمشاريع الناشئة المستهدفة لمدينة جدة",
     isPopular: false,
     keywordsCount: "استهداف حتى 20 كلمة مفتاحية محلية وشرائية في جدة",
@@ -791,14 +791,14 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "بناء خطة الربط الداخلي وتحسين الصور بصيغ WebP السريعة",
     ],
     reportingAndSupport: "تقرير أداء شهري مفصل من Google Search Console + دعم مباشر عبر واتساب",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة جدة المحلية والانطلاق للسيو - 1,850 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة جدة المحلية والانطلاق للسيو - $250 شهرياً).",
   },
   {
     id: "jed-pkg-pro",
     packageName: "باقة السيطرة في جدة والمتاجر (Jeddah Pro & E-Commerce SEO)",
     badgeText: "الأكثر طلباً للشركات الطموحة ومتاجر سلة وزد وشوبيفاي في جدة",
-    priceSAR: "3,200",
-    billingCycle: "ريال سعودي / شهرياً (خطة شاملة لتصدر جدة والمملكة)",
+    priceSAR: "$450",
+    billingCycle: "دولار / شهرياً (خطة شاملة لتصدر جدة والمملكة)",
     idealFor: "المتاجر الإلكترونية (سلة، زد، شوبيفاي)، شركات المقاولات والعقارات، والمجمعات الطبية في جدة",
     isPopular: true,
     keywordsCount: "استهداف حتى 45 كلمة مفتاحية تنافسية وشرائية في جدة والسعودية",
@@ -815,14 +815,14 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "تحليل شهري لتحركات المنافسين في جدة واقتناص الفرص البحثية الجديدة",
     ],
     reportingAndSupport: "تقارير أداء نصف شهرية وشهرية موثقة من GSC & GA4 + مدير مشروع مخصص على واتساب",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة السيطرة في جدة والمتاجر للسيو - 3,200 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة السيطرة في جدة والمتاجر للسيو - $450 شهرياً).",
   },
   {
     id: "jed-pkg-enterprise",
     packageName: "باقة الهيمنة الشاملة والمؤسسات (Enterprise & National KSA)",
     badgeText: "للمتاجر الكبرى والمنصات العقارية والسياحية والشركات متعددة الفروع",
-    priceSAR: "5,500",
-    billingCycle: "ريال سعودي / شهرياً (حلول مخصصة للعلامات الرائدة)",
+    priceSAR: "$850",
+    billingCycle: "دولار / شهرياً (حلول مخصصة للعلامات الرائدة)",
     idealFor: "المتاجر الضخمة، شركات التطوير العقاري والسياحة، والشركات التي تستهدف جدة والرياض وكافة مناطق المملكة",
     isPopular: false,
     keywordsCount: "استهداف مفتوح (80+ كلمة مفتاحية وعناقيد بحثية كاملة)",
@@ -839,7 +839,7 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "لوحة تحكم وتقارير لحظية لمتابعة نمو الزيارات، الترتيب، والعائد على الاستثمار (ROI)",
     ],
     reportingAndSupport: "اجتماعات وتقارير أسبوعية مباشرة + دعم فني واستشاري VIP على مدار الساعة",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن (باقة الهيمنة الشاملة والمؤسسات للسيو في جدة - 5,500 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن (باقة الهيمنة الشاملة والمؤسسات للسيو في جدة - $850 شهرياً).",
   },
 ];
 
@@ -872,7 +872,7 @@ const JEDDAH_SEO_FAQS: JeddahSeoFaq[] = [
     category: "الأسعار والتكلفة",
     question: "كم تكلفة خدمات السيو في جدة؟",
     answer:
-      "تبدأ باقات خدمات السيو الاحترافية في جدة لدى وكالة Unique من 1,850 ريال سعودي شهرياً لباقة الانطلاق والسيو المحلي، و3,200 ريال سعودي شهرياً لباقة السيطرة والمتاجر الإلكترونية (سلة، زد، شوبيفاي) والشركات التنافسية، وتصل إلى 5,500 ريال للمؤسسات والمنصات الكبرى. جميع باقاتنا شاملة للسيو التقني، المحتوى، والروابط الآمنة بدون أي رسوم خفية.",
+      "تبدأ باقات خدمات السيو الاحترافية في جدة لدى وكالة Unique من $250 شهرياً لباقة الانطلاق والسيو المحلي، و$450 شهرياً لباقة السيطرة والمتاجر الإلكترونية (سلة، زد، شوبيفاي) والشركات التنافسية، وتصل إلى $850 شهرياً للمؤسسات والمنصات الكبرى. جميع باقاتنا شاملة للسيو التقني، المحتوى، والروابط الآمنة بدون أي رسوم خفية.",
   },
   {
     id: "jfaq-2",
@@ -948,7 +948,7 @@ const jsonLdSchemas = [
       { "@type": "AdministrativeArea", name: "Makkah Province" },
       { "@type": "Country", name: "Saudi Arabia" },
     ],
-    priceRange: "SAR 1850 - SAR 5500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -973,7 +973,7 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "باقات السيو وتحسين محركات البحث في جدة (SAR)",
+      name: "باقات السيو وتحسين محركات البحث في جدة (USD)",
       itemListElement: JEDDAH_SEO_PACKAGES_SAR.map((pkg) => ({
         "@type": "Offer",
         itemOffered: {
@@ -981,8 +981,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "SAR",
-        price: pkg.priceSAR.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceSAR.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1152,7 +1152,7 @@ export default function JeddahSeoPage() {
               القطاعات المستهدفة
             </a>
             <a href="#jeddah-pricing" className="transition-colors hover:text-amber-400">
-              الباقات بالريال (SAR)
+              الباقات بالدولار (USD)
             </a>
             <a href="#jeddah-faq" className="transition-colors hover:text-cyan-400">
               الأسئلة الشائعة
@@ -1957,7 +1957,7 @@ export default function JeddahSeoPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 9: TRANSPARENT JEDDAH SEO PACKAGES IN SAR
+          SECTION 9: TRANSPARENT JEDDAH SEO PACKAGES IN USD
       ===================================================================== */}
       <section
         id="jeddah-pricing"
@@ -1965,9 +1965,9 @@ export default function JeddahSeoPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="باقات شفافة بالريال السعودي وعائد مضاعف"
+            badge="باقات شفافة بالدولار الأمريكي وعائد مضاعف"
             title="باقات وأسعار شركة سيو في جدة"
-            highlightedWord="بالريال السعودي (SAR)"
+            highlightedWord="بالدولار الأمريكي (USD)"
             subtitle="اختر الباقة المناسبة لنشاطك التجاري أو متجرك الإلكتروني في جدة وابدأ رحلة التصدر معنا اليوم."
           />
 
@@ -2004,7 +2004,7 @@ export default function JeddahSeoPage() {
                         {pkg.priceSAR}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        ريال سعودي / شهرياً
+                        دولار / شهرياً
                       </span>
                     </div>
                     <p className="mt-1.5 text-[11px] font-bold text-emerald-300">

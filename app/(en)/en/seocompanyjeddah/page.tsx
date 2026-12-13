@@ -770,8 +770,8 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
     id: "jed-en-pkg-starter",
     packageName: "Jeddah Local & Starter SEO Plan",
     badgeText: "Ideal for Clinics, Offices & Local Service Companies in Jeddah",
-    priceSAR: "1,850",
-    billingCycle: "SAR / Month (Flexible — No Lock-In Contracts)",
+    priceSAR: "$250",
+    billingCycle: "USD / Month (Flexible — No Lock-In Contracts)",
     idealFor: "Service businesses, medical clinics, restaurants, and emerging brands targeting Jeddah",
     isPopular: false,
     keywordsCount: "Up to 20 High-Intent Local & Commercial Keywords in Jeddah",
@@ -788,14 +788,14 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "Internal linking silo setup & WebP image compression",
     ],
     reportingAndSupport: "Detailed monthly Google Search Console report + Direct WhatsApp support",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Jeddah Local & Starter SEO Plan - 1,850 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Jeddah Local & Starter SEO Plan - $250/mo).",
   },
   {
     id: "jed-en-pkg-pro",
     packageName: "Jeddah Market Domination & E-Commerce Plan",
     badgeText: "Most Popular for Ambitious Jeddah Companies & Salla / Zid / Shopify Stores",
-    priceSAR: "3,200",
-    billingCycle: "SAR / Month (Complete Revenue-Driven Jeddah & KSA Suite)",
+    priceSAR: "$450",
+    billingCycle: "USD / Month (Complete Revenue-Driven Jeddah & KSA Suite)",
     idealFor: "E-Commerce stores (Salla, Zid, Shopify), contracting & real estate firms, and medical centers in Jeddah",
     isPopular: true,
     keywordsCount: "Up to 45 Competitive Commercial & Local Keywords in Jeddah & KSA",
@@ -812,14 +812,14 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "Monthly competitor tracking in Jeddah & new keyword opportunity capture",
     ],
     reportingAndSupport: "Bi-weekly & monthly verified GSC/GA4 reports + Dedicated Account Manager on WhatsApp",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Jeddah Market Domination & E-Commerce SEO Plan - 3,200 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Jeddah Market Domination & E-Commerce SEO Plan - $450/mo).",
   },
   {
     id: "jed-en-pkg-enterprise",
     packageName: "Enterprise & National KSA Authority Plan",
     badgeText: "For Mega Stores, Real Estate Developers & Multi-Branch Groups",
-    priceSAR: "5,500",
-    billingCycle: "SAR / Month (Custom Full-Scale Market Leadership)",
+    priceSAR: "$850",
+    billingCycle: "USD / Month (Custom Full-Scale Market Leadership)",
     idealFor: "Large e-commerce catalogs, real estate/tourism portals, and enterprises targeting Jeddah, Riyadh & all KSA",
     isPopular: false,
     keywordsCount: "Unlimited Keyword Clusters (80+ Priority Commercial Terms)",
@@ -836,7 +836,7 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "Custom live ROI, lead attribution, and ranking dashboard",
     ],
     reportingAndSupport: "Weekly strategy calls & live reporting + 24/7 VIP engineering & SEO support",
-    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (Jeddah Enterprise & National SEO Plan - 5,500 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (Jeddah Enterprise & National SEO Plan - $850/mo).",
   },
 ];
 
@@ -869,7 +869,7 @@ const JEDDAH_SEO_FAQS: JeddahSeoFaq[] = [
     category: "Pricing & Plans",
     question: "How much do professional SEO services cost in Jeddah?",
     answer:
-      "Our transparent monthly SEO packages in Jeddah start at 1,850 SAR/month for the Local & Starter Plan, 3,200 SAR/month for our popular Market Domination & E-Commerce Plan (for Salla, Zid, Shopify, clinics, and contracting firms), and 5,500 SAR/month for Enterprise & National campaigns. Every plan includes technical engineering, content, and safe White-Hat link building with zero hidden fees.",
+      "Our transparent monthly SEO packages in Jeddah start at $250/month for the Local & Starter Plan, $450/month for our popular Market Domination & E-Commerce Plan (for Salla, Zid, Shopify, clinics, and contracting firms), and $850/month for Enterprise & National campaigns. Every plan includes technical engineering, content, and safe White-Hat link building with zero hidden fees.",
   },
   {
     id: "jfaq-en-2",
@@ -945,7 +945,7 @@ const jsonLdSchemas = [
       { "@type": "AdministrativeArea", name: "Makkah Province" },
       { "@type": "Country", name: "Saudi Arabia" },
     ],
-    priceRange: "SAR 1850 - SAR 5500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -970,7 +970,7 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Jeddah Monthly SEO Packages (SAR)",
+      name: "Jeddah Monthly SEO Packages (USD)",
       itemListElement: JEDDAH_SEO_PACKAGES_SAR.map((pkg) => ({
         "@type": "Offer",
         itemOffered: {
@@ -978,8 +978,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "SAR",
-        price: pkg.priceSAR.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceSAR.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1147,7 +1147,7 @@ export default function JeddahSeoEnglishPage() {
               Sectors
             </a>
             <a href="#jeddah-pricing" className="transition-colors hover:text-amber-400">
-              Pricing (SAR)
+              Pricing (USD)
             </a>
             <a href="#jeddah-faq" className="transition-colors hover:text-cyan-400">
               FAQ
@@ -1961,7 +1961,7 @@ export default function JeddahSeoEnglishPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 9: TRANSPARENT JEDDAH SEO PACKAGES IN SAR
+          SECTION 9: TRANSPARENT JEDDAH SEO PACKAGES IN USD
       ===================================================================== */}
       <section
         id="jeddah-pricing"
@@ -1971,7 +1971,7 @@ export default function JeddahSeoEnglishPage() {
           <SectionHeader
             badge="Transparent Investment — High-ROI Monthly Plans"
             title="Jeddah SEO Packages & Pricing"
-            highlightedWord="in Saudi Riyals (SAR)"
+            highlightedWord="in US Dollars (USD)"
             subtitle="Select the package aligned with your business goals in Jeddah and message our team on WhatsApp to start immediately."
           />
 
@@ -2008,7 +2008,7 @@ export default function JeddahSeoEnglishPage() {
                         {pkg.priceSAR}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        SAR / Month
+                        USD / Month
                       </span>
                     </div>
                     <p className="mt-1.5 text-[11px] font-bold text-emerald-300">

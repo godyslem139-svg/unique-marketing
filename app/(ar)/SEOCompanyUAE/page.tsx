@@ -791,8 +791,8 @@ const PRICING_TIERS: PricingTier[] = [
     name: "باقة الانطلاق المحلي (Local & SME Starter)",
     tagline: "مثالية للشركات الناشئة والأنشطة الخدمية في إمارة محددة (مثل دبي أو أبوظبي)",
     category: "sme",
-    monthlyPriceAed: "3,200",
-    vatNote: "درهم إماراتي / شهرياً",
+    monthlyPriceAed: "$250",
+    vatNote: "دولار / شهرياً",
     popular: false,
     targetAudience: "العيادات الفردية، مكاتب الخدمات المحلية، والشركات الناشئة",
     keywordsCount: "حتى 30 كلمة مفتاحية تجارية",
@@ -816,8 +816,8 @@ const PRICING_TIERS: PricingTier[] = [
     name: "باقة النمو التنافسي (UAE Business Pro)",
     tagline: "الباقة الأكثر طلباً للشركات والمتاجر الطامحة للسيطرة على البحث في دبي والإمارات",
     category: "sme",
-    monthlyPriceAed: "5,500",
-    vatNote: "درهم إماراتي / شهرياً",
+    monthlyPriceAed: "$450",
+    vatNote: "دولار / شهرياً",
     popular: true,
     targetAudience: "شركات الخدمات، العيادات الطبية، المتاجر المتوسطة، وشركات B2B",
     keywordsCount: "حتى 70 كلمة مفتاحية (عربي + إنجليزي)",
@@ -841,8 +841,8 @@ const PRICING_TIERS: PricingTier[] = [
     name: "باقة الهيمنة المؤسسية (Enterprise & E-Commerce Scale)",
     tagline: "حلول سيو وبرمجة متكاملة للقطاعات شديدة المنافسة (العقارات، المتاجر الكبرى، والمؤسسات)",
     category: "enterprise",
-    monthlyPriceAed: "9,500",
-    vatNote: "درهم إماراتي / شهرياً",
+    monthlyPriceAed: "$850",
+    vatNote: "دولار / شهرياً",
     popular: false,
     targetAudience: "شركات التطوير العقاري، المتاجر الإلكترونية الكبرى، والمجموعات الطبية",
     keywordsCount: "150+ كلمة مفتاحية استراتيجية",
@@ -991,8 +991,8 @@ const FAQ_ITEMS: FaqItem[] = [
     category: "pricing",
     question: "كم تبلغ تكلفة خدمات السيو (SEO) في دبي والإمارات شهرياً؟",
     answer:
-      "تتراوح تكلفة خدمات تحسين محركات البحث الاحترافية في السوق الإماراتي عادةً بين 3,200 درهم و 9,500+ درهم إماراتي شهرياً بحسب حجم الموقع، شدة المنافسة في القطاع (مثل العقارات أو التجميل أو التجارة الإلكترونية)، وعدد اللغات والمدن المستهدفة. في Unique نعتمد تسعيراً شفافاً ومعلناً بدون رسوم خفية، مع تحديد دقيق لمخرجات كل شهر من الصفحات المحسنة، المقالات، والروابط الخلفية قبل البدء.",
-    keyTakeaway: "باقات واضحة تبدأ من 3,200 د.إ شهرياً بمخرجات محددة وعقود مرنة.",
+      "تتراوح تكلفة خدمات تحسين محركات البحث الاحترافية في السوق الإماراتي عادةً بين $250 و $850 شهرياً بحسب حجم الموقع، شدة المنافسة في القطاع (مثل العقارات أو التجميل أو التجارة الإلكترونية)، وعدد اللغات والمدن المستهدفة. في Unique نعتمد تسعيراً شفافاً ومعلناً بدون رسوم خفية، مع تحديد دقيق لمخرجات كل شهر من الصفحات المحسنة، المقالات، والروابط الخلفية قبل البدء.",
+    keyTakeaway: "باقات واضحة تبدأ من $250 شهرياً بمخرجات محددة وعقود مرنة.",
   },
   {
     id: "faq-3",
@@ -1075,7 +1075,7 @@ const UAE_SEO_SCHEMA_GRAPH = {
       url: "https://www.uniquee-ws.com",
       description:
         "شركة سيو متخصصة في تحسين محركات البحث SEO في الإمارات (دبي، أبوظبي، الشارقة)، نساعد الشركات والمتاجر والعيادات على تصدر نتائج جوجل ونتائج الذكاء الاصطناعي ChatGPT و Gemini وزيادة المبيعات العضوية.",
-      priceRange: "3200 AED - 9500+ AED",
+      priceRange: "$250 - $850",
       currenciesAccepted: "AED, USD",
       areaServed: [
         { "@type": "City", name: "دبي - Dubai" },
@@ -1111,13 +1111,13 @@ const UAE_SEO_SCHEMA_GRAPH = {
       },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "باقات السيو الشهرية في الإمارات بالدرهم الإماراتي",
+        name: "باقات السيو الشهرية في الإمارات بالدولار الأمريكي",
         itemListElement: PRICING_TIERS.map((tier) => ({
           "@type": "Offer",
           name: tier.name,
           description: tier.tagline,
-          priceCurrency: "AED",
-          price: tier.monthlyPriceAed.replace(/,/g, ""),
+          priceCurrency: "USD",
+          price: tier.monthlyPriceAed.replace(/[^0-9.]/g, ""),
         })),
       },
     },
@@ -2721,7 +2721,7 @@ export default function SEOCompanyUAEClient() {
                   💡 قيمة النقرات التي توفرها شهرياً مقارنة بإعلانات Google Ads:
                 </div>
                 <div className="mt-1 text-xl font-black text-white">
-                  {roiCalculations.equivalentGoogleAdsCostAed.toLocaleString()} درهم إماراتي / شهرياً
+                  {roiCalculations.equivalentGoogleAdsCostAed.toLocaleString()} دولار / شهرياً
                 </div>
               </div>
 
@@ -2973,7 +2973,7 @@ export default function SEOCompanyUAEClient() {
       </section>
 
       {/* =====================================================================
-          12. باقات السيو الشهرية في الإمارات بالدرهم (Transparent AED Packages)
+          12. باقات السيو الشهرية في الإمارات بالدولار (Transparent USD Packages)
       ===================================================================== */}
       <section
         id="pricing-packages"
@@ -2982,7 +2982,7 @@ export default function SEOCompanyUAEClient() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <span className="inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1.5 text-xs font-bold text-blue-400">
-              أسعار واضحة ومخرجات موثقة بالدرهم الإماراتي
+              أسعار واضحة ومخرجات موثقة بالدولار الأمريكي
             </span>
             <h2 className="mt-4 text-2xl sm:text-4xl font-black text-white">
               باقات تحسين محركات البحث (SEO) في{" "}
@@ -3066,7 +3066,7 @@ export default function SEOCompanyUAEClient() {
 
                 <div className="mt-8 pt-4 border-t border-white/10">
                   <a
-                    href={getWhatsappLink(`مرحباً، أرغب في حجز ${tier.name} بسعر ${tier.monthlyPriceAed} درهم شهرياً.`)}
+                    href={getWhatsappLink(`مرحباً، أرغب في حجز ${tier.name} بسعر ${tier.monthlyPriceAed} شهرياً.`)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`block w-full rounded-2xl py-4 text-center text-sm font-black transition shadow-lg ${

@@ -164,7 +164,7 @@ export const metadata: Metadata = {
   title:
     "شركة تصميم مواقع في مصر | Next.js وووردبريس — UNIQUE",
   description:
-    "أفضل شركة تصميم مواقع الكترونية في مصر بتقنيات Next.js وWordPress ومتاجر WooCommerce وShopify وEasyOrder. سرعة +98 في جوجل، ربط باي موب وفوري وإنستاباي وبوسطة، وباقات شفافة تبدأ من 8,500 جنيه مصري.",
+    "أفضل شركة تصميم مواقع الكترونية في مصر بتقنيات Next.js وWordPress ومتاجر WooCommerce وShopify وEasyOrder. سرعة +98 في جوجل، ربط باي موب وفوري وإنستاباي وبوسطة، وباقات شفافة تبدأ من $220.",
   keywords: [
     "شركة تصميم مواقع الكترونية في مصر",
     "افضل شركة تصميم مواقع في مصر",
@@ -322,8 +322,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "egp",
-    value: "8,500 ج.م",
-    title: "باقات شفافة بالجنيه المصري",
+    value: "$220",
+    title: "باقات شفافة بالدولار الأمريكي",
     subtitle: "أسعار واضحة ومعلنة لمواقع الشركات والمتاجر مع ربط باي موب وفوري وإنستاباي وبوسطة.",
     accent: "amber",
   },
@@ -904,8 +904,8 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
     id: "starter-corporate",
     packageName: "باقة البداية (مواقع الشركات)",
     badgeText: "للشركات الناشئة والمكاتب",
-    priceEGP: "8,500",
-    billingCycle: "جنيه مصري / تدفع مرة واحدة",
+    priceEGP: "$220",
+    billingCycle: "دولار / تدفع مرة واحدة",
     idealFor:
       "مثالية للشركات التعريفية، العيادات، المكاتب الاستشارية، وشركات الخدمات التي تحتاج واجهة احترافية سريعة ومهيأة لجوجل.",
     isPopular: false,
@@ -923,14 +923,14 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
       "ربط Google Analytics GA4 وGoogle Search Console",
     ],
     ownershipAndSupport: "ملكية كاملة 100% + دعم فني وصيانة مجانية لمدة 3 أشهر.",
-    whatsappMsg: "مرحباً UNIQUE، أرغب في الاستفسار عن باقة البداية لتصميم موقع شركة (8,500 جنيه مصري).",
+    whatsappMsg: "مرحباً UNIQUE، أرغب في الاستفسار عن باقة البداية لتصميم موقع شركة ($220).",
   },
   {
     id: "growth-store-pro",
     packageName: "باقة النمو (متجر إلكتروني / موقع متطور)",
     badgeText: "الأكثر طلباً في مصر",
-    priceEGP: "18,500",
-    billingCycle: "جنيه مصري / تدفع مرة واحدة",
+    priceEGP: "$290",
+    billingCycle: "دولار / تدفع مرة واحدة",
     idealFor:
       "الأفضل للمتاجر الإلكترونية والبراندات المحلية أو الشركات المتوسطة التي تحتاج موقعاً بلغتين (عربي/إنجليزي) وأداءً قوياً للإعلانات والسيو.",
     isPopular: true,
@@ -948,14 +948,14 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
       "دومين + استضافة عالية الأداء + SSL + بريد رسمي للسنة الأولى",
     ],
     ownershipAndSupport: "ملكية كاملة 100% + تدريب شامل للفريق + دعم فني مجاني 6 أشهر.",
-    whatsappMsg: "مرحباً UNIQUE، أرغب في حجز باقة النمو لتصميم متجر إلكتروني أو موقع متطور (18,500 جنيه مصري).",
+    whatsappMsg: "مرحباً UNIQUE، أرغب في حجز باقة النمو لتصميم متجر إلكتروني أو موقع متطور ($290).",
   },
   {
     id: "enterprise-nextjs",
     packageName: "باقة المؤسسات والبرمجة الخاصة (Next.js)",
     badgeText: "للشركات الكبرى والعقارات والمنصات",
-    priceEGP: "35,000",
-    billingCycle: "جنيه مصري / تبدأ من",
+    priceEGP: "$750",
+    billingCycle: "دولار / تبدأ من",
     idealFor:
       "مصممة لشركات التطوير العقاري، المصانع المصدّرة، شركات السياحة متعددة اللغات، والمنصات التي تطلب أعلى سرعة وأمان بتقنية Next.js + Sanity.",
     isPopular: false,
@@ -973,7 +973,7 @@ const EGYPT_WEB_PACKAGES_EGP: EgyptWebPackageEGP[] = [
       "تكامل APIs مخصص مع بوابات الدفع المحلية والدولية وأنظمة الشركة",
     ],
     ownershipAndSupport: "تسليم كامل للكود (GitHub Repo) + دعم فني وأولوية صيانة لمدة عام كامل.",
-    whatsappMsg: "مرحباً UNIQUE، أرغب في مناقشة مشروع برمجة خاصة Next.js (باقة المؤسسات 35,000 جنيه).",
+    whatsappMsg: "مرحباً UNIQUE، أرغب في مناقشة مشروع برمجة خاصة Next.js (باقة المؤسسات تبدأ من $750).",
   },
 ];
 
@@ -981,7 +981,7 @@ const EGYPT_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "أسعار السوق المصري",
     q: "كم تكلفة تصميم موقع إلكتروني احترافي في مصر عام 2026؟",
-    a: "تتراوح تكلفة تصميم موقع شركة احترافي في مصر عادة بين 8,500 و18,000 جنيه مصري للمواقع التعريفية ومتعددة اللغات، ومن 15,000 إلى 35,000 جنيه للمتاجر الإلكترونية المربوطة بباي موب وبوسطة، بينما تبدأ المنصات المبرمجة خصيصاً بتقنية Next.js والأنظمة العقارية والسياحية من 35,000 جنيه حسب عدد اللغات والتكاملات.",
+    a: "تتراوح تكلفة تصميم موقع شركة احترافي في مصر عادة بين $220 و$290 للمواقع التعريفية ومتعددة اللغات، ومن $290 إلى $750 للمتاجر الإلكترونية المربوطة بباي موب وبوسطة، بينما تبدأ المنصات المبرمجة خصيصاً بتقنية Next.js والأنظمة العقارية والسياحية من $750 حسب عدد اللغات والتكاملات.",
   },
   {
     tag: "اختيار التقنية",
@@ -1075,7 +1075,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/WebsiteDesignCompanyEgypt",
     telephone: "+201270506511",
     email: "info@uniquee-ws.com",
-    priceRange: "8,500 EGP - 35,000+ EGP",
+    priceRange: "$220 - $750+",
     areaServed: [
       { "@type": "Country", name: "Egypt" },
       { "@type": "City", name: "Cairo" },
@@ -1099,8 +1099,8 @@ const jsonLdSchemas = [
       itemListElement: EGYPT_WEB_PACKAGES_EGP.map((pkg) => ({
         "@type": "Offer",
         name: pkg.packageName,
-        price: pkg.priceEGP.replace(/,/g, ""),
-        priceCurrency: "EGP",
+        price: pkg.priceEGP.replace(/[^0-9.]/g, ""),
+        priceCurrency: "USD",
         description: pkg.idealFor,
       })),
     },
@@ -1238,7 +1238,7 @@ export default function EgyptWebDesignPage() {
               معايير التسليم
             </a>
             <a href="#packages" className="hover:text-cyan-300 transition">
-              الأسعار بالجنيه
+              الأسعار بالدولار
             </a>
             <a href="#faq" className="hover:text-cyan-300 transition">
               الأسئلة الشائعة
@@ -1346,7 +1346,7 @@ export default function EgyptWebDesignPage() {
                   href="#packages"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl border border-neutral-700 hover:border-cyan-400/60 bg-neutral-950 text-white font-bold text-base transition"
                 >
-                  <span>تصفح الباقات بالجنيه المصري</span>
+                  <span>تصفح الباقات بالدولار</span>
                   <ArrowLeft className="w-4 h-4 text-cyan-400" />
                 </a>
               </div>
@@ -1866,7 +1866,7 @@ export default function EgyptWebDesignPage() {
                     ✓ [Ownership] Client Domain + SSL + Full Source Code Handover Verified
                   </div>
                   <div className="text-blue-300">
-                    ✓ [Schema JSON-LD] ProfessionalService + OfferCatalog (EGP) + FAQ Valid
+                    ✓ [Schema JSON-LD] ProfessionalService + OfferCatalog (USD) + FAQ Valid
                   </div>
                   <div className="text-amber-300">
                     ✓ [Multilingual] ar-EG (RTL) &lt;-&gt; en-EG (LTR) Ready
@@ -1966,14 +1966,14 @@ export default function EgyptWebDesignPage() {
       </section>
 
       {/* ====================================================================
-          10. TRANSPARENT EGP PACKAGES
+          10. TRANSPARENT USD PACKAGES
       ==================================================================== */}
       <section id="packages" className="py-20 lg:py-24 border-b border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="أسعار شفافة بدون مصاريف خفية"
             title="باقات وأسعار تصميم المواقع"
-            highlight="في مصر بالجنيه المصري (EGP)"
+            highlight="في مصر بالدولار الأمريكي (USD)"
             subtitle="اختر الباقة المناسبة لحجم مشروعك، أو تواصل معنا لتفصيل عرض سعر مخصص حسب متطلباتك."
           />
 
@@ -2163,7 +2163,7 @@ export default function EgyptWebDesignPage() {
 
             <p className="text-base sm:text-lg text-neutral-300 max-w-2xl mx-auto leading-relaxed mb-9">
               أرسل لنا تفاصيل نشاطك أو فكرة مشروعك عبر واتساب الآن، وسيقترح عليك فريقنا الهندسي
-              أفضل تقنية (Next.js أو WordPress أو متجر إلكتروني) مع خطة تنفيذ وتسعير واضح بالجنيه المصري.
+              أفضل تقنية (Next.js أو WordPress أو متجر إلكتروني) مع خطة تنفيذ وتسعير واضح بالدولار.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">

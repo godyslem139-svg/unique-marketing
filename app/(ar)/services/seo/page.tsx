@@ -402,7 +402,7 @@ const REGIONAL_HUBS: RegionalHubLink[] = [
     country: "مصر",
     title: "شركة سيو في مصر",
     href: "/SEOCompanyEgypt",
-    desc: "القاهرة، التجمع، الشيخ زايد والإسكندرية — باقات بالجنيه المصري.",
+    desc: "القاهرة، التجمع، الشيخ زايد والإسكندرية — باقات شهرية بالدولار.",
   },
   {
     country: "السعودية",
@@ -414,7 +414,7 @@ const REGIONAL_HUBS: RegionalHubLink[] = [
     country: "الرياض",
     title: "شركة سيو في الرياض",
     href: "/SEOcompanyinRiyadh",
-    desc: "استهداف أحياء الرياض وخرائط جوجل Local 3-Pack بباقات بالريال.",
+    desc: "استهداف أحياء الرياض وخرائط جوجل Local 3-Pack بباقات شهرية بالدولار.",
   },
   {
     country: "جدة",

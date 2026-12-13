@@ -849,8 +849,8 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
     id: "ryd-pkg-starter",
     packageName: "باقة الرياض المحلية والانطلاق (Riyadh Local & Starter SEO)",
     badgeText: "مثالية للعيادات، المكاتب، والشركات الخدمية في الرياض",
-    priceSAR: "1,850",
-    billingCycle: "ريال سعودي / شهرياً (بدون عقود إلزامية طويلة)",
+    priceSAR: "$250",
+    billingCycle: "دولار / شهرياً (بدون عقود إلزامية طويلة)",
     idealFor: "الشركات الخدمية، العيادات، مكاتب المحاماة، والمطاعم المستهدفة لمدينة الرياض",
     isPopular: false,
     keywordsCount: "استهداف حتى 20 كلمة مفتاحية محلية وشرائية في الرياض",
@@ -867,14 +867,14 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "بناء خطة الربط الداخلي وتحسين الصور بصيغ WebP السريعة",
     ],
     reportingAndSupport: "تقرير أداء شهري مفصل من Google Search Console + دعم مباشر عبر واتساب",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة الرياض المحلية والانطلاق للسيو - 1,850 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة الرياض المحلية والانطلاق للسيو - $250 شهرياً).",
   },
   {
     id: "ryd-pkg-pro",
     packageName: "باقة السيطرة في الرياض والمتاجر (Riyadh Pro & E-Commerce SEO)",
     badgeText: "الأكثر طلباً للشركات التنافسية والمصانع ومتاجر سلة وزد وشوبيفاي بالرياض",
-    priceSAR: "3,200",
-    billingCycle: "ريال سعودي / شهرياً (خطة شاملة لتصدر الرياض والمملكة)",
+    priceSAR: "$450",
+    billingCycle: "دولار / شهرياً (خطة شاملة لتصدر الرياض والمملكة)",
     idealFor: "المتاجر الإلكترونية (سلة، زد، شوبيفاي)، شركات المقاولات والعقارات والمصانع، والمجمعات الطبية بالرياض",
     isPopular: true,
     keywordsCount: "استهداف حتى 45 كلمة مفتاحية تنافسية وشرائية في الرياض والسعودية",
@@ -891,14 +891,14 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "تحليل شهري لتحركات المنافسين في الرياض واقتناص الفرص البحثية الجديدة",
     ],
     reportingAndSupport: "تقارير أداء نصف شهرية وشهرية موثقة من GSC & GA4 + مدير مشروع مخصص على واتساب",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة السيطرة في الرياض والمتاجر للسيو - 3,200 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاشتراك في (باقة السيطرة في الرياض والمتاجر للسيو - $450 شهرياً).",
   },
   {
     id: "ryd-pkg-enterprise",
     packageName: "باقة الهيمنة والمؤسسات الكبرى (Enterprise & National KSA)",
     badgeText: "للمتاجر الضخمة، المطورين العقاريين، المصانع، والشركات متعددة الفروع",
-    priceSAR: "5,500",
-    billingCycle: "ريال سعودي / شهرياً (حلول مخصصة للعلامات الرائدة)",
+    priceSAR: "$850",
+    billingCycle: "دولار / شهرياً (حلول مخصصة للعلامات الرائدة)",
     idealFor: "المتاجر الكبرى، شركات التطوير العقاري والصناعي، والمؤسسات التي تستهدف الرياض وكافة مناطق المملكة",
     isPopular: false,
     keywordsCount: "استهداف مفتوح (80+ كلمة مفتاحية وعناقيد بحثية كاملة)",
@@ -915,7 +915,7 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "لوحة تحكم وتقارير لحظية لمتابعة نمو الزيارات، الترتيب، والعائد على الاستثمار (ROI)",
     ],
     reportingAndSupport: "اجتماعات وتقارير أسبوعية مباشرة + دعم فني واستشاري VIP على مدار الساعة",
-    whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن (باقة الهيمنة والمؤسسات الكبرى للسيو في الرياض - 5,500 ر.س).",
+    whatsappMsg: "مرحباً شركة Unique، أرغب في الاستفسار عن (باقة الهيمنة والمؤسسات الكبرى للسيو في الرياض - $850 شهرياً).",
   },
 ];
 
@@ -948,7 +948,7 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
     category: "الأسعار والتكلفة",
     question: "كم تكلفة وأسعار خدمات السيو في الرياض؟",
     answer:
-      "تبدأ باقات السيو الشهرية في الرياض لدى وكالة Unique من 1,850 ريال سعودي شهرياً لباقة الانطلاق والسيو المحلي، و3,200 ريال سعودي شهرياً لباقة السيطرة والمتاجر الإلكترونية (سلة، زد، شوبيفاي) والشركات التنافسية، و5,500 ريال لباقة المؤسسات والمنصات الكبرى. أسعارنا شفافة وشاملة للتنفيذ التقني والمحتوى والروابط والتقارير بدون أي رسوم خفية.",
+      "تبدأ باقات السيو الشهرية في الرياض لدى وكالة Unique من $250 شهرياً لباقة الانطلاق والسيو المحلي، و$450 شهرياً لباقة السيطرة والمتاجر الإلكترونية (سلة، زد، شوبيفاي) والشركات التنافسية، و$850 شهرياً لباقة المؤسسات والمنصات الكبرى. أسعارنا شفافة وشاملة للتنفيذ التقني والمحتوى والروابط والتقارير بدون أي رسوم خفية.",
   },
   {
     id: "rfaq-2",
@@ -1024,7 +1024,7 @@ const jsonLdSchemas = [
       { "@type": "AdministrativeArea", name: "Riyadh Province" },
       { "@type": "Country", name: "Saudi Arabia" },
     ],
-    priceRange: "SAR 1850 - SAR 5500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -1049,7 +1049,7 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "باقات السيو وتحسين محركات البحث في الرياض (SAR)",
+      name: "باقات السيو وتحسين محركات البحث في الرياض (USD)",
       itemListElement: RIYADH_SEO_PACKAGES_SAR.map((pkg) => ({
         "@type": "Offer",
         itemOffered: {
@@ -1057,8 +1057,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "SAR",
-        price: pkg.priceSAR.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceSAR.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1228,7 +1228,7 @@ export default function RiyadhSeoPage() {
               جداول الفحص والمهام
             </a>
             <a href="#riyadh-pricing" className="transition-colors hover:text-amber-400">
-              الباقات بالريال (SAR)
+              الباقات بالدولار (USD)
             </a>
             <a href="#riyadh-faq" className="transition-colors hover:text-cyan-400">
               الأسئلة الشائعة
@@ -2137,7 +2137,7 @@ export default function RiyadhSeoPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 10: TRANSPARENT RIYADH SEO PACKAGES IN SAR
+          SECTION 10: TRANSPARENT RIYADH SEO PACKAGES IN USD
       ===================================================================== */}
       <section
         id="riyadh-pricing"
@@ -2145,9 +2145,9 @@ export default function RiyadhSeoPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="باقات شفافة بالريال السعودي وعائد مضاعف"
+            badge="باقات شفافة بالدولار الأمريكي وعائد مضاعف"
             title="باقات وأسعار شركة سيو في الرياض"
-            highlightedWord="بالريال السعودي (SAR)"
+            highlightedWord="بالدولار الأمريكي (USD)"
             subtitle="اختر الباقة المناسبة لشركتك أو مصنعك أو متجرك الإلكتروني في الرياض وابدأ رحلة التصدر معنا اليوم."
           />
 
@@ -2184,7 +2184,7 @@ export default function RiyadhSeoPage() {
                         {pkg.priceSAR}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        ريال سعودي / شهرياً
+                        دولار / شهرياً
                       </span>
                     </div>
                     <p className="mt-1.5 text-[11px] font-bold text-emerald-300">

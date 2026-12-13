@@ -402,7 +402,7 @@ const REGIONAL_HUBS: RegionalHubLink[] = [
     country: "Egypt",
     title: "SEO Company in Egypt",
     href: "/en/SEOCompanyEgypt",
-    desc: "Cairo, New Cairo, Sheikh Zayed & Alexandria — EGP monthly SEO packages.",
+    desc: "Cairo, New Cairo, Sheikh Zayed & Alexandria — monthly SEO packages in USD.",
   },
   {
     country: "Saudi Arabia",
@@ -414,7 +414,7 @@ const REGIONAL_HUBS: RegionalHubLink[] = [
     country: "Riyadh",
     title: "SEO Company in Riyadh",
     href: "/en/SEOcompanyinRiyadh",
-    desc: "Riyadh district targeting & Google Maps Local 3-Pack with SAR plans.",
+    desc: "Riyadh district targeting & Google Maps Local 3-Pack with USD monthly plans.",
   },
   {
     country: "UAE",

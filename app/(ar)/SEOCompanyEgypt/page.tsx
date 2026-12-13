@@ -137,7 +137,7 @@ export const metadata: Metadata = {
   title:
     "شركة سيو في مصر | تصدر جوجل والذكاء الاصطناعي — UNIQUE",
   description:
-    "أفضل شركة سيو في مصر لتحسين محركات البحث (SEO & GEO) للشركات والمتاجر الإلكترونية في القاهرة والإسكندرية. نتائج موثقة من Search Console، تصدر خرائط جوجل، وباقات شفافة تبدأ من 7,500 جنيه مصري.",
+    "أفضل شركة سيو في مصر لتحسين محركات البحث (SEO & GEO) للشركات والمتاجر الإلكترونية في القاهرة والإسكندرية. نتائج موثقة من Search Console، تصدر خرائط جوجل، وباقات شفافة تبدأ من $250 شهرياً.",
   keywords: [
     "شركة سيو في مصر",
     "افضل شركة سيو في مصر",
@@ -312,9 +312,9 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "egp",
-    value: "7,500 ج.م",
-    title: "باقات شهرية واضحة بالجنيه",
-    subtitle: "تسعير شفاف بالجنيه المصري بدون عقود احتكارية مع تقارير أداء شهرية مباشرة من جوجل.",
+    value: "$250",
+    title: "باقات شهرية واضحة بالدولار",
+    subtitle: "تسعير شفاف بالدولار الأمريكي بدون عقود احتكارية مع تقارير أداء شهرية مباشرة من جوجل.",
     accent: "amber",
   },
 ];
@@ -904,8 +904,8 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
     id: "local-starter-seo",
     packageName: "باقة السيو المحلي والانطلاق",
     badgeText: "للعيادات والمكاتب والشركات الناشئة",
-    priceEGP: "7,500",
-    billingCycle: "جنيه مصري / شهرياً",
+    priceEGP: "$250",
+    billingCycle: "دولار / شهرياً",
     idealFor:
       "مثالية للعيادات، المكاتب الاستشارية، وشركات الخدمات المحلية في القاهرة أو الإسكندرية الساعية لتصدر منطقتها وخرائط جوجل.",
     isPopular: false,
@@ -923,14 +923,14 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "تتبع دقيق لضغطات واتساب والمكالمات",
     ],
     reportingAndSupport: "تقرير شهري شفاف من Search Console + متابعة عبر واتساب.",
-    whatsappMsg: "مرحباً UNIQUE، أرغب في الاشتراك أو الاستفسار عن باقة السيو المحلي (7,500 جنيه شهرياً).",
+    whatsappMsg: "مرحباً UNIQUE، أرغب في الاشتراك أو الاستفسار عن باقة السيو المحلي ($250 شهرياً).",
   },
   {
     id: "growth-seo-pro",
     packageName: "باقة النمو للشركات والمتاجر",
     badgeText: "الأكثر طلباً في مصر",
-    priceEGP: "14,500",
-    billingCycle: "جنيه مصري / شهرياً",
+    priceEGP: "$450",
+    billingCycle: "دولار / شهرياً",
     idealFor:
       "الأنسب للمتاجر الإلكترونية (WooCommerce / Shopify) وشركات العقارات والديكور والخدمات المنافسة على مستوى مصر.",
     isPopular: true,
@@ -948,14 +948,14 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "ربط وتتبع مبيعات وتحويلات جوجل عبر GA4",
     ],
     reportingAndSupport: "تقرير شهري مفصّل + اجتماع مراجعة شهري + مدير حساب مخصص.",
-    whatsappMsg: "مرحباً UNIQUE، أرغب في حجز باقة النمو للسيو (14,500 جنيه شهرياً) لموقعي/متجري في مصر.",
+    whatsappMsg: "مرحباً UNIQUE، أرغب في حجز باقة النمو للسيو ($450 شهرياً) لموقعي/متجري في مصر.",
   },
   {
     id: "enterprise-seo-eg",
     packageName: "باقة السيطرة والمؤسسات (Enterprise)",
     badgeText: "للمطورين العقاريين والمصانع والتصدير",
-    priceEGP: "26,000",
-    billingCycle: "جنيه مصري / شهرياً",
+    priceEGP: "$850",
+    billingCycle: "دولار / شهرياً",
     idealFor:
       "مصممة للشركات الكبرى، المطورين العقاريين، المصانع المصدّرة، والمتاجر الضخمة التي تستهدف الصدارة في مصر والخليج بلغتين.",
     isPopular: false,
@@ -973,7 +973,7 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "أولوية قصوى في التنفيذ والتواصل المباشر مع قائد فريق السيو",
     ],
     reportingAndSupport: "تقارير نصف شهرية + لوحة بيانات حية + اجتماعات استراتيجية.",
-    whatsappMsg: "مرحباً UNIQUE، أرغب في مناقشة باقة السيطرة والمؤسسات للسيو (26,000 جنيه شهرياً).",
+    whatsappMsg: "مرحباً UNIQUE، أرغب في مناقشة باقة السيطرة والمؤسسات للسيو ($850 شهرياً).",
   },
 ];
 
@@ -981,7 +981,7 @@ const EGYPT_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "أسعار السيو في مصر",
     q: "كم أسعار باقات السيو الشهرية في مصر عام 2026؟",
-    a: "تتراوح أسعار خدمات السيو الاحترافية في مصر عادةً بين 7,500 جنيه شهرياً للأنشطة المحلية والعيادات، و14,500 جنيه للشركات المتوسطة والمتاجر الإلكترونية، وتبدأ من 26,000 جنيه للشركات الكبرى والمطورين العقاريين والمواقع متعددة اللغات التي تنافس في مصر والخليج.",
+    a: "تتراوح أسعار خدمات السيو الاحترافية في مصر عادةً بين $250 شهرياً للأنشطة المحلية والعيادات، و$450 للشركات المتوسطة والمتاجر الإلكترونية، وتبدأ من $850 للشركات الكبرى والمطورين العقاريين والمواقع متعددة اللغات التي تنافس في مصر والخليج.",
   },
   {
     tag: "مدة ظهور النتائج",
@@ -1075,7 +1075,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/SEOCompanyEgypt",
     telephone: "+201270506511",
     email: "info@uniquee-ws.com",
-    priceRange: "7,500 EGP - 26,000+ EGP",
+    priceRange: "$250 - $850+",
     areaServed: [
       { "@type": "Country", name: "Egypt" },
       { "@type": "City", name: "Cairo" },
@@ -1099,8 +1099,8 @@ const jsonLdSchemas = [
       itemListElement: EGYPT_SEO_PACKAGES_EGP.map((pkg) => ({
         "@type": "Offer",
         name: pkg.packageName,
-        price: pkg.priceEGP.replace(/,/g, ""),
-        priceCurrency: "EGP",
+        price: pkg.priceEGP.replace(/[^0-9.]/g, ""),
+        priceCurrency: "USD",
         description: pkg.idealFor,
       })),
     },
@@ -1238,7 +1238,7 @@ export default function EgyptSeoPage() {
               قوائم الفحص
             </a>
             <a href="#packages" className="hover:text-cyan-300 transition">
-              الباقات بالجنيه
+              الباقات بالدولار
             </a>
             <a href="#faq" className="hover:text-cyan-300 transition">
               الأسئلة الشائعة
@@ -1347,7 +1347,7 @@ export default function EgyptSeoPage() {
                   href="#packages"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl border border-neutral-700 hover:border-cyan-400/60 bg-neutral-950 text-white font-bold text-base transition"
                 >
-                  <span>شاهد باقات السيو بالجنيه</span>
+                  <span>شاهد باقات السيو بالدولار</span>
                   <ArrowLeft className="w-4 h-4 text-cyan-400" />
                 </a>
               </div>
@@ -1359,7 +1359,7 @@ export default function EgyptSeoPage() {
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Award className="w-3.5 h-3.5 text-amber-400" />
-                  باقات شهرية مرنة بالجنيه المصري بدون عقود احتكارية
+                  باقات شهرية مرنة بالدولار الأمريكي بدون عقود احتكارية
                 </span>
               </div>
             </div>
@@ -2057,14 +2057,14 @@ export default function EgyptSeoPage() {
       </section>
 
       {/* ====================================================================
-          10. TRANSPARENT EGP MONTHLY SEO PACKAGES
+          10. TRANSPARENT USD MONTHLY SEO PACKAGES
       ==================================================================== */}
       <section id="packages" className="py-20 lg:py-24 border-b border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="باقات شفافة بالجنيه المصري"
+            badge="باقات شفافة بالدولار الأمريكي"
             title="أسعار وباقات خدمات السيو"
-            highlight="الشهرية في مصر (EGP)"
+            highlight="الشهرية في مصر (USD)"
             subtitle="باقات شاملة للتنفيذ التقني والمحتوى والروابط الآمنة بتقارير Search Console واضحة بدون مصاريف خفية."
           />
 

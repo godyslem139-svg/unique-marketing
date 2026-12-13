@@ -137,7 +137,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Egypt | Google #1 & AI Search — UNIQUE",
   description:
-    "Top SEO company in Egypt delivering Search Console-verified growth, Google Maps Local 3-Pack rankings, WooCommerce/Shopify e-commerce SEO, and AI Search (GEO) across Cairo & Alexandria. Transparent EGP packages starting at 7,500 EGP/month.",
+    "Top SEO company in Egypt delivering Search Console-verified growth, Google Maps Local 3-Pack rankings, WooCommerce/Shopify e-commerce SEO, and AI Search (GEO) across Cairo & Alexandria. Transparent USD packages starting at $250/month.",
   keywords: [
     "SEO Company in Egypt",
     "Best SEO Agency Egypt",
@@ -312,8 +312,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "egp",
-    value: "7,500 EGP",
-    title: "Transparent Monthly EGP Tiers",
+    value: "$250",
+    title: "Transparent Monthly USD Tiers",
     subtitle: "Clear Egyptian Pound pricing with zero annual lock-in and direct Google Search Console reports.",
     accent: "amber",
   },
@@ -904,8 +904,8 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
     id: "local-starter-seo",
     packageName: "Local Starter SEO Package",
     badgeText: "Clinics, Offices & Local Firms",
-    priceEGP: "7,500",
-    billingCycle: "EGP / Month",
+    priceEGP: "$250",
+    billingCycle: "USD / Month",
     idealFor:
       "Ideal for clinics, consulting offices, and local service businesses in Cairo or Alexandria targeting district & Google Maps dominance.",
     isPopular: false,
@@ -923,14 +923,14 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "WhatsApp & phone call conversion tracking",
     ],
     reportingAndSupport: "Monthly Google Search Console report + direct WhatsApp support.",
-    whatsappMsg: "Hello UNIQUE! I want to inquire about the Local Starter SEO Package (7,500 EGP/mo).",
+    whatsappMsg: "Hello UNIQUE! I want to inquire about the Local Starter SEO Package ($250/mo).",
   },
   {
     id: "growth-seo-pro",
     packageName: "Growth Corporate & Store SEO",
     badgeText: "Most Popular in Egypt",
-    priceEGP: "14,500",
-    billingCycle: "EGP / Month",
+    priceEGP: "$450",
+    billingCycle: "USD / Month",
     idealFor:
       "Best for Egyptian e-commerce stores (WooCommerce / Shopify), real estate brokerages, interior firms & nationwide service brands.",
     isPopular: true,
@@ -948,14 +948,14 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "GA4 organic revenue & lead attribution setup",
     ],
     reportingAndSupport: "Detailed monthly GSC/GA4 report + strategy call + dedicated lead.",
-    whatsappMsg: "Hello UNIQUE! I want to book the Growth Corporate & Store SEO Package (14,500 EGP/mo).",
+    whatsappMsg: "Hello UNIQUE! I want to book the Growth Corporate & Store SEO Package ($450/mo).",
   },
   {
     id: "enterprise-seo-eg",
     packageName: "Enterprise & Export SEO",
     badgeText: "Developers, Factories & Large Stores",
-    priceEGP: "26,000",
-    billingCycle: "EGP / Month",
+    priceEGP: "$850",
+    billingCycle: "USD / Month",
     idealFor:
       "Built for real estate developers, export factories, large e-commerce catalogs, and bilingual brands competing across Egypt & the GCC.",
     isPopular: false,
@@ -973,7 +973,7 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "Priority execution & direct access to Senior SEO Director",
     ],
     reportingAndSupport: "Bi-weekly reports + live dashboard + executive strategy sessions.",
-    whatsappMsg: "Hello UNIQUE! I want to discuss the Enterprise & Export SEO Package (26,000 EGP/mo).",
+    whatsappMsg: "Hello UNIQUE! I want to discuss the Enterprise & Export SEO Package ($850/mo).",
   },
 ];
 
@@ -981,7 +981,7 @@ const EGYPT_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "Egypt SEO Pricing",
     q: "How much do monthly SEO packages cost in Egypt in 2026?",
-    a: "Professional SEO agencies in Egypt typically price local business and clinic campaigns around 7,500 EGP/month, competitive corporate and e-commerce growth plans around 14,500 EGP/month, and enterprise bilingual or export SEO campaigns starting from 26,000 EGP/month.",
+    a: "Professional SEO agencies in Egypt typically price local business and clinic campaigns around $250/month, competitive corporate and e-commerce growth plans around $450/month, and enterprise bilingual or export SEO campaigns starting from $850/month.",
   },
   {
     tag: "Ranking Timeline",
@@ -1075,7 +1075,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/en/SEOCompanyEgypt",
     telephone: "+201270506511",
     email: "info@uniquee-ws.com",
-    priceRange: "7,500 EGP - 26,000+ EGP",
+    priceRange: "$250 - $850+",
     areaServed: [
       { "@type": "Country", name: "Egypt" },
       { "@type": "City", name: "Cairo" },
@@ -1095,12 +1095,12 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Monthly Egypt SEO Packages (EGP)",
+      name: "Monthly Egypt SEO Packages (USD)",
       itemListElement: EGYPT_SEO_PACKAGES_EGP.map((pkg) => ({
         "@type": "Offer",
         name: pkg.packageName,
-        price: pkg.priceEGP.replace(/,/g, ""),
-        priceCurrency: "EGP",
+        price: pkg.priceEGP.replace(/[^0-9.]/g, ""),
+        priceCurrency: "USD",
         description: pkg.idealFor,
       })),
     },
@@ -1238,7 +1238,7 @@ export default function EgyptSeoEnglishPage() {
               SEO Checklist
             </a>
             <a href="#packages" className="hover:text-cyan-300 transition">
-              EGP Packages
+              USD Packages
             </a>
             <a href="#faq" className="hover:text-cyan-300 transition">
               FAQ
@@ -1346,7 +1346,7 @@ export default function EgyptSeoEnglishPage() {
                   href="#packages"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl border border-neutral-700 hover:border-cyan-400/60 bg-neutral-950 text-white font-bold text-base transition"
                 >
-                  <span>View EGP Packages</span>
+                  <span>View USD Packages</span>
                   <ArrowRight className="w-4 h-4 text-cyan-400" />
                 </a>
               </div>
@@ -1358,7 +1358,7 @@ export default function EgyptSeoEnglishPage() {
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Award className="w-3.5 h-3.5 text-amber-400" />
-                  Flexible Monthly EGP Plans — Zero Annual Lock-In
+                  Flexible Monthly USD Plans — Zero Annual Lock-In
                 </span>
               </div>
             </div>
@@ -2051,14 +2051,14 @@ export default function EgyptSeoEnglishPage() {
       </section>
 
       {/* ====================================================================
-          10. TRANSPARENT EGP MONTHLY SEO PACKAGES
+          10. TRANSPARENT USD MONTHLY SEO PACKAGES
       ==================================================================== */}
       <section id="packages" className="py-20 lg:py-24 border-b border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Transparent Egypt Pricing"
             title="Monthly Egypt SEO Packages"
-            highlight="in Egyptian Pounds (EGP)"
+            highlight="in US Dollars (USD)"
             subtitle="All-inclusive technical, content, and White-Hat link execution with direct Google Search Console reporting."
           />
 
@@ -2156,7 +2156,7 @@ export default function EgyptSeoEnglishPage() {
             badge="AI Search & GEO Readiness"
             title="Questions Egyptian Founders Ask"
             highlight="ChatGPT & Google Before Hiring"
-            subtitle="Clear, verifiable answers on 2026 EGP SEO costs, realistic timelines, and AI search readiness."
+            subtitle="Clear, verifiable answers on 2026 SEO costs in USD, realistic timelines, and AI search readiness."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-20">

@@ -846,8 +846,8 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
     id: "ryd-en-pkg-starter",
     packageName: "Riyadh Local & Starter SEO Plan",
     badgeText: "Ideal for Clinics, Offices & Local Service Companies in Riyadh",
-    priceSAR: "1,850",
-    billingCycle: "SAR / Month (Flexible — No Lock-In Contracts)",
+    priceSAR: "$250",
+    billingCycle: "USD / Month (Flexible — No Lock-In Contracts)",
     idealFor: "Service businesses, medical clinics, law firms, and restaurants targeting Riyadh",
     isPopular: false,
     keywordsCount: "Up to 20 High-Intent Local & Commercial Keywords in Riyadh",
@@ -864,14 +864,14 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "Internal linking silo setup & WebP image compression",
     ],
     reportingAndSupport: "Detailed monthly Google Search Console report + Direct WhatsApp support",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Riyadh Local & Starter SEO Plan - 1,850 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Riyadh Local & Starter SEO Plan - $250/mo).",
   },
   {
     id: "ryd-en-pkg-pro",
     packageName: "Riyadh Market Domination & E-Commerce Plan",
     badgeText: "Most Popular for Competitive Riyadh Firms, Factories & Salla / Zid / Shopify Stores",
-    priceSAR: "3,200",
-    billingCycle: "SAR / Month (Complete Revenue-Driven Riyadh & KSA Suite)",
+    priceSAR: "$450",
+    billingCycle: "USD / Month (Complete Revenue-Driven Riyadh & KSA Suite)",
     idealFor: "E-Commerce stores (Salla, Zid, Shopify), contracting, factories, real estate & medical centers in Riyadh",
     isPopular: true,
     keywordsCount: "Up to 45 Competitive Commercial, B2B & Local Keywords in Riyadh & KSA",
@@ -888,14 +888,14 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "Monthly competitor tracking in Riyadh & new keyword opportunity capture",
     ],
     reportingAndSupport: "Bi-weekly & monthly verified GSC/GA4 reports + Dedicated Account Manager on WhatsApp",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Riyadh Market Domination & E-Commerce SEO Plan - 3,200 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Riyadh Market Domination & E-Commerce SEO Plan - $450/mo).",
   },
   {
     id: "ryd-en-pkg-enterprise",
     packageName: "Enterprise & National KSA Authority Plan",
     badgeText: "For Mega Stores, Real Estate Developers, Factories & Multi-Branch Groups",
-    priceSAR: "5,500",
-    billingCycle: "SAR / Month (Custom Full-Scale Market Leadership)",
+    priceSAR: "$850",
+    billingCycle: "USD / Month (Custom Full-Scale Market Leadership)",
     idealFor: "Large e-commerce catalogs, real estate/industrial groups, and enterprises targeting Riyadh & all KSA",
     isPopular: false,
     keywordsCount: "Unlimited Keyword Clusters (80+ Priority Commercial Terms)",
@@ -912,7 +912,7 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "Custom live ROI, lead attribution, and ranking dashboard",
     ],
     reportingAndSupport: "Weekly strategy calls & live reporting + 24/7 VIP engineering & SEO support",
-    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (Riyadh Enterprise & National SEO Plan - 5,500 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (Riyadh Enterprise & National SEO Plan - $850/mo).",
   },
 ];
 
@@ -945,7 +945,7 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
     category: "Pricing & Plans",
     question: "How much do professional SEO services cost in Riyadh?",
     answer:
-      "Our transparent monthly SEO packages in Riyadh start at 1,850 SAR/month for the Local & Starter Plan, 3,200 SAR/month for our popular Market Domination & E-Commerce Plan (for Salla, Zid, Shopify, factories, clinics, and contracting firms), and 5,500 SAR/month for Enterprise & National campaigns. Every plan includes full technical implementation, content, and safe White-Hat links with zero hidden fees.",
+      "Our transparent monthly SEO packages in Riyadh start at $250/month for the Local & Starter Plan, $450/month for our popular Market Domination & E-Commerce Plan (for Salla, Zid, Shopify, factories, clinics, and contracting firms), and $850/month for Enterprise & National campaigns. Every plan includes full technical implementation, content, and safe White-Hat links with zero hidden fees.",
   },
   {
     id: "rfaq-en-2",
@@ -1021,7 +1021,7 @@ const jsonLdSchemas = [
       { "@type": "AdministrativeArea", name: "Riyadh Province" },
       { "@type": "Country", name: "Saudi Arabia" },
     ],
-    priceRange: "SAR 1850 - SAR 5500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -1046,7 +1046,7 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Riyadh Monthly SEO Packages (SAR)",
+      name: "Riyadh Monthly SEO Packages (USD)",
       itemListElement: RIYADH_SEO_PACKAGES_SAR.map((pkg) => ({
         "@type": "Offer",
         itemOffered: {
@@ -1054,8 +1054,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "SAR",
-        price: pkg.priceSAR.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceSAR.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1198,7 +1198,7 @@ export default function RiyadhSeoEnglishPage() {
               SEO Checklist
             </a>
             <a href="#packages" className="hover:text-cyan-300 transition">
-              SAR Packages
+              USD Packages
             </a>
             <a href="#faq" className="hover:text-cyan-300 transition">
               FAQ
@@ -1310,7 +1310,7 @@ export default function RiyadhSeoEnglishPage() {
                   href="#packages"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-2xl border border-neutral-700 hover:border-cyan-400/60 bg-neutral-950 text-white font-bold text-base transition"
                 >
-                  <span>View SAR Packages</span>
+                  <span>View USD Packages</span>
                   <ArrowRight className="w-4 h-4 text-cyan-400" />
                 </a>
               </div>
@@ -1322,7 +1322,7 @@ export default function RiyadhSeoEnglishPage() {
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Award className="w-3.5 h-3.5 text-amber-400" />
-                  Transparent Monthly SAR Contracts — Zero Lock-In
+                  Transparent Monthly USD Contracts — Zero Lock-In
                 </span>
               </div>
             </div>
@@ -2039,14 +2039,14 @@ export default function RiyadhSeoEnglishPage() {
       </section>
 
       {/* ====================================================================
-          10. TRANSPARENT SAR PACKAGES
+          10. TRANSPARENT USD PACKAGES
       ==================================================================== */}
       <section id="packages" className="py-20 lg:py-24 border-b border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Transparent Riyadh Pricing"
             title="Monthly Riyadh SEO Packages"
-            highlight="in Saudi Riyals (SAR)"
+            highlight="in US Dollars (USD)"
             subtitle="Clear deliverables, direct Search Console reporting, and zero hidden fees. Choose the growth velocity that fits your Riyadh business."
           />
 
@@ -2168,7 +2168,7 @@ export default function RiyadhSeoEnglishPage() {
             badge="Frequently Asked Questions"
             title="Everything About Hiring an"
             highlight="SEO Company in Riyadh"
-            subtitle="Direct answers on timelines, SAR pricing, Salla/Zid stores, Google Maps ranking, and bilingual execution."
+            subtitle="Direct answers on timelines, USD pricing, Salla/Zid stores, Google Maps ranking, and bilingual execution."
           />
 
           <div className="max-w-4xl mx-auto space-y-4 mb-20">

@@ -732,8 +732,8 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
     id: "sar-en-growth",
     packageName: "Growth & Local SEO Plan",
     badgeText: "Ideal for Emerging Businesses, Clinics & Service Websites",
-    priceSAR: "1,850",
-    billingCycle: "SAR / Month (Flexible — No Lock-In Contracts)",
+    priceSAR: "$250",
+    billingCycle: "USD / Month (Flexible — No Lock-In Contracts)",
     idealFor: "Service companies, clinics, law firms, and local businesses in Riyadh, Jeddah, or Dammam",
     isPopular: false,
     keywordsCount: "Up to 20 High-Intent Commercial & Local Keywords",
@@ -750,14 +750,14 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "Internal linking silo setup & WebP image compression",
     ],
     reportingAndSupport: "Detailed monthly Google Search Console report + Direct WhatsApp support",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Growth & Local SEO Plan in Saudi Arabia - 1,850 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Growth & Local SEO Plan in Saudi Arabia - $250/mo).",
   },
   {
     id: "sar-en-domination",
     packageName: "Market Domination & E-Commerce SEO Plan",
     badgeText: "Most Popular for Ambitious Companies & Salla / Zid / Shopify Stores",
-    priceSAR: "3,200",
-    billingCycle: "SAR / Month (Complete Revenue-Driven SEO Suite)",
+    priceSAR: "$450",
+    billingCycle: "USD / Month (Complete Revenue-Driven SEO Suite)",
     idealFor: "E-Commerce stores (Salla, Zid, Shopify), contracting & real estate firms, and multi-specialty clinics",
     isPopular: true,
     keywordsCount: "Up to 45 Competitive Commercial & Transactional Keywords in KSA",
@@ -774,14 +774,14 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "Monthly competitor movement tracking & new keyword opportunity capture",
     ],
     reportingAndSupport: "Bi-weekly & monthly verified GSC/GA4 reports + Dedicated Account Manager on WhatsApp",
-    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Market Domination & E-Commerce SEO Plan - 3,200 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I want to subscribe to the (Market Domination & E-Commerce SEO Plan - $450/mo).",
   },
   {
     id: "sar-en-enterprise",
     packageName: "Enterprise & National Authority Plan",
     badgeText: "For Mega E-Commerce Brands, Portals & Multi-Branch Enterprises",
-    priceSAR: "5,500",
-    billingCycle: "SAR / Month (Custom Full-Scale Market Leadership)",
+    priceSAR: "$850",
+    billingCycle: "USD / Month (Custom Full-Scale Market Leadership)",
     idealFor: "Large e-commerce catalogs, real estate/travel portals, and bilingual national enterprises",
     isPopular: false,
     keywordsCount: "Unlimited Keyword Clusters (80+ Priority Commercial Terms)",
@@ -798,7 +798,7 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "Custom live ROI, revenue attribution, and ranking dashboard",
     ],
     reportingAndSupport: "Weekly strategy calls & live reporting + 24/7 VIP engineering & SEO support",
-    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (Enterprise & National Authority SEO Plan - 5,500 SAR/mo).",
+    whatsappMsg: "Hello Unique Agency, I would like to inquire about the (Enterprise & National Authority SEO Plan - $850/mo).",
   },
 ];
 
@@ -870,7 +870,7 @@ const jsonLdSchemas = [
       { "@type": "City", name: "Madinah" },
       { "@type": "Country", name: "Saudi Arabia" },
     ],
-    priceRange: "SAR 1850 - SAR 5500",
+    priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+201270506511",
@@ -895,7 +895,7 @@ const jsonLdSchemas = [
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Saudi Arabia Monthly SEO Packages (SAR)",
+      name: "Saudi Arabia Monthly SEO Packages (USD)",
       itemListElement: SAUDI_SEO_PACKAGES_SAR.map((pkg) => ({
         "@type": "Offer",
         itemOffered: {
@@ -903,8 +903,8 @@ const jsonLdSchemas = [
           name: pkg.packageName,
           description: pkg.idealFor,
         },
-        priceCurrency: "SAR",
-        price: pkg.priceSAR.replace(/,/g, ""),
+        priceCurrency: "USD",
+        price: pkg.priceSAR.replace(/[^0-9.]/g, ""),
       })),
     },
   },
@@ -1066,7 +1066,7 @@ export default function SaudiSeoEnglishPage() {
               Saudi Cities
             </a>
             <a href="#pricing-sar" className="transition-colors hover:text-amber-400">
-              Pricing (SAR)
+              Pricing (USD)
             </a>
             <a href="#faq-ksa" className="transition-colors hover:text-emerald-400">
               FAQ
@@ -1850,7 +1850,7 @@ export default function SaudiSeoEnglishPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 9: TRANSPARENT SEO PACKAGES IN SAUDI RIYALS (SAR)
+          SECTION 9: TRANSPARENT SEO PACKAGES IN US DOLLARS (USD)
       ===================================================================== */}
       <section
         id="pricing-sar"
@@ -1860,7 +1860,7 @@ export default function SaudiSeoEnglishPage() {
           <SectionHeader
             badge="Transparent Investment — High-ROI Monthly Plans"
             title="Saudi Arabia SEO Packages & Pricing"
-            highlightedWord="in Saudi Riyals (SAR)"
+            highlightedWord="in US Dollars (USD)"
             subtitle="Choose the plan aligned with your business goals and message our engineering & SEO team on WhatsApp to launch immediately."
           />
 
@@ -1897,7 +1897,7 @@ export default function SaudiSeoEnglishPage() {
                         {pkg.priceSAR}
                       </span>
                       <span className="text-sm font-bold text-amber-300">
-                        SAR / Month
+                        USD / Month
                       </span>
                     </div>
                     <p className="mt-1.5 text-[11px] font-bold text-cyan-300">

@@ -43,25 +43,25 @@ const DOMAIN = "https://www.uniquee-ws.com";
 
 const AGENCY_PACKAGES = {
   egypt: {
-    currency: "EGP",
+    currency: "USD",
     seo: [
       {
         name: "Local Starter SEO",
-        price: "7,500 EGP/month",
+        price: "$250/month",
         keywords: "Up to 20 commercial keywords",
         url_ar: `${DOMAIN}/SEOCompanyEgypt`,
         url_en: `${DOMAIN}/en/SEOCompanyEgypt`,
       },
       {
         name: "Growth Corporate & Store SEO (Most Popular)",
-        price: "14,500 EGP/month",
+        price: "$450/month",
         keywords: "Up to 50 commercial & category terms",
         url_ar: `${DOMAIN}/SEOCompanyEgypt`,
         url_en: `${DOMAIN}/en/SEOCompanyEgypt`,
       },
       {
         name: "Enterprise & Export SEO",
-        price: "26,000 EGP/month",
+        price: "$850/month",
         keywords: "100+ Arabic & English keywords",
         url_ar: `${DOMAIN}/SEOCompanyEgypt`,
         url_en: `${DOMAIN}/en/SEOCompanyEgypt`,
@@ -70,21 +70,21 @@ const AGENCY_PACKAGES = {
     web_design: [
       {
         name: "Starter Corporate Website",
-        price: "8,500 EGP (one-time)",
+        price: "$220 (one-time)",
         delivery: "7-10 business days",
         url_ar: `${DOMAIN}/WebsiteDesignCompanyEgypt`,
         url_en: `${DOMAIN}/en/WebsiteDesignCompanyEgypt`,
       },
       {
         name: "Growth E-Commerce / Bilingual Pro (Most Popular)",
-        price: "18,500 EGP (one-time)",
+        price: "$290 (one-time)",
         delivery: "10-15 business days (Paymob, Fawry, Bosta included)",
         url_ar: `${DOMAIN}/WebsiteDesignCompanyEgypt`,
         url_en: `${DOMAIN}/en/WebsiteDesignCompanyEgypt`,
       },
       {
         name: "Enterprise Custom Next.js + Sanity CMS",
-        price: "Starting from 35,000 EGP",
+        price: "Starting from $750",
         delivery: "15-21 business days",
         url_ar: `${DOMAIN}/WebsiteDesignCompanyEgypt`,
         url_en: `${DOMAIN}/en/WebsiteDesignCompanyEgypt`,
@@ -92,46 +92,46 @@ const AGENCY_PACKAGES = {
     ],
   },
   saudi_riyadh: {
-    currency: "SAR",
+    currency: "USD",
     seo: [
       {
         name: "Riyadh Local Starter SEO",
-        price: "1,850 SAR/month",
+        price: "$250/month",
         url_ar: `${DOMAIN}/SEOcompanyinRiyadh`,
         url_en: `${DOMAIN}/en/SEOcompanyinRiyadh`,
       },
       {
         name: "Riyadh Growth & Salla/Zid SEO (Most Popular)",
-        price: "3,200 SAR/month",
+        price: "$450/month",
         url_ar: `${DOMAIN}/SEOcompanyinRiyadh`,
         url_en: `${DOMAIN}/en/SEOcompanyinRiyadh`,
       },
       {
         name: "Riyadh Enterprise Dominance",
-        price: "5,500 SAR/month",
+        price: "$850/month",
         url_ar: `${DOMAIN}/SEOcompanyinRiyadh`,
         url_en: `${DOMAIN}/en/SEOcompanyinRiyadh`,
       },
     ],
   },
   saudi_jeddah: {
-    currency: "SAR",
+    currency: "USD",
     seo: [
       {
         name: "Jeddah SEO & Local Maps Packages",
-        price: "Starting from 1,850 SAR/month",
+        price: "Starting from $250/month",
         url_ar: `${DOMAIN}/seocompanyjeddah`,
         url_en: `${DOMAIN}/en/seocompanyjeddah`,
       },
     ],
   },
   uae: {
-    currency: "AED",
+    currency: "USD",
     seo: [
       {
         name: "UAE & Dubai SEO & AI Search (GEO)",
-        price: "Custom AED monthly retainers",
-        url_ar: `${DOMAIN}/WebsiteDesignCompanyUAE`,
+        price: "$250 / $450 / $850 per month",
+        url_ar: `${DOMAIN}/SEOCompanyUAE`,
         url_en: `${DOMAIN}/en/SEOCompanyUAE`,
       },
     ],
@@ -284,7 +284,7 @@ export default function WebMcpProvider() {
           saudi_seo: { ar: "/SEOCompanySaudiArabia", en: "/en/SEOCompanySaudiArabia" },
           riyadh_seo: { ar: "/SEOcompanyinRiyadh", en: "/en/SEOcompanyinRiyadh" },
           jeddah_seo: { ar: "/seocompanyjeddah", en: "/en/seocompanyjeddah" },
-          uae_seo: { ar: "/WebsiteDesignCompanyUAE", en: "/en/SEOCompanyUAE" },
+          uae_seo: { ar: "/SEOCompanyUAE", en: "/en/SEOCompanyUAE" },
           blog: { ar: "/blog", en: "/en/blog" },
         };
 

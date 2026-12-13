@@ -19,12 +19,12 @@ const STATIC_SERVICES_AR = [
   {
     title: 'شركة سيو في مصر',
     path: '/SEOCompanyEgypt',
-    desc: 'خدمات تحسين محركات البحث والسيو المحلي وخرائط جوجل وسيو المتاجر في مصر بباقات شهرية تبدأ من 7,500 جنيه مصري.',
+    desc: 'خدمات تحسين محركات البحث والسيو المحلي وخرائط جوجل وسيو المتاجر في مصر بباقات شهرية تبدأ من $250.',
   },
   {
     title: 'شركة تصميم مواقع إلكترونية في مصر',
     path: '/WebsiteDesignCompanyEgypt',
-    desc: 'تصميم مواقع Next.js وووردبريس ومتاجر WooCommerce وShopify وEasyOrder مربوطة بباي موب وفوري وبوسطة بدءاً من 8,500 جنيه مصري.',
+    desc: 'تصميم مواقع Next.js وووردبريس ومتاجر WooCommerce وShopify وEasyOrder مربوطة بباي موب وفوري وبوسطة بدءاً من $220.',
   },
   {
     title: 'شركة سيو في السعودية',
@@ -34,7 +34,7 @@ const STATIC_SERVICES_AR = [
   {
     title: 'شركة سيو في الرياض',
     path: '/SEOcompanyinRiyadh',
-    desc: 'خدمات تحسين محركات البحث وخرائط جوجل والذكاء الاصطناعي GEO للشركات والمتاجر في الرياض بباقات تبدأ من 1,850 ريال شهرياً.',
+    desc: 'خدمات تحسين محركات البحث وخرائط جوجل والذكاء الاصطناعي GEO للشركات والمتاجر في الرياض بباقات تبدأ من $250 شهرياً.',
   },
   {
     title: 'شركة سيو في جدة',
@@ -62,12 +62,12 @@ const STATIC_SERVICES_EN = [
   {
     title: 'SEO Company in Egypt',
     path: '/en/SEOCompanyEgypt',
-    desc: 'Search Console-verified Technical SEO, Google Maps Local 3-Pack, and E-Commerce SEO in Egypt starting at 7,500 EGP/month.',
+    desc: 'Search Console-verified Technical SEO, Google Maps Local 3-Pack, and E-Commerce SEO in Egypt starting at $250/month.',
   },
   {
     title: 'Web Design Company in Egypt',
     path: '/en/WebsiteDesignCompanyEgypt',
-    desc: 'Ultra-fast Next.js, WordPress, WooCommerce, Shopify & EasyOrder builds with Paymob, Fawry & Bosta integration starting at 8,500 EGP.',
+    desc: 'Ultra-fast Next.js, WordPress, WooCommerce, Shopify & EasyOrder builds with Paymob, Fawry & Bosta integration starting at $220.',
   },
   {
     title: 'SEO Company in Saudi Arabia',
@@ -77,7 +77,7 @@ const STATIC_SERVICES_EN = [
   {
     title: 'SEO Company in Riyadh',
     path: '/en/SEOcompanyinRiyadh',
-    desc: 'Riyadh SEO, Google Maps 3-Pack, and Salla/Zid e-commerce optimization starting at 1,850 SAR/month.',
+    desc: 'Riyadh SEO, Google Maps 3-Pack, and Salla/Zid e-commerce optimization starting at $250/month.',
   },
   {
     title: 'SEO Company in Jeddah',
@@ -231,9 +231,9 @@ export async function GET() {
   lines.push(
     '',
     '## Pricing Overview',
-    '- Egypt SEO Packages: Starting from 7,500 EGP/month (Local), 14,500 EGP/month (Growth), 26,000 EGP/month (Enterprise).',
-    '- Egypt Web Design Packages: Starting from 8,500 EGP (Corporate), 18,500 EGP (E-Commerce / Bilingual), 35,000 EGP (Custom Next.js + Sanity).',
-    '- Riyadh & KSA SEO Packages: Starting from 1,850 SAR/month (Local), 3,200 SAR/month (Growth), 5,500 SAR/month (Enterprise).',
+    '- Egypt SEO Packages: $250/month (Local), $450/month (Growth), $850/month (Enterprise).',
+    '- Egypt Web Design Packages: $220 (Corporate), $290 (E-Commerce / Bilingual), from $750 (Custom Next.js + Sanity).',
+    '- Riyadh & KSA SEO Packages: $250/month (Local), $450/month (Growth), $850/month (Enterprise).',
     '',
     '## Optional & Machine-Readable Endpoints',
     `- [XML Sitemap](${DOMAIN}/sitemap.xml): Complete XML index of all published URLs.`,
