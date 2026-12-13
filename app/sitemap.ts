@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { createClient } from '@sanity/client';
+import { SITE_URL } from '@/lib/seo';
 
 const client = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'ff1dwnu5',
@@ -8,47 +9,29 @@ const client = createClient({
   useCdn: true,
 });
 
+// Google ignores priority/changefreq, and a build-time lastmod on every URL
+// teaches it to distrust lastmod, so pages only carry lastmod when it is a
+// real edit date (blog posts from Sanity).
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://www.uniquee-ws.com';
   const sitemapEntries: MetadataRoute.Sitemap = [];
 
-  const addLocalizedEntries = (
-    path: string, 
-    priority: number, 
-    changeFrequency: 'daily' | 'weekly' | 'monthly',
-    hasEnglish = true
-  ) => {
-    sitemapEntries.push({
-      url: `${baseUrl}${path}`,
-      lastModified: new Date(),
-      changeFrequency,
-      priority,
-    });
+  const addLocalizedEntries = (path: string, hasEnglish = true, lastModified?: Date) => {
+    const ar = `${SITE_URL}${path}`;
+    const en = `${SITE_URL}${path === '' ? '/en' : `/en${path}`}`;
+    const alternates = hasEnglish
+      ? { languages: { ar, en, 'x-default': ar } }
+      : undefined;
 
-    if (!hasEnglish) return;
-
-    const enPath =path === '' ? '/en' : `/en${path}`;
-    sitemapEntries.push({
-      url: `${baseUrl}${enPath}`,
-      lastModified: new Date(),
-      changeFrequency,
-      priority,
-    });
+    sitemapEntries.push({ url: ar, ...(lastModified ? { lastModified } : {}), ...(alternates ? { alternates } : {}) });
+    if (hasEnglish) {
+      sitemapEntries.push({ url: en, ...(lastModified ? { lastModified } : {}), alternates });
+    }
   };
 
   // 1. الصفحات الرئيسية الثابتة
-  const staticPages = [
-    { url: '', priority: 1.0, changeFrequency: 'daily' as const },
-    { url: '/contact', priority: 0.8, changeFrequency: 'monthly' as const },
-    { url: '/portfolio', priority: 0.9, changeFrequency: 'weekly' as const },
-    { url: '/pricing', priority: 0.9, changeFrequency: 'weekly' as const },
-    { url: '/blog', priority: 0.9, changeFrequency: 'daily' as const },
-    { url: '/about', priority: 0.8, changeFrequency: 'monthly' as const },
-  ];
-
-  staticPages.forEach((page) => {
-    addLocalizedEntries(page.url, page.priority, page.changeFrequency);
-  });
+  ['', '/contact', '/portfolio', '/pricing', '/blog', '/about', '/media'].forEach((path) =>
+    addLocalizedEntries(path)
+  );
 
   // 2. صفحات السيو الجغرافية
   const geoSlugs = [
@@ -66,57 +49,33 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Pages that exist only in Arabic (no /en version)
   const arabicOnly = new Set(['WebsiteDesignCompanyUAE']);
 
-  geoSlugs.forEach((slug) => {
-    addLocalizedEntries(`/${slug}`, 0.8, 'weekly', !arabicOnly.has(slug));
-  });
+  geoSlugs.forEach((slug) => addLocalizedEntries(`/${slug}`, !arabicOnly.has(slug)));
 
-  // 3. صفحة الخدمات
-  const serviceSlugs = [
+  // 3. صفحات الخدمات
+  [
     'services/seo', 'services/backlinks', 'services/wordpress-nextjs',
     'services/e-commerce', 'services/android', 'services/content-writing',
-  ];
+    'services/social-media',
+  ].forEach((service) => addLocalizedEntries(`/${service}`));
 
-  serviceSlugs.forEach((service) => {
-    addLocalizedEntries(`/${service}`, 0.8, 'weekly');
-  });
-
-  // 4. سحب المقالات بناءً على هيكل ملف المدونة الخاص بك (flexiblePage + blog/)
+  // 4. المقالات من Sanity (flexiblePage بمسار blog/)
   try {
-    const posts = await client.fetch(`*[_type == "flexiblePage" && slug.current match "blog*"] { 
+    const posts = await client.fetch(`*[_type == "flexiblePage" && slug.current match "blog*"] {
       "currentSlug": slug.current,
       _updatedAt
     }`);
-    
+
     if (posts && Array.isArray(posts)) {
       posts.forEach((post: { currentSlug?: string; _updatedAt: string }) => {
-        if (post.currentSlug) {
-          // استخراج الـ slug النظيف (إزالة كلمة blog/ إذا كانت موجودة لتجنب التكرار)
-          const rawSlug = post.currentSlug.startsWith('blog/') 
-            ? post.currentSlug.replace('blog/', '') 
-            : post.currentSlug;
+        if (!post.currentSlug) return;
+        const rawSlug = post.currentSlug.startsWith('blog/')
+          ? post.currentSlug.replace('blog/', '')
+          : post.currentSlug;
+        if (!rawSlug) return;
 
-          if (rawSlug) {
-            const lastModDate = new Date(post._updatedAt || Date.now());
-            // Sitemap URLs must be percent-encoded (Arabic slugs)
-            const encodedSlug = rawSlug.split('/').map(encodeURIComponent).join('/');
-
-            // المقال باللغة العربية
-            sitemapEntries.push({
-              url: `${baseUrl}/blog/${encodedSlug}`,
-              lastModified: lastModDate,
-              changeFrequency: 'weekly',
-              priority: 0.6,
-            });
-
-            // المقال باللغة الإنجليزية
-            sitemapEntries.push({
-              url: `${baseUrl}/en/blog/${encodedSlug}`,
-              lastModified: lastModDate,
-              changeFrequency: 'weekly',
-              priority: 0.6,
-            });
-          }
-        }
+        // Sitemap URLs must be percent-encoded (Arabic slugs)
+        const encodedSlug = rawSlug.split('/').map(encodeURIComponent).join('/');
+        addLocalizedEntries(`/blog/${encodedSlug}`, true, post._updatedAt ? new Date(post._updatedAt) : undefined);
       });
     }
   } catch (error) {

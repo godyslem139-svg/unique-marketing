@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
         { source: `/${from}`, destination: `/${to}`, permanent: true },
         { source: `/en/${from}`, destination: `/en/${to}`, permanent: true },
       ]),
+      // The UAE web-design page exists only in Arabic; the English URL was linked sitewide and returned 404
+      { source: "/en/WebsiteDesignCompanyUAE", destination: "/WebsiteDesignCompanyUAE", permanent: true },
+      // Routes are case-sensitive; send the mixed-case spelling to the real lowercase route
+      { source: "/SEOCompanyJeddah", destination: "/seocompanyjeddah", permanent: true },
+      { source: "/en/SEOCompanyJeddah", destination: "/en/seocompanyjeddah", permanent: true },
       { source: "/services/mobile-apps", destination: "/services/android", permanent: true },
       { source: "/en/services/mobile-apps", destination: "/en/services/android", permanent: true },
       {

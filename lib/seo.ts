@@ -2,6 +2,19 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://www.uniquee-ws.com";
 
+// Hosts that must never appear in published pages (old staging deployment, apex host).
+const NON_CANONICAL_HOSTS = /https?:\/\/(?:marketing-beta-gold-30\.vercel\.app|uniquee-ws\.com)(?=[/"'\s?#<\\]|$)/g;
+
+/**
+ * Rewrites staging/apex URLs to the canonical www host in CMS data.
+ * Raw HTML pasted into Sanity carries JSON-LD and links pointing at the
+ * Vercel staging copy, which then leaks into live pages and their schema.
+ */
+export function canonicalizeHosts<T>(data: T): T {
+  if (data == null) return data;
+  return JSON.parse(JSON.stringify(data).replace(NON_CANONICAL_HOSTS, SITE_URL));
+}
+
 /**
  * Builds a self-referencing canonical plus reciprocal hreflang links
  * for a page that exists in Arabic (root) and optionally English (/en).

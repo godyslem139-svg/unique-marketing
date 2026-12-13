@@ -3,7 +3,7 @@ import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { fitTitle, pageAlternates } from '@/lib/seo'
+import { fitTitle, pageAlternates, canonicalizeHosts } from '@/lib/seo'
 
 type Props = {
   params: Promise<{ slug: string[] }>;
@@ -14,14 +14,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slugArray = resolvedParams.slug;
   const fullSlug = Array.isArray(slugArray) ? slugArray.join('/') : slugArray;
 
-  const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
+  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
 
   if (!page) {
     return { robots: { index: false, follow: true } };
   }
 
   const title = page?.seo?.metaTitle?.en || page?.pageTitle?.en || page?.seo?.metaTitle?.ar || page?.pageTitle?.ar || fullSlug;
-  const description = page?.description || 'شركة سيو متخصصة في تحسين محركات البحث وتسويق المواقع.';
+  // Fill "Meta Description (EN)" in Sanity; the fallback is unique per page and in English.
+  const description =
+    page?.seo?.metaDescription?.en ||
+    `${page?.pageTitle?.en || title}: SEO, web design and digital marketing services from Unique. Request a free consultation today.`;
 
   return {
     title: fitTitle(title, [' | Unique']),
@@ -41,7 +44,7 @@ export default async function Page({ params }: Props) {
     notFound();
   }
 
-  const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
+  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
 
   if (!page) {
     notFound();

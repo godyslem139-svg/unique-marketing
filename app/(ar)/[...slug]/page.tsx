@@ -3,7 +3,7 @@ import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { pageAlternates } from '@/lib/seo'
+import { pageAlternates, canonicalizeHosts } from '@/lib/seo'
 
 type Props = {
   params: Promise<{ slug: string[] }>;
@@ -14,22 +14,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slugArray = resolvedParams.slug;
   const fullSlug = Array.isArray(slugArray) ? slugArray.join('/') : slugArray;
 
-  const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
+  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
 
   if (!page) {
     return { robots: { index: false, follow: true } };
   }
 
-  const isEnglish = fullSlug.startsWith('en');
+  // قراءة حقول السيو من داخل كائن seo (هذا المسار عربي فقط؛ الإنجليزي في /en)
+  const title = page?.seo?.metaTitle?.ar || page?.pageTitle?.ar || fullSlug;
 
-  // قراءة حقول السيو من داخل كائن seo
-  const title = isEnglish 
-    ? (page?.seo?.metaTitle?.en || page?.pageTitle?.en || fullSlug)
-    : (page?.seo?.metaTitle?.ar || page?.pageTitle?.ar || fullSlug);
-
-  const description = isEnglish
-    ? (page?.seo?.metaDescription?.en || page?.description?.en || '')
-    : (page?.seo?.metaDescription?.ar || page?.description?.ar || 'شركة سيو متخصصة في تحسين محركات البحث.');
+  const description =
+    page?.seo?.metaDescription?.ar ||
+    `${page?.pageTitle?.ar || title}: خدمات سيو وتصميم مواقع وتسويق رقمي من Unique. اطلب استشارة مجانية الآن.`;
 
   return {
     title: title,
@@ -47,7 +43,7 @@ export default async function Page({ params }: Props) {
     notFound();
   }
 
-  const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
+  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
 
   if (!page) {
     notFound();

@@ -5,7 +5,7 @@ import DynamicPageClient from '@/components/DynamicPageClient'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { fitTitle, pageAlternates } from '@/lib/seo'
+import { fitTitle, pageAlternates, canonicalizeHosts } from '@/lib/seo'
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -16,14 +16,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const rawSlug = decodeURIComponent(resolvedParams.slug);
   const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`;
 
-  const page = await client.fetch(PAGE_QUERY, { slug: fullSlug });
+  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }));
 
   if (!page) {
     return { robots: { index: false, follow: true } };
   }
 
   const title = page?.seo?.metaTitle?.ar || page?.pageTitle?.ar || page?.pageTitle?.en || 'مقال تفصيلي';
-  const description = page?.description || 'تصفح تفاصيل المقال وأحدث نصائح الخبراء في تحسين محركات البحث.';
+  const description =
+    page?.seo?.metaDescription?.ar ||
+    `${page?.pageTitle?.ar || title}: دليل عملي من مدونة Unique للسيو والتسويق الرقمي.`;
 
   return {
     title: fitTitle(title, [' | مدونة Unique', ' | Unique']),
@@ -37,7 +39,7 @@ export default async function BlogPostPage({ params }: Props) {
   const rawSlug = decodeURIComponent(resolvedParams.slug)
   const fullSlug = rawSlug.startsWith('blog/') ? rawSlug : `blog/${rawSlug}`
 
-  const page = await client.fetch(PAGE_QUERY, { slug: fullSlug })
+  const page = canonicalizeHosts(await client.fetch(PAGE_QUERY, { slug: fullSlug }))
 
   if (!page) {
     notFound()
