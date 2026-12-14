@@ -63,6 +63,7 @@ const globalSchema = {
         "https://www.instagram.com/unique.ws_",
         "https://www.tiktok.com/@unique.ws",
         "https://www.youtube.com/@unique_ws",
+        "https://www.linkedin.com/in/unique-company-51b146153/",
         "https://clutch.co/profile/unique-digital-agency",
       ],
     },
@@ -121,6 +122,13 @@ export default function RootDocument({
           rel="preconnect"
           href="https://fonts.gstatic.com"
           crossOrigin="anonymous"
+        />
+        {/* Blog RSS feed in the page's language, for feed readers and freshness signals */}
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title={lang === "en" ? "UNIQUE Digital Agency Blog" : "مدونة UNIQUE Digital Agency"}
+          href={lang === "en" ? "/en/feed.xml" : "/feed.xml"}
         />
         <script
           type="application/ld+json"

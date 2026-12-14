@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "Digital Agency",
   ],
   authors: [{ name: "UNIQUE Digital Agency" }],
-  publisher: "UNIQUE",
+  publisher: "UNIQUE Digital Agency",
   metadataBase: new URL(DOMAIN),
   robots: {
     index: true,

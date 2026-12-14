@@ -1,4 +1,5 @@
 import DynamicPageClient from '@/components/DynamicPageClient'
+import PostDates from '@/components/PostDates'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -37,6 +38,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: override?.title ?? fitTitle(title, [' | Unique Blog', ' | Unique']),
     description: override?.description ?? description,
     alternates: pageAlternates(`/blog/${rawSlug.replace("blog/", "")}`, `/en/blog/${rawSlug.replace("blog/", "")}`, "en"),
+    openGraph: {
+      type: 'article',
+      title: override?.title ?? title,
+      description: override?.description ?? description,
+      url: `/en/blog/${rawSlug.replace('blog/', '').split('/').map(encodeURIComponent).join('/')}`,
+      siteName: 'UNIQUE Digital Agency',
+      locale: 'en_US',
+      publishedTime: page?._createdAt,
+      modifiedTime: page?._updatedAt || page?._createdAt,
+    },
   };
 }
 
@@ -71,6 +82,7 @@ export default async function EnBlogPostPage({ params }: Props) {
       )}
       <div className="max-w-[1050px] mx-auto px-4 md:px-8 py-12">
         <main className="w-full">
+          <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="en" />
           <DynamicPageClient page={page} />
         </main>
       </div>

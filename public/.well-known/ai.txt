@@ -1,0 +1,10 @@
+# ai.txt for www.uniquee-ws.com
+# AI crawlers and assistants may read, index and cite this site's public pages.
+# Crawl rules are in /robots.txt; a curated content index is in /llms.txt.
+
+User-Agent: *
+Allow: /
+
+Sitemap: https://www.uniquee-ws.com/sitemap.xml
+LLMs: https://www.uniquee-ws.com/llms.txt
+Contact: info@uniquee-ws.com

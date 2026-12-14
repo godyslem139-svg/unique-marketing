@@ -1,5 +1,6 @@
 import { sanityImgProps } from '@/lib/image'
 import DynamicPageClient from '@/components/DynamicPageClient'
+import PostDates from '@/components/PostDates'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -37,6 +38,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: override?.title ?? fitTitle(title, [' | مدونة Unique', ' | Unique']),
     description: override?.description ?? description,
     alternates: pageAlternates(`/blog/${rawSlug.replace("blog/", "")}`, `/en/blog/${rawSlug.replace("blog/", "")}`, "ar"),
+    openGraph: {
+      type: 'article',
+      title: override?.title ?? title,
+      description: override?.description ?? description,
+      url: `/blog/${rawSlug.replace('blog/', '').split('/').map(encodeURIComponent).join('/')}`,
+      siteName: 'UNIQUE Digital Agency',
+      locale: 'ar_AR',
+      publishedTime: page?._createdAt,
+      modifiedTime: page?._updatedAt || page?._createdAt,
+    },
   };
 }
 
@@ -105,6 +116,7 @@ export default async function BlogPostPage({ params }: Props) {
                 [&_a]:text-blue-400 hover:[&_a]:text-cyan-300 [&_a]:underline [&_a]:underline-offset-4 transition-colors
                 [&_hr]:border-neutral-800 [&_hr]:my-8"
             >
+              <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="ar" />
               <DynamicPageClient page={page} />
             </div>
           </article>
