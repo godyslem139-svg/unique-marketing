@@ -107,10 +107,13 @@ function sanitizeEmbeddedHtml(html: string, eagerFirstImage = false): string {
 // Keep only the first <h1> (or none) in embedded HTML; the rest become <h2>.
 function limitH1(html: string, keepFirst: boolean): string {
   let kept = !keepFirst
+  // Each closing tag must match the tag its own heading was opened as
+  let openTag: 'h1' | 'h2' = 'h2'
   return html.replace(/<(\/?)h1(\b[^>]*)>/gi, (_m, slash: string, attrs: string) => {
-    if (slash) return kept ? `</h2>` : `</h1>`
-    if (!kept) { kept = true; return `<h1${attrs}>` }
-    return `<h2${attrs}>`
+    if (slash) return `</${openTag}>`
+    openTag = kept ? 'h2' : 'h1'
+    kept = true
+    return `<${openTag}${attrs}>`
   })
 }
 
