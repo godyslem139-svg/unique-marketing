@@ -1208,9 +1208,10 @@ export default function SocialMediaServicePage() {
                     <Image
                       src={pkg.image}
                       alt={`${pkg.name} — إدارة السوشيال ميديا UNIQUE`}
-                      fill
+                      width={1200}
+                      height={900}
                       sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-cover"
+                      className="absolute inset-0 w-full h-full object-cover"
                     />
                     <span
                       className={`absolute top-4 right-4 px-3 py-1 rounded-full text-[11px] font-extrabold backdrop-blur-md ${
@@ -1278,9 +1279,10 @@ export default function SocialMediaServicePage() {
                 <Image
                   src="/priceeee.webp"
                   alt="باقات إنتاج فيديوهات الريلز — UNIQUE Digital Agency"
-                  fill
+                  width={1493}
+                  height={2000}
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
+                  className="absolute inset-0 w-full h-full object-cover"
                 />
               </div>
             </div>

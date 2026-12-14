@@ -542,9 +542,10 @@ export default function EnPricingPage() {
                       src={pkg.image}
                       alt={`${pkg.title} - UNIQUE Digital Agency`}
                       title={pkg.title}
-                      fill
+                      width={1200}
+                      height={900}
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className="object-contain transition-transform duration-500 group-hover:scale-105 p-2"
+                      className="absolute inset-0 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105 p-2"
                     />
                     <span
                       className={`absolute top-4 left-4 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg z-10 ${
@@ -630,9 +631,10 @@ export default function EnPricingPage() {
                     src="/rils.jpeg"
                     alt="Reels Packages - UNIQUE Digital Agency"
                     title="Reels Packages"
-                    fill
+                    width={1200}
+                    height={900}
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-contain transition-transform duration-500 group-hover:scale-105 p-2"
+                    className="absolute inset-0 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105 p-2"
                   />
                   <span className="absolute top-4 left-4 bg-gradient-to-r from-blue-600 to-cyan-500 text-white text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg z-10">
                     Reels Offers
@@ -751,9 +753,10 @@ export default function EnPricingPage() {
                         src={pkg.image}
                         alt={`${pkg.title} - UNIQUE Digital Agency`}
                         title={pkg.title}
-                        fill
+                        width={1200}
+                        height={900}
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-contain transition-transform duration-500 group-hover:scale-105 p-1.5"
+                        className="absolute inset-0 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105 p-1.5"
                       />
                       <span
                         className={`absolute top-4 left-4 inline-flex items-center gap-1.5 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg z-10 ${
@@ -923,9 +926,10 @@ export default function EnPricingPage() {
                         src={pkg.image}
                         alt={`${pkg.title} - UNIQUE Digital Agency`}
                         title={pkg.title}
-                        fill
+                        width={1200}
+                        height={900}
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-contain transition-transform duration-500 group-hover:scale-105 p-1"
+                        className="absolute inset-0 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105 p-1"
                       />
                       <span
                         className={`absolute top-4 left-4 inline-flex items-center gap-1.5 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg z-10 ${
@@ -1107,9 +1111,10 @@ export default function EnPricingPage() {
               <Image
                 src={lightboxImage.src}
                 alt={lightboxImage.title}
-                fill
+                width={1200}
+                height={900}
                 sizes="100vw"
-                className="object-contain"
+                className="absolute inset-0 w-full h-full object-contain"
               />
             </div>
           </div>

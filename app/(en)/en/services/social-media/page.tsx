@@ -1208,9 +1208,10 @@ export default function SocialMediaServiceEnPage() {
                     <Image
                       src={pkg.image}
                       alt={`${pkg.name} — UNIQUE Social Media Management`}
-                      fill
+                      width={1200}
+                      height={900}
                       sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-cover"
+                      className="absolute inset-0 w-full h-full object-cover"
                     />
                     <span
                       className={`absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-extrabold backdrop-blur-md ${
@@ -1276,9 +1277,10 @@ export default function SocialMediaServiceEnPage() {
                 <Image
                   src="/rils.jpeg"
                   alt="Professional Reels Video Packages — UNIQUE Digital Agency"
-                  fill
+                  width={1200}
+                  height={900}
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
+                  className="absolute inset-0 w-full h-full object-cover"
                 />
               </div>
             </div>

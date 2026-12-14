@@ -58,9 +58,10 @@ export default function PortfolioMarquee() {
                   src={project.image}
                   alt={`صورة مشروع ${project.title || 'مشروع'}`}
                   title={project.title}
-                  fill
+                  width={1200}
+                  height={900}
                   sizes="350px"
-                  className="object-contain transition-transform duration-500 group-hover:scale-105"
+                  className="absolute inset-0 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
                 />
                 
                 {project.category && (

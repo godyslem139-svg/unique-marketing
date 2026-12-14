@@ -64,8 +64,10 @@ export default function AboutSeoSection() {
                 src="/AboutSeoSection.webp"
                 alt="About SEO Section"
                 title="About SEO Section"
-                fill
-                className="object-cover group-hover:scale-105 transition duration-500"
+                width={1024}
+                height={571}
+                sizes="(max-width: 1024px) 100vw, 38vw"
+                className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500"
                 priority
               />
             </div>

@@ -101,9 +101,10 @@ export default function HomePricing() {
                   src={pkg.image}
                   alt={`${pkg.title} - The Light House`}
                   title={pkg.title}
-                  fill
+                  width={1200}
+                  height={900}
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                  className="object-contain transition-transform duration-500 group-hover:scale-105"
+                  className="absolute inset-0 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
                 />
                 <span className={`absolute top-4 ${locale === 'ar' ? 'start-4' : 'start-4'} bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10`}>
                   {pkg.badge}

@@ -33,8 +33,9 @@ export default function Footer() {
                 src="/logo.webp"
                 alt="Unique Agency Logo"
                 title="Unique Agency Logo"
-                fill
-                className="object-cover"
+                width={80}
+                height={80}
+                className="w-full h-full object-cover"
               />
             </div>
             <div>
