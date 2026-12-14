@@ -80,11 +80,7 @@ export default function HeroSection() {
           <div className="relative z-10 w-full lg:w-[38%] flex flex-col gap-6">
             
             <div className="p-5 rounded-2xl bg-black/80 border border-blue-500/40 backdrop-blur-md shadow-[0_0_20px_rgba(30,58,138,0.2)]">
-              <div className={`flex justify-between items-center mb-3 ${locale === 'ar' ? '' : 'flex-row-reverse'}`}>
-                <span className="text-xs text-blue-400 font-bold flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-                  {t.Hero?.live}
-                </span>
+              <div className="flex items-center mb-3">
                 <span className="text-xs text-gray-300">{t.Hero?.campaignPerformance}</span>
               </div>
               <div className={`text-3xl md:text-4xl font-black text-blue-400 mb-3 ${locale === 'ar' ? 'text-left' : 'text-right'}`}>+184%</div>
