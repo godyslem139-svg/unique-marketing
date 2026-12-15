@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CaseStudiesSection from "@/components/CaseStudiesSection";
 import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
@@ -1908,6 +1909,8 @@ export default function JeddahSeoEnglishPage() {
           </div>
         </div>
       </section>
+
+      <CaseStudiesSection lang="en" />
 
       {/* =====================================================================
           SECTION 8: 90-DAY ROADMAP FOR JEDDAH BUSINESSES

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CaseStudiesSection from "@/components/CaseStudiesSection";
 import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
@@ -1665,6 +1666,8 @@ export default function SaudiSeoPage() {
           </div>
         </div>
       </section>
+
+      <CaseStudiesSection lang="ar" />
 
       {/* =====================================================================
           SECTION 6: AI SEARCH & GENERATIVE ENGINE OPTIMIZATION (GEO) IN KSA

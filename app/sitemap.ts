@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { createClient } from '@sanity/client';
 import { SITE_URL, publicBlogSlug, ARABIC_ONLY_PAGES } from '@/lib/seo';
+import { CASE_STUDIES } from '@/lib/case-studies';
 
 const client = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'ff1dwnu5',
@@ -59,6 +60,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     'services/e-commerce', 'services/android', 'services/content-writing',
     'services/social-media',
   ].forEach((service) => addLocalizedEntries(`/${service}`));
+
+  // دراسات الحالة
+  CASE_STUDIES.forEach(({ slug }) => addLocalizedEntries(`/case-studies/${slug}`));
 
   // 4. المقالات من Sanity (flexiblePage بمسار blog/)
   try {

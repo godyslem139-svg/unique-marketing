@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CaseStudiesSection from "@/components/CaseStudiesSection";
 import { pageAlternates } from "@/lib/seo";
 
 // ============================================================================
@@ -1981,6 +1982,8 @@ export default function RiyadhSeoPage() {
           </div>
         </div>
       </section>
+
+      <CaseStudiesSection lang="ar" />
 
       {/* =====================================================================
           SECTION 8: UNIQUE'S 4 COMPREHENSIVE SEO CHECKLIST TABLES + LIVE TERMINAL

@@ -1,6 +1,8 @@
 import { client } from '@/sanity/lib/client'
 import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
+import CaseStudiesSection from '@/components/CaseStudiesSection'
+import { SAUDI_SANITY_PAGES } from '@/lib/case-studies'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { fitTitle, pageAlternates, canonicalizeHosts } from '@/lib/seo'
@@ -58,5 +60,10 @@ export default async function Page({ params }: Props) {
     notFound();
   }
 
-  return <DynamicPageClient page={page} />;
+  return (
+    <>
+      <DynamicPageClient page={page} />
+      {SAUDI_SANITY_PAGES.has(fullSlug) && <CaseStudiesSection lang="en" />}
+    </>
+  );
 }

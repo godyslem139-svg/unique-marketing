@@ -12,7 +12,7 @@ import { publicBlogSlug } from '@/lib/seo'
 const DEDICATED_ROUTES = new Set([
   'SEOCompanyEgypt', 'SEOCompanySaudiArabia', 'SEOCompanyUAE', 'SEOcompanyinRiyadh',
   'WebsiteDesignCompanyEgypt', 'WebsiteDesignCompanyUAE', 'seocompanyjeddah',
-  'about', 'blog', 'contact', 'media', 'portfolio', 'pricing', 'services', 'studio', 'en',
+  'about', 'blog', 'case-studies', 'contact', 'media', 'portfolio', 'pricing', 'services', 'studio', 'en',
 ])
 
 async function sanitySlugs(): Promise<string[]> {

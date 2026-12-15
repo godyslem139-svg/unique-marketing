@@ -1,5 +1,6 @@
 import { client } from '@/sanity/lib/client'
 import { publicBlogSlug } from '@/lib/seo'
+import { CASE_STUDIES, caseStudyPath } from '@/lib/case-studies'
 import { defineQuery } from 'next-sanity'
 
 // إعادة توليد الملف تلقائياً كل ساعة لالتقاط أحدث مقالات وصفحات Sanity
@@ -166,6 +167,13 @@ export async function GET() {
     '## Core Services (English)',
     ...STATIC_SERVICES_EN.map(
       (s) => `- [${s.title}](${DOMAIN}${s.path}): ${s.desc}`
+    ),
+    '',
+    '## Case Studies',
+    ...CASE_STUDIES.flatMap((c) =>
+      (['ar', 'en'] as const).map(
+        (lang) => `- [${c.client[lang]}](${DOMAIN}${caseStudyPath(c.slug, lang)}): ${c.metaDescription[lang]}`
+      )
     ),
   ]
 
