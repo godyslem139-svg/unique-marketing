@@ -6,6 +6,7 @@ import { CASE_STUDIES, caseStudyPath, type CaseStudy, type Lang } from "@/lib/ca
 const TEXT = {
   ar: {
     title: "دراسات حالة لعملائنا في السعودية",
+    pageTitle: "دراسات حالة: ماذا حققنا لعملائنا؟",
     subtitle: "اختر اسم العميل لترى ما نفذناه له والنتائج كما ظهرت في تقارير جوجل.",
     tabs: "دراسات الحالة",
     cta: "اقرأ دراسة الحالة كاملة",
@@ -13,6 +14,7 @@ const TEXT = {
   },
   en: {
     title: "Case studies from our clients in Saudi Arabia",
+    pageTitle: "Case studies: what we achieved for our clients",
     subtitle: "Pick a client to see what we did and the results, as shown in Google's own reports.",
     tabs: "Case studies",
     cta: "Read the full case study",
@@ -20,15 +22,16 @@ const TEXT = {
   },
 };
 
-function CasePanel({ study, lang }: { study: CaseStudy; lang: Lang }) {
+function CasePanel({ study, lang, isPage }: { study: CaseStudy; lang: Lang; isPage: boolean }) {
   const t = TEXT[lang];
+  const Heading = isPage ? "h2" : "h3";
   return (
     <article className="grid overflow-hidden rounded-3xl border border-neutral-800 bg-[#070B14] lg:grid-cols-2">
       <div className="p-6 sm:p-10">
         <p className="text-sm font-bold text-cyan-300">
           {study.sector[lang]} · {study.location[lang]}
         </p>
-        <h3 className="mt-3 text-2xl font-black leading-snug text-white sm:text-3xl">{study.title[lang]}</h3>
+        <Heading className="mt-3 text-2xl font-black leading-snug text-white sm:text-3xl">{study.title[lang]}</Heading>
         <p className="mt-4 text-base leading-relaxed text-neutral-300">{study.summary[lang]}</p>
         <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-6">
           {study.metrics.map((m) => (
@@ -82,8 +85,10 @@ function CasePanel({ study, lang }: { study: CaseStudy; lang: Lang }) {
   );
 }
 
-export default function CaseStudiesSection({ lang }: { lang: Lang }) {
+/** `isPage`: the section is the whole /case-studies page, so its title is the H1. */
+export default function CaseStudiesSection({ lang, isPage = false }: { lang: Lang; isPage?: boolean }) {
   const t = TEXT[lang];
+  const Heading = isPage ? "h1" : "h2";
   return (
     <section
       id="case-studies"
@@ -91,7 +96,7 @@ export default function CaseStudiesSection({ lang }: { lang: Lang }) {
       className="relative z-10 scroll-mt-24 border-b border-neutral-900 bg-black py-20 text-start lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-black leading-tight text-white sm:text-4xl">{t.title}</h2>
+        <Heading className="text-3xl font-black leading-tight text-white sm:text-4xl">{isPage ? t.pageTitle : t.title}</Heading>
         <p className="mb-8 mt-4 max-w-2xl text-base leading-relaxed text-neutral-300 sm:text-lg">{t.subtitle}</p>
         <CaseStudyTabs
           label={t.tabs}
@@ -99,7 +104,7 @@ export default function CaseStudiesSection({ lang }: { lang: Lang }) {
           tabs={CASE_STUDIES.map((study) => ({
             id: study.slug,
             label: study.name[lang],
-            panel: <CasePanel study={study} lang={lang} />,
+            panel: <CasePanel study={study} lang={lang} isPage={isPage} />,
           }))}
         />
       </div>

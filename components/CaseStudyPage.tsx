@@ -8,7 +8,7 @@ const WHATSAPP = "201270506511";
 const TEXT = {
   ar: {
     home: "الرئيسية",
-    caseStudy: "دراسة حالة",
+    caseStudies: "دراسات الحالة",
     visit: "زيارة الموقع",
     reviewsLink: "شاهد تقييمات العملاء",
     challenge: "أين كانت المشكلة؟",
@@ -42,7 +42,7 @@ const TEXT = {
   },
   en: {
     home: "Home",
-    caseStudy: "Case study",
+    caseStudies: "Case studies",
     visit: "Visit the website",
     reviewsLink: "See customer reviews",
     challenge: "What was the problem?",
@@ -133,7 +133,8 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: t.home, item: `${SITE_URL}${prefix || "/"}` },
-          { "@type": "ListItem", position: 2, name: `${t.caseStudy}: ${study.name[lang]}`, item: url },
+          { "@type": "ListItem", position: 2, name: t.caseStudies, item: `${SITE_URL}${prefix}/case-studies` },
+          { "@type": "ListItem", position: 3, name: study.name[lang], item: url },
         ],
       },
     ],
@@ -150,9 +151,11 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
               {t.home}
             </Link>
             <span aria-hidden="true">/</span>
-            <span className="text-neutral-200">
-              {t.caseStudy}: {study.name[lang]}
-            </span>
+            <Link href={`${prefix}/case-studies`} className="hover:text-white">
+              {t.caseStudies}
+            </Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-neutral-200">{study.name[lang]}</span>
           </nav>
           <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
             <div>

@@ -214,6 +214,12 @@ export default function Navbar() {
                     {t.Navbar.portfolio}
                   </Link>
                 </li>
+                <li>
+                  <Link href={getLocalizedPath("/case-studies")} title={locale === "ar" ? "دراسات الحالة" : "Case Studies"} onClick={() => setIsMenuOpen(false)} className="flex items-center gap-3 text-gray-200 hover:text-blue-400 transition py-1">
+                    <span className="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                    {locale === "ar" ? "دراسات الحالة" : "Case Studies"}
+                  </Link>
+                </li>
                 <Link href={getLocalizedPath("/media")} title={t.Navbar.media} onClick={() => setIsMenuOpen(false)} className="flex items-center gap-3 text-gray-200 hover:text-blue-400 transition py-1">
                     <span className="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
                     {t.Navbar.media}

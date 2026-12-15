@@ -62,6 +62,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ].forEach((service) => addLocalizedEntries(`/${service}`));
 
   // دراسات الحالة
+  addLocalizedEntries('/case-studies');
   CASE_STUDIES.forEach(({ slug }) => addLocalizedEntries(`/case-studies/${slug}`));
 
   // 4. المقالات من Sanity (flexiblePage بمسار blog/)
