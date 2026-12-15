@@ -20,6 +20,17 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Production copies on *.vercel.app duplicate the real site. Preview builds are left alone.
+      ...(process.env.VERCEL_ENV === "production"
+        ? [
+            {
+              source: "/:path((?!api/).*)",
+              has: [{ type: "host" as const, value: ".*\\.vercel\\.app" }],
+              destination: "https://www.uniquee-ws.com/:path",
+              permanent: true,
+            },
+          ]
+        : []),
       // Old short URLs that were used in canonical/hreflang tags but never existed as routes
       ...[
         ["riyadh-seo", "SEOcompanyinRiyadh"],
