@@ -1244,7 +1244,7 @@ export default function BacklinksServiceEnglishPage() {
             badge="UNIQUE Safety Protocol"
             title="4 Quality Standards Protecting"
             highlight="Your Domain & Boosting Rankings"
-            subtitle="Strict adherence to Google Spam Policies ensures durable authority growth with zero penalty risk."
+            subtitle="Strict adherence to Google Spam Policies supports durable authority growth and reduces penalty risk."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">

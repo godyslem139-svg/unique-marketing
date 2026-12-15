@@ -429,7 +429,7 @@ const CORE_WEB_SERVICES_EGYPT: WebServicePillar[] = [
     summary:
       "When your business demands a decisive technical edge over every competitor in Egypt, we engineer custom web platforms with Next.js App Router and Sanity CMS—delivering instant page loads, enterprise security, and unmatched Google SEO performance.",
     businessImpactInEgypt:
-      "Ideal for real estate developers, medical centers, tourism portals, and high-growth startups targeting top-3 Google rankings on competitive keywords.",
+      "Ideal for real estate developers, medical centers, tourism portals, and high-growth startups competing for Google visibility on competitive keywords.",
     executionChecklist: [
       "98+ Google PageSpeed Insights with Server-Side Rendering (SSR) and Edge CDN",
       "Intuitive bilingual Sanity CMS for effortless articles, projects, and page updates",
@@ -987,7 +987,7 @@ const EGYPT_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "Choosing Your Stack",
     q: "Should I build my Egyptian website on WordPress, Next.js, or Shopify?",
-    a: "Shopify or WooCommerce is ideal for Egyptian local brands scaling Meta and TikTok ads quickly; clean WordPress works well for standard corporate sites and clinics; while Next.js + Sanity CMS is the top choice for real estate, tourism, and competitive industries targeting peak speed (98+) and #1 Google SEO rankings.",
+    a: "Shopify or WooCommerce is ideal for Egyptian local brands scaling Meta and TikTok ads quickly; clean WordPress works well for standard corporate sites and clinics; while Next.js + Sanity CMS is the top choice for real estate, tourism, and competitive industries targeting peak speed (98+) and strong technical SEO.",
   },
   {
     tag: "Payments & Shipping",

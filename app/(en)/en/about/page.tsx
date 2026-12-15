@@ -40,7 +40,7 @@ export default function AboutPageEn() {
     {
       number: '+1,200',
       label: 'Top Ranked Keywords',
-      desc: 'Dominating first-page Google search results',
+      desc: 'Strong visibility in Google search results',
     },
     {
       number: '99%',
@@ -65,7 +65,7 @@ export default function AboutPageEn() {
     },
     seo: {
       badge: 'Search Engine Optimization (SEO)',
-      title: 'Dominating Google First Page & Multiplying Targeted Traffic',
+      title: 'Improving Google Visibility & Growing Targeted Traffic',
       description:
         'Our 15+ years of deep expertise in search engine algorithms gives our clients an unfair competitive advantage. We execute holistic SEO strategies covering deep Technical SEO audits, Schema Markup, high-intent keyword mapping, and authoritative backlink acquisition.',
       points: [
@@ -527,7 +527,7 @@ export default function AboutPageEn() {
 
               <div className="lg:col-span-5 bg-neutral-950 p-6 sm:p-8 rounded-2xl border border-neutral-800 space-y-4">
                 <h4 className="text-lg font-extrabold text-blue-400 border-b border-neutral-800 pb-3">
-                  What Do We Guarantee?
+                  What Do You Get?
                 </h4>
                 <ul className="space-y-4">
                   {pillars[activeTab].points.map((pt, i) => (
@@ -620,7 +620,7 @@ export default function AboutPageEn() {
               Why Choose UNIQUE?
             </span>
             <h2 className="text-3xl sm:text-5xl font-black text-white mb-4">
-              Core Values That Guarantee Your Digital Edge
+              Core Values That Support Your Digital Edge
             </h2>
           </div>
 

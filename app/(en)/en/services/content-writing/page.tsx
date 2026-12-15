@@ -273,7 +273,7 @@ const SIX_CONTENT_PILLARS: ContentPillar[] = [
     title: "Semantic SEO & GEO Blog Articles",
     subLabel: "Topical Authority • Search Intent • AI Citation Ready",
     summary:
-      "In-depth, research-backed blog articles built around real commercial search intent—formatted with clean headings, comparison tables, and internal links to rank on Page 1 and AI Overviews.",
+      "In-depth, research-backed blog articles built around real commercial search intent—formatted with clean headings, comparison tables, and internal links to compete on Google and in AI Overviews.",
     impact: "Turns your blog into a compounding organic asset that attracts free leads for years.",
     features: [
       "Commercial & informational keyword research plus competitor gap mapping",

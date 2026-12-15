@@ -301,14 +301,14 @@ const HERO_KPIS: HeroKpiCard[] = [
     id: "geo",
     value: "SEO + GEO",
     title: "Rank on Google & ChatGPT",
-    subtitle: "We build entity authority so your brand ranks on Google Page #1 and inside AI Overviews & ChatGPT.",
+    subtitle: "We build entity authority to improve your brand's visibility on Google and inside AI Overviews & ChatGPT.",
     accent: "cyan",
   },
   {
     id: "maps",
-    value: "Top 3",
-    title: "Egypt Google Maps Dominance",
-    subtitle: "Multiply inbound calls and direction requests across New Cairo, Sheikh Zayed, Maadi & Alexandria.",
+    value: "Local Pack",
+    title: "Egypt Google Maps Visibility",
+    subtitle: "Grow inbound calls and direction requests across New Cairo, Sheikh Zayed, Maadi & Alexandria.",
     accent: "blue",
   },
   {
@@ -397,12 +397,12 @@ const CORE_SEO_SERVICES_EGYPT: SeoServicePillar[] = [
       "Embedded LocalBusiness GeoCoordinates Schema tying your site to your exact branch",
     ],
     deliverables: [
-      "Google Maps Top 3 Focus",
+      "Google Maps Focus",
       "Call & Direction Tracking",
       "District Landing Pages",
       "GBP Management",
     ],
-    whatsappText: "Hello UNIQUE! I want to rank #1 on Google Maps and Local SEO in Egypt.",
+    whatsappText: "Hello UNIQUE! I want to improve my Google Maps and Local SEO visibility in Egypt.",
   },
   {
     id: "ecommerce-seo",
@@ -438,12 +438,12 @@ const CORE_SEO_SERVICES_EGYPT: SeoServicePillar[] = [
     summary:
       "No generic filler blog posts—we engineer a complete Topical Map covering commercial service pages, comparison guides, and localized Egyptian buyer resources written to convert.",
     businessImpactInEgypt:
-      "Establishes your domain as the #1 authority in your Egyptian niche while turning readers into WhatsApp leads.",
+      "Establishes your domain as a trusted authority in your Egyptian niche while turning readers into WhatsApp leads.",
     executionChecklist: [
       "Search intent mapping & content gap analysis against Egypt's top 5 competitors",
       "High-converting Money Pages engineered for immediate commercial rankings",
       "Interlinked Topic Clusters passing internal link equity to core service pages",
-      "Strategic content refreshes to reclaim and lock top-3 positions",
+      "Strategic content refreshes to recover and improve rankings",
       "Native-grade Arabic and English editorial execution tailored to Egypt",
     ],
     deliverables: [
@@ -786,7 +786,7 @@ const EGYPT_6_SECTORS: EgyptSectorItem[] = [
     projectsCount: "High-Intent Commercial Focus",
     avgGrowth: "+240% WhatsApp Leads",
     description:
-      "Rank #1 for ready-to-hire Egyptian queries like 'Best Company' and 'Prices in Egypt' that convert immediately.",
+      "Target ready-to-hire Egyptian queries like 'Best Company' and 'Prices in Egypt'.",
     keySeoFocus: [
       "Conversion-focused Money Pages",
       "SEO-structured case studies & portfolios",
@@ -883,16 +883,16 @@ const NINETY_DAY_ROADMAP_EGYPT: NinetyDayPhase[] = [
       "Google Business Profile optimization & local citation expansion",
       "Safe editorial backlinks pointing to high-priority revenue pages",
     ],
-    milestoneOutput: "Commercial keywords entering Page #1 + rising organic clicks",
+    milestoneOutput: "Improving commercial keyword rankings + rising organic clicks",
   },
   {
     phaseNum: "03",
     timeframe: "Days 61 – 90",
-    title: "Top-3 Dominance & Conversion Scaling",
+    title: "Ranking Growth & Conversion Scaling",
     description:
-      "We push Page-1 keywords into Top-3 slots, refine CTR and lead conversion paths, and scale visibility inside AI search engines.",
+      "We strengthen your best-performing keywords, refine CTR and lead conversion paths, and scale visibility inside AI search engines.",
     tasks: [
-      "Boost positions #4–#10 into Top-3 high-click positions",
+      "Improve keywords in positions #4–#10 to earn more clicks",
       "CRO refinement to maximize WhatsApp leads & store checkout rate",
       "Expand brand citations across ChatGPT & Google AI Overviews",
     ],
@@ -1035,7 +1035,7 @@ const EGYPT_SEO_FAQS: EgyptSeoFaq[] = [
     category: "Local SEO",
     question: "Can we target only Cairo, New Cairo, Sheikh Zayed, or Alexandria?",
     answer:
-      "Absolutely. We tailor Local SEO and Google Business Profile strategies to specific districts or governorates so you dominate local Maps and 'Near Me' searches before expanding nationwide.",
+      "Yes. We tailor Local SEO and Google Business Profile strategies to specific districts or governorates to improve your visibility in local Maps and 'Near Me' searches before expanding nationwide.",
   },
   {
     id: "faq-6",
@@ -1294,7 +1294,7 @@ export default function EgyptSeoEnglishPage() {
                 <MapPin className="w-3.5 h-3.5 text-emerald-400" />
                 <span>Cairo • Alexandria • Nationwide Egypt</span>
                 <span className="text-neutral-600">•</span>
-                <span className="text-cyan-300">Google Page #1 &amp; AI Search (GEO)</span>
+                <span className="text-cyan-300">Google &amp; AI Search Visibility (GEO)</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1] mb-6">
@@ -1429,7 +1429,7 @@ export default function EgyptSeoEnglishPage() {
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-white flex items-center gap-1.5">
                       <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                      Egypt Local 3-Pack Snapshot
+                      Egypt Local 3-Pack (Illustrative Example)
                     </span>
                     <span className="text-[11px] text-amber-300 font-semibold">New Cairo • Zayed • Alex</span>
                   </div>
@@ -2009,7 +2009,7 @@ export default function EgyptSeoEnglishPage() {
             badge="Predictable Execution"
             title="Your 90-Day Egypt SEO"
             highlight="Growth & Ranking Roadmap"
-            subtitle="Clear monthly milestones from Day 1 technical cleanup to Day 90 Page-1 commercial keyword dominance."
+            subtitle="Clear monthly milestones from Day 1 technical cleanup to Day 90 commercial keyword targeting."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-7">
@@ -2240,7 +2240,7 @@ export default function EgyptSeoEnglishPage() {
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight mb-5">
-              Ready to Own Page #1 of Google in{" "}
+              Ready to Improve Your Google Visibility in{" "}
               <span className="bg-gradient-to-r from-blue-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
                 Egypt?
               </span>

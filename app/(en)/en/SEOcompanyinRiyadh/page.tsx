@@ -132,7 +132,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Riyadh | SEO & AI Search Experts | Unique",
   description:
-    "Leading SEO Company in Riyadh, Saudi Arabia. We rank your business #1 on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). Verified 90-day SEO growth for enterprises, factories, clinics, real estate & Salla, Zid, and Shopify stores in Riyadh.",
+    "Leading SEO Company in Riyadh, Saudi Arabia. We improve your visibility on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). SEO for enterprises, factories, clinics, real estate & Salla, Zid, and Shopify stores in Riyadh.",
   keywords: [
     "SEO Company in Riyadh",
     "Best SEO Agency Riyadh",
@@ -168,9 +168,9 @@ export const metadata: Metadata = {
   openGraph: {
     images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title:
-      "SEO Company in Riyadh | Dominate Google Page #1, Maps & AI Search | Unique",
+      "SEO Company in Riyadh | Google, Maps & AI Search Visibility | Unique",
     description:
-      "Your strategic SEO partner in Riyadh. Full-stack Technical SEO, Local 3-Pack Maps domination across North Riyadh, Olaya, KAFD & Industrial Cities, plus E-Commerce SEO for Salla, Zid & Shopify.",
+      "Your strategic SEO partner in Riyadh. Full-stack Technical SEO, Local 3-Pack Maps SEO across North Riyadh, Olaya, KAFD & Industrial Cities, plus E-Commerce SEO for Salla, Zid & Shopify.",
     url: "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh",
     siteName: "Unique Agency",
     locale: "en_SA",
@@ -319,9 +319,9 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "kpi-riyadh-maps",
-    value: "Top #3",
+    value: "Local Pack",
     title: "Riyadh Google Maps Local Pack",
-    subtitle: "Dominating local searches across North Riyadh, Al Malqa, Al Olaya, Al Yasmin, King Fahd Rd & KAFD",
+    subtitle: "Targeting local searches across North Riyadh, Al Malqa, Al Olaya, Al Yasmin, King Fahd Rd & KAFD",
     accent: "cyan",
   },
   {
@@ -334,8 +334,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-riyadh-ai",
     value: "Google + AI",
-    title: "SERP #1 & AI Search (ChatGPT / GEO)",
-    subtitle: "Dual engineering to rank #1 on Google.com.sa and in ChatGPT & Google AI Overviews recommendations",
+    title: "Google & AI Search (ChatGPT / GEO)",
+    subtitle: "Dual engineering to improve visibility on Google.com.sa and in ChatGPT & Google AI Overviews recommendations",
     accent: "blue",
   },
 ];
@@ -372,21 +372,21 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     title: "Riyadh Local SEO & Google Business Profile (Maps 3-Pack) Domination",
     arabicSubtitle: "السيو المحلي وتصدر خرائط قوقل في أحياء الرياض",
     summary:
-      "Thousands of high-spending buyers in Riyadh search locally every day—such as 'best dental clinic North Riyadh', 'law firm Olaya', or 'warehouse contractor Riyadh'. We position your business in the Top 3 Google Maps Local Pack and localized organic results.",
+      "Thousands of high-spending buyers in Riyadh search locally every day—such as 'best dental clinic North Riyadh', 'law firm Olaya', or 'warehouse contractor Riyadh'. We work to improve your visibility in the Google Maps Local Pack and localized organic results.",
     businessImpactInRiyadh:
       "Multiplies direct phone calls, WhatsApp inquiries, and branch visits across Riyadh by over +330%.",
     executionChecklist: [
       "Full verification and optimization of your Google Business Profile (GBP) with Riyadh coordinates, localized categories, and geo-tagged media",
       "Building unique, non-duplicate landing pages targeting Riyadh's key corridors (North Riyadh, Olaya, Diriyah, Industrial Cities)",
       "Standardizing NAP (Name, Address, Phone) citations across authoritative Saudi commercial directories",
-      "Implementing a customer review growth and keyword-rich response system to lock in Map Pack leadership",
+      "Implementing a customer review growth and keyword-rich response system to strengthen Map Pack visibility",
     ],
     deliverables: [
       "Fully Optimized Riyadh Google Business Profile (GBP)",
       "Dedicated Riyadh District & Corridor Landing Pages",
-      "Top 3 Google Maps Local Pack Ranking Execution",
+      "Google Maps Local Pack Optimization",
     ],
-    whatsappText: "Hello Unique Agency, I want Local SEO and Google Maps Top-3 ranking for my business in Riyadh.",
+    whatsappText: "Hello Unique Agency, I want Local SEO and Google Maps optimization for my business in Riyadh.",
   },
   {
     id: "ryd-en-ecommerce",
@@ -431,7 +431,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     deliverables: [
       "Bilingual B2B & Industrial Keyword Blueprint",
       "High-Converting Corporate Service & RFQ Pages",
-      "Top-3 Visibility for Riyadh Industrial & Corporate Terms",
+      "Stronger Visibility for Riyadh Industrial & Corporate Terms",
     ],
     whatsappText: "Hello Unique Agency, I need B2B / Industrial / Corporate SEO for my company in Riyadh.",
   },
@@ -465,13 +465,13 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     title: "Topical Authority Content & White-Hat Saudi Digital PR",
     arabicSubtitle: "بناء السلطة الموضوعية والباك لينك السعودي الآمن والموثوق",
     summary:
-      "Competing on Page #1 in Riyadh requires genuine domain authority—not cheap spam links. We build deep bilingual Topical Authority content clusters backed by contextual White-Hat Dofollow backlinks and Guest Posts on respected Saudi and GCC publications.",
+      "Competing for top keywords in Riyadh requires genuine domain authority—not cheap spam links. We build deep bilingual Topical Authority content clusters backed by contextual White-Hat Dofollow backlinks and Guest Posts on respected Saudi and GCC publications.",
     businessImpactInRiyadh:
-      "Safely elevates your Domain Rating (DR) and locks in permanent Top-3 positions against Riyadh's strongest rivals.",
+      "Safely elevates your Domain Rating (DR) and helps you compete with Riyadh's strongest rivals.",
     executionChecklist: [
       "Developing a localized Arabic & English content calendar addressing every buyer question in your Riyadh sector",
       "Publishing contextual Guest Posts and editorial PR features on high-traffic Saudi and Arab industry portals",
-      "Maintaining a natural, penalty-proof Anchor Text profile across brand, local, and commercial terms",
+      "Maintaining a natural, balanced Anchor Text profile across brand, local, and commercial terms",
       "Auditing legacy backlinks and disavowing any toxic or spammy domains",
     ],
     deliverables: [
@@ -535,7 +535,7 @@ const RIYADH_DISTRICTS_ZONES: RiyadhDistrictZone[] = [
     targetBusinesses: ["Factories, Manufacturing & B2B Suppliers", "General Contracting, Steel Hangars & Sandwich Panels", "Warehousing, Freight & Logistics Firms", "Wholesale Building Materials & Equipment"],
     localSeoActions: [
       "Targeting high-contract B2B industrial and procurement keywords across Riyadh's Industrial Cities",
-      "Ranking #1 for warehouse construction, steel hangars, car parking shades, and industrial logistics",
+      "Targeting searches for warehouse construction, steel hangars, car parking shades, and industrial logistics",
       "Integrating fast technical catalog pages with instant WhatsApp and RFQ lead forms",
     ],
     localKeywords: ["steel hangar contractor riyadh", "sandwich panel installation riyadh", "industrial suppliers 2nd industrial city riyadh"],
@@ -556,14 +556,14 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
       "Custom CSS UI enhancements to elevate brand prestige, mobile speed, and checkout conversion",
       "Publishing commercial blog clusters on Salla that drive ready-to-buy shoppers directly to product pages",
     ],
-    expectedGrowth: "+280% to +450% growth in organic non-ad traffic and orders within 90 days",
+    expectedGrowth: "Gradual growth in organic non-ad traffic and orders, measured every month",
     whatsappMsg: "Hello Unique Agency, I have a Salla store in Riyadh and want to scale organic sales with SEO.",
   },
   {
     id: "ryd-en-zid",
     platformName: "Zid Store SEO in Riyadh (سيو متاجر زد)",
     marketShareTag: "Fast-Growing Retail Ecosystem in KSA",
-    title: "Rank Your Zid Store Categories #1 in Riyadh & Saudi Arabia",
+    title: "Improve Your Zid Store Visibility in Riyadh & Saudi Arabia",
     painPointSolved:
       "Unstructured category trees and missing semantic copy on collection pages keep Zid stores from capturing high-volume retail searches.",
     technicalSolutions: [
@@ -572,7 +572,7 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
       "Adding keyword-rich semantic copy blocks to category headers and footers",
       "Deploying SAR Product Schema and building safe authority backlinks to priority store collections",
     ],
-    expectedGrowth: "Sustained Page #1 visibility for commercial retail categories and lower CAC",
+    expectedGrowth: "Stronger visibility for commercial retail categories and gradually lower CAC",
     whatsappMsg: "Hello Unique Agency, I have a Zid store in Riyadh and need a complete E-Commerce SEO plan.",
   },
   {
@@ -588,7 +588,7 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
       "Bilingual Arabic & English (`ar-SA` / `en-SA`) optimization to capture all Riyadh demographics",
       "CRO optimization for Tabby, Tamara, Apple Pay, and one-page COD checkouts",
     ],
-    expectedGrowth: "Total domination of brand and commercial product searches in Riyadh and KSA",
+    expectedGrowth: "Stronger visibility for brand and commercial product searches in Riyadh and KSA",
     whatsappMsg: "Hello Unique Agency, I run a Shopify / WooCommerce store in Riyadh and want expert SEO.",
   },
 ];
@@ -662,7 +662,7 @@ const SEO_VS_ADS_COMPARISON_RIYADH: SeoVsAdsRow[] = [
   },
   {
     criterion: "Technical Engineering & AI Search Readiness",
-    uniqueSeo: "99/100 PageSpeed, clean Canonicals, and #1 visibility in ChatGPT & Google AI Overviews",
+    uniqueSeo: "99/100 PageSpeed, clean Canonicals, and stronger visibility in ChatGPT & Google AI Overviews",
     paidAds: "Never improves your site speed, architecture, or AI search authority",
     traditionalOrCheapSeo: "Zero engineering depth in Next.js, WordPress, Salla, Zid, or GEO",
   },
@@ -674,7 +674,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     sectorName: "Dental, Dermatology & Cosmetic Clinics in Riyadh",
     projectsCount: "+80 Clinics & Centers",
     avgGrowth: "+320% Patient Bookings",
-    description: "Ranking #1 for high-value treatments across Al Malqa, Olaya, Al Yasmin, and Tahlia.",
+    description: "Targeting searches for high-value treatments across Al Malqa, Olaya, Al Yasmin, and Tahlia.",
     keySeoFocus: ["Doctor & Treatment Silos", "Riyadh Maps 3-Pack", "Healthcare E-E-A-T"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our medical / dental clinic in Riyadh.",
   },
@@ -829,16 +829,16 @@ const NINETY_DAY_ROADMAP_RIYADH: NinetyDayPhase[] = [
     description:
       "We optimize your Google Business Profile for Riyadh Map Pack rankings, publish topical clusters, and structure data for ChatGPT/AI Overviews.",
     tasks: ["Riyadh Maps 3-Pack", "Topical Content Clusters", "AI Search (GEO) Setup", "Review Optimization"],
-    milestoneOutput: "Core keywords enter Page #1 with rising phone calls, RFQs, and store orders",
+    milestoneOutput: "Improving core keyword rankings with rising phone calls, RFQs, and store orders",
   },
   {
     phaseNum: "05",
     timeframe: "Weeks 8 - 12+",
-    title: "White-Hat Digital PR & Sustained #1 Leadership",
+    title: "White-Hat Digital PR & Sustained Growth",
     description:
       "We acquire safe, high-DR Dofollow Guest Posts on reputable Saudi/GCC portals and scale winning pages with transparent monthly reports.",
     tasks: ["Contextual Guest Posts", "Weekly GSC Tracking", "CRO Rate Scaling", "Monthly ROI Reports"],
-    milestoneOutput: "Locked-in Top-3 rankings in Riyadh and compounding monthly SAR revenue",
+    milestoneOutput: "Ongoing ranking improvements in Riyadh and growth in organic leads",
   },
 ];
 
@@ -880,7 +880,7 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "Everything in Starter Plan + Deep Screaming Frog engineering audit & code fixes",
       "Full E-Commerce & Portal SEO (Categories, Filters, SAR Product Schema, and 30+ pages optimized monthly)",
       "Topical Authority strategy with 12 in-depth commercial articles or landing pages per month",
-      "Multi-corridor Riyadh Local SEO (North Riyadh, Olaya, KAFD, Industrial City) & Maps Top-3 domination",
+      "Multi-corridor Riyadh Local SEO (North Riyadh, Olaya, KAFD, Industrial City) & Google Maps optimization",
       "High-DR White-Hat Link Building & Digital PR on authoritative Saudi & GCC portals",
       "Generative Engine Optimization (GEO) for Google AI Overviews & ChatGPT Search visibility",
     ],
@@ -936,7 +936,7 @@ const RIYADH_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "B2B & Industrial SEO in Riyadh",
     q: "Does SEO work for factories, contractors, and B2B companies in Riyadh?",
-    a: "Absolutely—SEO is the #1 highest-ROI lead channel for B2B companies and factories in Riyadh. Procurement managers, engineers, and project directors actively search Google for verified suppliers and contractors across Riyadh's Industrial Cities and Vision 2030 projects.",
+    a: "Yes. SEO is one of the strongest lead channels for B2B companies and factories in Riyadh. Procurement managers, engineers, and project directors actively search Google for verified suppliers and contractors across Riyadh's Industrial Cities and Vision 2030 projects.",
   },
 ];
 
@@ -951,9 +951,9 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
   {
     id: "rfaq-en-2",
     category: "Timeline & ROI",
-    question: "How long does it take to rank #1 on Google in Riyadh?",
+    question: "How long does SEO take to show results in Riyadh?",
     answer:
-      "Technical indexation fixes, speed boosts, and rising Google Search Console impressions typically appear within the first 2 to 4 weeks. Strong Page #1 rankings for competitive Riyadh commercial keywords—alongside measurable growth in phone calls, WhatsApp RFQs, and store orders—are achieved within our 60 to 90-day execution roadmap.",
+      "Technical indexation fixes, speed boosts, and rising Google Search Console impressions typically appear within the first 2 to 4 weeks. Noticeable gains for competitive Riyadh keywords, phone calls, WhatsApp RFQs, and store orders usually take 3 to 6 months, depending on your website's strength and the competition. No agency can guarantee a specific position on Google; what we commit to is a clear plan and monthly reporting.",
   },
   {
     id: "rfaq-en-3",
@@ -965,9 +965,9 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
   {
     id: "rfaq-en-4",
     category: "Google Maps & Local SEO",
-    question: "Can you rank my Riyadh business in the Top 3 on Google Maps?",
+    question: "Can you help my Riyadh business appear in the Top 3 on Google Maps?",
     answer:
-      "Definitely. We optimize your Google Business Profile (GBP), build localized district pages (Al Malqa, Olaya, Al Yasmin, KAFD, Al Sulay), standardize NAP citations across Saudi directories, and execute a review growth strategy to secure Top-3 Map Pack visibility.",
+      "Yes, that is the goal of our local SEO work, although no agency can guarantee a specific position. We optimize your Google Business Profile (GBP), build localized district pages (Al Malqa, Olaya, Al Yasmin, KAFD, Al Sulay), standardize NAP citations across Saudi directories, and execute a review growth strategy to improve your chances of appearing in the Map Pack.",
   },
   {
     id: "rfaq-en-5",
@@ -1258,7 +1258,7 @@ export default function RiyadhSeoEnglishPage() {
                 <MapPin className="w-3.5 h-3.5 text-emerald-400" />
                 <span>Riyadh, Kingdom of Saudi Arabia</span>
                 <span className="text-neutral-600">•</span>
-                <span className="text-cyan-300">Google Page #1 &amp; AI Search (GEO)</span>
+                <span className="text-cyan-300">Google &amp; AI Search Visibility (GEO)</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1] mb-6">
@@ -1394,7 +1394,7 @@ export default function RiyadhSeoEnglishPage() {
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-white flex items-center gap-1.5">
                       <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                      Riyadh Local 3-Pack Snapshot
+                      Riyadh Local 3-Pack (Illustrative Example)
                     </span>
                     <span className="text-[11px] text-amber-300 font-semibold">Olaya • KAFD • Al-Malqa</span>
                   </div>
@@ -1997,7 +1997,7 @@ export default function RiyadhSeoEnglishPage() {
             badge="Predictable Execution"
             title="Your 90-Day Riyadh SEO"
             highlight="Growth & Ranking Roadmap"
-            subtitle="Clear milestones from Day 1 technical recovery to Day 90 Page-1 commercial keyword dominance."
+            subtitle="Clear milestones from Day 1 technical recovery to Day 90 commercial keyword targeting."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-7">
@@ -2230,7 +2230,7 @@ export default function RiyadhSeoEnglishPage() {
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight mb-5">
-              Ready to Own Page #1 of Google in{" "}
+              Ready to Improve Your Google Visibility in{" "}
               <span className="bg-gradient-to-r from-blue-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
                 Riyadh?
               </span>

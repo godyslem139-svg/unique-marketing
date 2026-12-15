@@ -143,7 +143,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company UAE | SEO Agency in Dubai & Abu Dhabi | Unique",
   description:
-    "Leading SEO Company in the UAE (Dubai, Abu Dhabi, Sharjah). We dominate Google.ae Page #1 and scale organic revenue for Next.js, WordPress, Shopify, Salla & EasyOrder websites with Technical SEO, Multilingual SEO, AI Search (GEO), and verified Google Search Console results.",
+    "Leading SEO Company in the UAE (Dubai, Abu Dhabi, Sharjah). We improve Google.ae visibility and organic revenue for Next.js, WordPress, Shopify, Salla & EasyOrder websites with Technical SEO, Multilingual SEO, AI Search (GEO), and verified Google Search Console results.",
   keywords: [
     "SEO Company in UAE",
     "Best SEO Agency Dubai",
@@ -179,7 +179,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title:
-      "SEO Company in UAE | Dominate Google.ae Page #1 & Scale Revenue | Unique",
+      "SEO Company in UAE | Improve Google.ae Visibility & Grow Revenue | Unique",
     description:
       "Your strategic SEO partner in Dubai, Abu Dhabi, Sharjah, and across the Emirates. Full-stack Technical SEO, Multilingual Content Engineering (up to 7 languages), White-Hat Digital PR, and E-Commerce SEO.",
     url: "https://www.uniquee-ws.com/en/SEOCompanyUAE",
@@ -322,8 +322,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-uae-ai",
     value: "Google + AI",
-    title: "SERP #1 & AI Overviews (GEO)",
-    subtitle: "Engineered to dominate both Google.ae Page #1 and AI recommendations on ChatGPT & Perplexity",
+    title: "Google & AI Overviews (GEO)",
+    subtitle: "Engineered to improve visibility on both Google.ae and AI recommendations on ChatGPT & Perplexity",
     accent: "amber",
   },
 ];
@@ -360,7 +360,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     title: "E-Commerce SEO for Shopify, WooCommerce, Salla & Custom Stores",
     arabicSubtitle: "سيو المتاجر الإلكترونية في الإمارات (شوبيفاي، ووكومرس، سلة)",
     summary:
-      "Paid ad CPCs in the UAE are among the highest in the region. We turn your Shopify, WooCommerce, Salla, or headless Next.js storefront into a self-sustaining organic sales channel that ranks #1 for high-intent buyer searches across Dubai, Abu Dhabi, and Sharjah.",
+      "Paid ad CPCs in the UAE are among the highest in the region. We turn your Shopify, WooCommerce, Salla, or headless Next.js storefront into a self-sustaining organic sales channel that targets high-intent buyer searches across Dubai, Abu Dhabi, and Sharjah.",
     businessImpactInUAE:
       "Cuts Customer Acquisition Cost (CAC) by up to 65% while generating daily high-margin organic orders in AED.",
     executionChecklist: [
@@ -384,7 +384,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     title: "Multilingual & International SEO (Arabic, English & Up to 7 Languages)",
     arabicSubtitle: "السيو متعدد اللغات لمخاطبة كافة الجنسيات والمستثمرين في الإمارات",
     summary:
-      "The UAE is home to over 200 nationalities and global investors searching in English, Arabic, Russian, Chinese, French, German, and Spanish. We engineer bulletproof multilingual SEO architectures (`hreflang`, localized slugs, and native copy) so your business dominates every target language.",
+      "The UAE is home to over 200 nationalities and global investors searching in English, Arabic, Russian, Chinese, French, German, and Spanish. We engineer bulletproof multilingual SEO architectures (`hreflang`, localized slugs, and native copy) so your business can compete in every target language.",
     businessImpactInUAE:
       "Unlocks high-ticket international and expat clients in Dubai real estate, tourism, healthcare, and luxury services.",
     executionChecklist: [
@@ -430,7 +430,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     title: "On-Page SEO, Semantic Silos & Conversion Rate Optimization (CRO)",
     arabicSubtitle: "تحسين السيو الداخلي وهندسة التحويل البيعي (CRO)",
     summary:
-      "Ranking #1 means nothing if visitors leave without contacting you. We optimize every page's semantic structure, Meta tags, internal linking silos, and conversion touchpoints to maximize both Google rankings and lead generation.",
+      "Rankings mean nothing if visitors leave without contacting you. We optimize every page's semantic structure, Meta tags, internal linking silos, and conversion touchpoints to maximize both Google rankings and lead generation.",
     businessImpactInUAE:
       "Increases organic Click-Through Rate (CTR) on Google.ae and doubles visitor-to-WhatsApp inquiry rates.",
     executionChecklist: [
@@ -449,11 +449,11 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
   {
     id: "uae-seo-local",
     number: "06",
-    badge: "Dominate Google Maps Across All 7 Emirates",
+    badge: "Google Maps Visibility Across All 7 Emirates",
     title: "Local SEO & Google Business Profile (GBP) Domination in UAE",
     arabicSubtitle: "السيو المحلي وتصدر خرائط جوجل في دبي وأبوظبي والشارقة",
     summary:
-      "When prospects in Business Bay, Dubai Marina, Downtown Dubai, Abu Dhabi, or Sharjah search for 'best [service] near me', we rank your business in the Top 3 Google Maps Local Pack to drive immediate phone calls and showroom visits.",
+      "When prospects in Business Bay, Dubai Marina, Downtown Dubai, Abu Dhabi, or Sharjah search for 'best [service] near me', we work to improve your visibility in the Google Maps Local Pack to drive phone calls and showroom visits.",
     businessImpactInUAE:
       "Generates a 300%+ increase in direct phone calls, WhatsApp messages, and Google Maps direction requests.",
     executionChecklist: [
@@ -465,7 +465,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     deliverables: [
       "Fully Optimized Google Business Profile (GBP)",
       "Dedicated Emirate-by-Emirate Local Landing Pages",
-      "Top 3 Google Maps Local Pack Ranking Execution",
+      "Google Maps Local Pack Optimization",
     ],
     whatsappText: "Hello Unique Agency, I need Local SEO and Google Maps ranking in Dubai / UAE.",
   },
@@ -476,9 +476,9 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     title: "White-Hat Link Building, Digital PR & AI Search Optimization (GEO)",
     arabicSubtitle: "بناء الباك لينك الآمن وتصدر محركات الذكاء الاصطناعي ChatGPT & AI Overviews",
     summary:
-      "We combine high-authority White-Hat Digital PR backlinks from respected UAE, GCC, and international publications with Generative Engine Optimization (GEO)—ensuring your brand is recommended #1 by Google.ae, Google AI Overviews, ChatGPT Search, and Perplexity.",
+      "We combine high-authority White-Hat Digital PR backlinks from respected UAE, GCC, and international publications with Generative Engine Optimization (GEO)—improving the chances that your brand is recommended by Google.ae, Google AI Overviews, ChatGPT Search, and Perplexity.",
     businessImpactInUAE:
-      "Builds permanent, penalty-proof Domain Rating (DR) and positions your brand at the forefront of AI-powered search in the UAE.",
+      "Builds genuine Domain Rating (DR) and strengthens your brand's presence in AI-powered search in the UAE.",
     executionChecklist: [
       "Acquiring contextual Guest Posts and editorial backlinks on high-DR UAE, GCC, and global industry websites",
       "Structuring Brand Entities, Knowledge Graph signals, and direct-answer blocks for Google AI Overviews & LLMs",
@@ -524,7 +524,7 @@ const ECOMMERCE_SEO_PLATFORMS_UAE: EcommerceSeoPlatform[] = [
       "Custom CSS/UI enhancements and persuasive bilingual product copywriting",
       "Topical blog clusters linking buying guides directly to your highest-margin product categories",
     ],
-    expectedGrowth: "Consistent Page #1 rankings for core product categories across Google.ae",
+    expectedGrowth: "Stronger rankings for core product categories across Google.ae",
     whatsappMsg: "Hello Unique Agency, I have a WooCommerce / Salla store in the UAE and need expert SEO.",
   },
   {
@@ -540,7 +540,7 @@ const ECOMMERCE_SEO_PLATFORMS_UAE: EcommerceSeoPlatform[] = [
       "Programmatic geo-targeted landing pages for Dubai districts, communities, and UAE Emirates",
       "Multilingual 7-language architecture (`next-intl`) capturing global investors and tourists",
     ],
-    expectedGrowth: "Total organic domination across hundreds of high-ticket service and portal keywords",
+    expectedGrowth: "Stronger organic visibility across hundreds of high-ticket service and portal keywords",
     whatsappMsg: "Hello Unique Agency, I want Technical & Portal SEO for our Next.js / Custom website in the UAE.",
   },
 ];
@@ -620,11 +620,11 @@ const UAE_EMIRATES_ZONES: UaeEmirateSeoZone[] = [
     emirateName: "Dubai",
     arabicTag: "شركة سيو في دبي",
     commercialImportance:
-      "The commercial, financial, tourism, and luxury capital of the Middle East—where ranking #1 on Google.ae delivers massive high-ticket revenue.",
+      "The commercial, financial, tourism, and luxury capital of the Middle East—where strong Google.ae visibility can bring high-ticket clients.",
     highDemandSectors: ["Real Estate & Off-Plan Portals", "Aesthetic & Dental Clinics", "Luxury E-Commerce & Shopify", "Yacht, Car Rental & Tourism"],
     localSeoStrategy: [
       "Hyper-targeted SEO for key Dubai districts (Downtown, Business Bay, Dubai Marina, Jumeirah, DIFC, JLT)",
-      "Google Business Profile (GBP) domination for the Top 3 Local Map Pack across Dubai",
+      "Google Business Profile (GBP) optimization for the Local Map Pack across Dubai",
       "Multilingual SEO (English, Arabic, Russian, Chinese, French) to capture expats, tourists, and global investors",
     ],
     sampleKeywords: ["SEO Company Dubai", "Best SEO Agency in Dubai", "شركة سيو في دبي"],
@@ -662,12 +662,12 @@ const UAE_EMIRATES_ZONES: UaeEmirateSeoZone[] = [
     emirateName: "Ras Al Khaimah, Fujairah & Umm Al Quwain",
     arabicTag: "رأس الخيمة، الفجيرة، وأم القيوين",
     commercialImportance:
-      "Booming hospitality, real estate investment, free zones, and maritime logistics markets offering rapid Page #1 ranking opportunities.",
+      "Booming hospitality, real estate investment, free zones, and maritime logistics markets with lower search competition than Dubai.",
     highDemandSectors: ["Resorts, Tourism & Real Estate in RAK", "Logistics & Marine Services in Fujairah", "Free Zone Companies & E-Commerce"],
     localSeoStrategy: [
       "Dedicated Emirate landing pages with zero duplicate content penalties",
       "International and local SEO targeting investors and tourists searching for Al Marjan Island and Northern Emirates",
-      "Fast organic domination with high-converting WhatsApp and booking funnels",
+      "Stronger organic visibility with high-converting WhatsApp and booking funnels",
     ],
     sampleKeywords: ["SEO Services Ras Al Khaimah", "SEO Company Fujairah", "SEO Agency UAE"],
   },
@@ -708,16 +708,16 @@ const NINETY_DAY_ROADMAP_UAE: NinetyDayPhase[] = [
     description:
       "We publish authoritative content clusters, optimize your Google Business Profile for Dubai/Abu Dhabi Map Pack rankings, and structure data for AI Overviews.",
     tasks: ["Topical Content Clusters", "Google Maps GBP Boost", "AI Overviews (GEO)", "Collection Optimization"],
-    milestoneOutput: "Target keywords enter Google.ae Page #1 with rising organic calls and orders",
+    milestoneOutput: "Improving Google.ae rankings for target keywords with rising organic calls and orders",
   },
   {
     phaseNum: "05",
     timeframe: "Weeks 8 - 12+",
     title: "White-Hat Digital PR & Market Domination",
     description:
-      "We acquire high-DR contextual backlinks from respected UAE/GCC portals, track weekly GSC movements, and lock in Top-3 positions.",
+      "We acquire high-DR contextual backlinks from respected UAE/GCC portals, track weekly GSC movements, and expand the pages that perform best.",
     tasks: ["High-DR Guest Posts", "Weekly GSC Tracking", "CRO Split-Testing", "Transparent ROI Reports"],
-    milestoneOutput: "Sustained Top-3 rankings on Google.ae and compounding monthly AED revenue",
+    milestoneOutput: "Ongoing ranking improvements on Google.ae and growth in organic revenue",
   },
 ];
 
@@ -759,7 +759,7 @@ const UAE_SEO_PACKAGES_AED: UaeSeoPackageAED[] = [
       "Everything in Growth Plan + Deep Screaming Frog engineering audit & code-level fixes",
       "Full E-Commerce & Portal SEO (Collections, Filters, AED Product Schema, and 30+ pages optimized monthly)",
       "Bilingual Topical Authority strategy with 12 in-depth commercial articles or landing pages per month",
-      "Multi-Emirate Local SEO targeting (Dubai, Abu Dhabi, Sharjah) & Google Maps Top-3 domination",
+      "Multi-Emirate Local SEO targeting (Dubai, Abu Dhabi, Sharjah) & Google Maps optimization",
       "High-DR White-Hat Link Building & Digital PR on authoritative UAE, GCC & international portals",
       "Generative Engine Optimization (GEO) for Google AI Overviews & ChatGPT Search visibility",
     ],
@@ -800,9 +800,9 @@ const UAE_SEO_FAQS: UaeSeoFaq[] = [
   {
     id: "uae-faq-1",
     category: "Timeline & Results",
-    question: "How long does it take to rank on Page #1 of Google.ae in the UAE?",
+    question: "How long does SEO take to show results on Google.ae in the UAE?",
     answer:
-      "Technical improvements—such as resolved canonical issues, faster mobile Core Web Vitals, and rising Google Search Console impressions—take effect within the first 2 to 4 weeks. Measurable Page #1 rankings and significant growth in organic traffic, WhatsApp inquiries, and online sales typically materialize within 60 to 90 days depending on your domain authority and sector competition in Dubai and Abu Dhabi.",
+      "Technical improvements—such as resolved canonical issues, faster mobile Core Web Vitals, and rising Google Search Console impressions—take effect within the first 2 to 4 weeks. Noticeable gains in rankings, organic traffic, WhatsApp inquiries, and online sales usually take 3 to 6 months, depending on your domain authority and sector competition in Dubai and Abu Dhabi. No agency can guarantee a specific position on Google; what we commit to is a clear plan and monthly reporting.",
   },
   {
     id: "uae-faq-2",
@@ -830,7 +830,7 @@ const UAE_SEO_FAQS: UaeSeoFaq[] = [
     category: "White-Hat Safety",
     question: "How do you protect our domain from Google algorithm penalties?",
     answer:
-      "We strictly follow 100% White-Hat SEO practices aligned with Google's latest Core and Spam Updates. We never use automated link farms, PBNs, or unedited AI spam. Every technical fix, content cluster, and contextual Digital PR backlink is engineered for permanent, penalty-proof authority.",
+      "We strictly follow 100% White-Hat SEO practices aligned with Google's latest Core and Spam Updates. We never use automated link farms, PBNs, or unedited AI spam. Every technical fix, content cluster, and contextual Digital PR backlink is built to earn real authority and reduce the risk of penalties.",
   },
   {
     id: "uae-faq-6",
@@ -1039,7 +1039,7 @@ export default function UaeSeoEnglishPage() {
             <div>
               <p className="text-xs font-bold text-cyan-400">UNIQUE SEO AGENCY UAE</p>
               <p className="text-[11px] text-slate-400">
-                #1 SEO Company in UAE (Dubai • Abu Dhabi • Sharjah)
+                SEO Company in UAE (Dubai • Abu Dhabi • Sharjah)
               </p>
             </div>
           </div>
@@ -1131,14 +1131,14 @@ export default function UaeSeoEnglishPage() {
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Award className="h-4 w-4 text-amber-400" />
                 <span>
-                  #1 Engineering-Driven SEO Agency in Dubai, Abu Dhabi & Sharjah
+                  Engineering-Driven SEO Agency in Dubai, Abu Dhabi & Sharjah
                 </span>
               </div>
 
               <h1 className="mt-6 text-3xl font-black leading-[1.18] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 SEO Company in the UAE{" "}
                 <span className="bg-gradient-to-r from-blue-400 via-cyan-300 to-amber-300 bg-clip-text text-transparent">
-                  That Ranks You #1 on Google.ae
+                  for Google.ae Visibility & Growth
                 </span>
               </h1>
 
@@ -1152,11 +1152,11 @@ export default function UaeSeoEnglishPage() {
                   99/100 Core Web Vitals engineering, multilingual buyer content (up
                   to 7 languages), and high-authority White-Hat Digital PR
                 </strong>{" "}
-                to rank your{" "}
+                to improve the visibility of your{" "}
                 <strong className="text-emerald-300">
                   Next.js, WordPress, Shopify, Salla, or EasyOrder
                 </strong>{" "}
-                website #1 across Dubai, Abu Dhabi, and Sharjah.
+                website across Dubai, Abu Dhabi, and Sharjah.
               </p>
 
               {/* 4 Trust Badges Grid */}
@@ -1260,7 +1260,7 @@ export default function UaeSeoEnglishPage() {
                       #1.2
                     </p>
                     <span className="text-[10px] font-bold text-amber-300">
-                      Page #1 UAE
+                      Illustrative Example
                     </span>
                   </div>
                 </div>
@@ -1307,14 +1307,14 @@ export default function UaeSeoEnglishPage() {
                 <div className="mt-4 rounded-2xl border border-cyan-500/30 bg-[#07111e] p-4">
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
                     <span className="font-bold text-emerald-400">
-                      🏆 Ranked #1 on Google.ae (UAE)
+                      Illustrative Example
                     </span>
                     <span className="rounded bg-cyan-500/15 px-2 py-0.5 text-[10px] font-bold text-cyan-300">
                       Rich Schema Active
                     </span>
                   </div>
                   <p className="mt-2 text-sm font-bold text-cyan-300">
-                    Your Brand #1 on Google.ae | Dubai, Abu Dhabi & Sharjah
+                    Your Brand on Google.ae | Dubai, Abu Dhabi & Sharjah
                   </p>
                   <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
                     <span>★★★★★</span>
@@ -1487,7 +1487,7 @@ export default function UaeSeoEnglishPage() {
             badge="Specialized Organic Growth for UAE Stores & Web Portals"
             title="E-Commerce & Platform SEO in the UAE:"
             highlightedWord="Shopify, Salla, WooCommerce & Next.js"
-            subtitle="Stop losing margin to rising ad costs in Dubai. We engineer your online store or real estate/travel portal to rank #1 on Google.ae for high-intent commercial searches."
+            subtitle="Stop losing margin to rising ad costs in Dubai. We engineer your online store or real estate/travel portal to compete on Google.ae for high-intent commercial searches."
           />
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
@@ -1650,7 +1650,7 @@ export default function UaeSeoEnglishPage() {
                   <span>Next-Gen AI Search Optimization (GEO) in Dubai & UAE</span>
                 </div>
                 <h2 className="mt-4 text-2xl font-black text-white sm:text-4xl">
-                  Rank #1 on Both Google.ae &{" "}
+                  Improve Your Visibility on Google.ae,{" "}
                   <span className="text-cyan-300">
                     Google AI Overviews, ChatGPT & Perplexity
                   </span>
@@ -1666,7 +1666,7 @@ export default function UaeSeoEnglishPage() {
                   <strong className="text-emerald-300">
                     Generative Engine Optimization (GEO)
                   </strong>{" "}
-                  so AI engines cite and recommend your business as the #1 choice
+                  so AI engines are more likely to cite and recommend your business
                   in the UAE.
                 </p>
 
@@ -1801,7 +1801,7 @@ export default function UaeSeoEnglishPage() {
           <SectionHeader
             badge="Transparent Step-by-Step Methodology"
             title="Our 90-Day Scientific Roadmap to"
-            highlightedWord="Google.ae Page #1 in the UAE"
+            highlightedWord="Stronger Google.ae Visibility in the UAE"
             subtitle="We execute a disciplined 5-phase engineering, multilingual content, and authority roadmap designed for rapid technical wins and compounding revenue."
           />
 
@@ -2005,7 +2005,7 @@ export default function UaeSeoEnglishPage() {
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
-                Send Us Your Website or Store URL & Discover How to Rank #1 on Google.ae
+                Send Us Your Website or Store URL & Discover Your Growth Opportunities on Google.ae
               </h2>
 
               <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">

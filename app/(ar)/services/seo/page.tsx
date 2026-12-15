@@ -279,7 +279,7 @@ const SIX_SEO_PILLARS: SeoPillar[] = [
     enTitle: "Technical SEO & Crawl Architecture",
     summary:
       "فحص شامل لأكثر من 120 نقطة تقنية لإزالة عوائق الزحف والأرشفة، معالجة الأخطاء في Search Console، ورفع سرعة الموبايل لضمان قراءة جوجل لكل صفحة بسلاسة.",
-    impact: "يرفع الفهرسة والأداء فوراً ويمنح الصفحات الحالية دفعة سريعة نحو المراكز الأولى.",
+    impact: "يرفع الفهرسة والأداء فوراً ويساعد الصفحات الحالية على تحسين ترتيبها.",
     tasks: [
       "إصلاح أخطاء 404، سلاسل التحويل Redirect Chains، وتعارض الـ Canonical",
       "تحسين Core Web Vitals (LCP < 1.2s، INP، CLS) على الهواتف",
@@ -301,7 +301,7 @@ const SIX_SEO_PILLARS: SeoPillar[] = [
       "بحث كلمات مفتاحية تجارية وتحليل فجوة المحتوى مقابل أقوى المنافسين",
       "صياغة عناوين Meta Titles وأوصاف جذابة ترفع نسبة النقر CTR",
       "هندسة الروابط الداخلية (Internal Linking Silos) لتقوية الصفحات المربحة",
-      "تحديث المحتوى القديم لاستعادة وتثبيت المراكز الثلاثة الأولى",
+      "تحديث المحتوى القديم لاستعادة ترتيبه وتحسينه",
     ],
     whatsappMsg: "مرحباً UNIQUE، أريد استراتيجية محتوى دلالي وسيو داخلي لموقعي.",
   },
@@ -490,8 +490,8 @@ const ROADMAP_90_DAYS: RoadmapPhase[] = [
   {
     num: "03",
     timeframe: "الأيام 61 – 90",
-    title: "تثبيت الصدارة ومضاعفة العملاء والمبيعات",
-    desc: "ندفع الكلمات في المراكز 4–10 نحو المراكز الثلاثة الأولى، نحسّن معدل التحويل CRO، ونوسّع ظهورك في محركات AI.",
+    title: "تثبيت التحسن وزيادة العملاء والمبيعات",
+    desc: "نعمل على تحسين الكلمات الموجودة في المراكز 4–10، نحسّن معدل التحويل CRO، ونوسّع ظهورك في محركات AI.",
     output: "تدفق عملاء يومي ومستدام بتكلفة استحواذ أقل",
   },
 ];
@@ -593,7 +593,7 @@ const FAQS: FaqItem[] = [
 const SEMANTIC_KEYWORDS: string[] = [
   "خدمة تحسين محركات البحث SEO",
   "شركة تحسين محركات البحث في مصر والسعودية",
-  "تصدر نتائج بحث جوجل الصفحة الأولى",
+  "تحسين الظهور في نتائج بحث جوجل",
   "السيو التقني Technical SEO وCore Web Vitals",
   "تحسين الظهور في الذكاء الاصطناعي GEO",
   "سيو المتاجر الإلكترونية سلة وزد وشوبيفاي",
@@ -820,8 +820,8 @@ export default function SeoServicePage() {
               </h1>
 
               <p className="text-lg sm:text-xl text-neutral-300 leading-relaxed mb-8 max-w-2xl">
-                في <strong className="text-white">UNIQUE Digital Agency</strong> نُهندس حضور
-                علامتك التجارية في الصفحة الأولى لجوجل وخرائط جوجل وإجابات{" "}
+                في <strong className="text-white">UNIQUE Digital Agency</strong> نعمل على تحسين ظهور
+                علامتك التجارية في جوجل وخرائط جوجل وإجابات{" "}
                 <strong className="text-cyan-300">ChatGPT وGoogle AI Overviews</strong> — عبر
                 منظومة سيو شاملة (تقني + محتوى دلالي + باك لينكس آمن) بنتائج موثّقة من Search Console.
               </p>
@@ -940,7 +940,7 @@ export default function SeoServicePage() {
                     قنوات الظهور التي تغطيها حملة UNIQUE:
                   </div>
                   {[
-                    { ch: "نتائج بحث جوجل الصفحة الأولى (SERP)", status: "نشط ✓" },
+                    { ch: "نتائج بحث جوجل (SERP)", status: "نشط ✓" },
                     { ch: "خرائط جوجل المحلية (Local 3-Pack)", status: "نشط ✓" },
                     { ch: "ChatGPT وPerplexity وAI Overviews (GEO)", status: "نشط ✓" },
                   ].map((row, idx) => (
@@ -1127,7 +1127,7 @@ export default function SeoServicePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="منهجية التنفيذ في UNIQUE"
-            title="4 قوائم عمل هندسية تضمن"
+            title="4 قوائم عمل هندسية تدعم"
             highlight="نتائج سيو حقيقية ومستقرة"
             subtitle="كل خطوة موثّقة وقابلة للقياس المباشر في تقارير Google Search Console."
           />
@@ -1163,9 +1163,9 @@ export default function SeoServicePage() {
 
           <SectionHeader
             badge="خارطة طريق 90 يوماً"
-            title="كيف نصعد بموقعك إلى"
-            highlight="الصفحة الأولى خلال 90 يوماً؟"
-            subtitle="خطة مرحلية واضحة تبدأ بالتنظيف التقني وتنتهي بمضاعفة العملاء والمبيعات."
+            title="كيف نحسّن ظهور موقعك في"
+            highlight="جوجل خلال أول 90 يوماً؟"
+            subtitle="خطة مرحلية واضحة تبدأ بالتنظيف التقني وتمتد إلى زيادة العملاء والمبيعات."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-7">

@@ -301,14 +301,14 @@ const HERO_KPIS: HeroKpiCard[] = [
     id: "geo",
     value: "SEO + GEO",
     title: "تصدر جوجل وChatGPT معاً",
-    subtitle: "نبني سلطة علامتك التجارية لتظهر في الصفحة الأولى لجوجل وإجابات AI Overviews وChatGPT.",
+    subtitle: "نبني سلطة علامتك التجارية لتحسين ظهورها في جوجل وإجابات AI Overviews وChatGPT.",
     accent: "cyan",
   },
   {
     id: "maps",
-    value: "Top 3",
-    title: "السيطرة على خرائط جوجل بمصر",
-    subtitle: "مضاعفة مكالمات العملاء وطلبات الاتجاهات في القاهرة الجديدة، الشيخ زايد، المعادي والإسكندرية.",
+    value: "Local Pack",
+    title: "تحسين الظهور على خرائط جوجل بمصر",
+    subtitle: "زيادة مكالمات العملاء وطلبات الاتجاهات في القاهرة الجديدة، الشيخ زايد، المعادي والإسكندرية.",
     accent: "blue",
   },
   {
@@ -441,9 +441,9 @@ const CORE_SEO_SERVICES_EGYPT: SeoServicePillar[] = [
       "يجعل موقعك المرجع الأول في مجالك أمام جوجل والعملاء، ويرفع معدل تحويل الزائر القارئ إلى عميل متواصل.",
     executionChecklist: [
       "تحليل نية البحث (Search Intent) وفجوة المحتوى مقابل أقوى 5 منافسين في مصر",
-      "بناء صفحات خدمات بيعية (Money Pages) مُحسّنة للتحويل والتصدر الفوري",
+      "بناء صفحات خدمات بيعية (Money Pages) مُحسّنة للتحويل والظهور في البحث",
       "إنشاء عنقود محتوى مترابط (Topic Clusters) بروابط داخلية ذكية تقوي الصفحات الرئيسية",
-      "تحديث وتحسين الصفحات القديمة (Content Refresh) لاستعادة وتصدر المراكز الأولى",
+      "تحديث وتحسين الصفحات القديمة (Content Refresh) لاستعادة ترتيبها وتحسينه",
       "كتابة محتوى عربي وإنجليزي احترافي بخبرة حقيقية في السوق المصري بدون ركاكة",
     ],
     deliverables: [
@@ -888,7 +888,7 @@ const NINETY_DAY_ROADMAP_EGYPT: NinetyDayPhase[] = [
   {
     phaseNum: "03",
     timeframe: "الأيام 61 – 90",
-    title: "تثبيت الصدارة ومضاعفة التحويلات والمبيعات",
+    title: "تثبيت التحسن وزيادة التحويلات والمبيعات",
     description:
       "نوسع السيطرة على الكلمات عالية المنافسة، نحسّن معدل النقر CTR ومعدل تحويل الزائر لعميل، ونضبط الاستراتيجية وفق أرقام Search Console.",
     tasks: [
@@ -1294,7 +1294,7 @@ export default function EgyptSeoPage() {
                 <MapPin className="w-3.5 h-3.5 text-emerald-400" />
                 <span>القاهرة • الإسكندرية • جميع محافظات مصر</span>
                 <span className="text-neutral-600">•</span>
-                <span className="text-cyan-300">الصفحة الأولى بجوجل + ChatGPT (GEO)</span>
+                <span className="text-cyan-300">الظهور في جوجل + ChatGPT (GEO)</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.18] mb-6">
@@ -1430,7 +1430,7 @@ export default function EgyptSeoPage() {
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-white flex items-center gap-1.5">
                       <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                      السيطرة على خرائط جوجل في مصر
+                      خرائط جوجل في مصر (مثال توضيحي)
                     </span>
                     <span className="text-[11px] text-amber-300 font-semibold">التجمع • زايد • الإسكندرية</span>
                   </div>
@@ -1892,7 +1892,7 @@ export default function EgyptSeoPage() {
             badge="منهجية UNIQUE الموثّقة"
             title="4 جداول هندسية لفحص وتنفيذ"
             highlight="السيو الاحترافي في مصر"
-            subtitle="شفافية كاملة في كل خطوة ننفذها داخل موقعك وخارجه لضمان تصدر مستقر وآمن."
+            subtitle="شفافية كاملة في كل خطوة ننفذها داخل موقعك وخارجه لدعم تحسن مستقر وآمن."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">
@@ -2013,9 +2013,9 @@ export default function EgyptSeoPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="خارطة تنفيذ واضحة"
-            title="خطة الـ 90 يوماً لتصدر"
+            title="خطة الـ 90 يوماً لتحسين ظهورك في"
             highlight="نتائج بحث جوجل في مصر"
-            subtitle="مسار عمل مدروس وموثّق بالأرقام من اليوم الأول للفحص التقني حتى تصدر الكلمات البيعية."
+            subtitle="مسار عمل مدروس وموثّق بالأرقام من اليوم الأول للفحص التقني حتى استهداف الكلمات البيعية."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-7">
@@ -2247,7 +2247,7 @@ export default function EgyptSeoPage() {
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight mb-5">
-              جاهز لتصدر الصفحة الأولى في جوجل{" "}
+              جاهز لتحسين ظهورك في جوجل{" "}
               <span className="bg-gradient-to-l from-blue-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
                 داخل مصر؟
               </span>

@@ -155,7 +155,7 @@ export const metadata: Metadata = {
     images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "خدمة بناء الباك لينكس القوية والآمنة — UNIQUE Digital Agency",
     description:
-      "باقات باك لينكس متنوعة ومضمونة الأمان (100 إلى 500 رابط خلفي عبر 20 منصة عالمية) لرفع ترتيب موقعك في جوجل وتقوية سلطته الرقمية.",
+      "باقات باك لينكس متنوعة وآمنة (100 إلى 500 رابط خلفي عبر 20 منصة عالمية) لرفع ترتيب موقعك في جوجل وتقوية سلطته الرقمية.",
     url: "https://www.uniquee-ws.com/services/backlinks",
     siteName: "UNIQUE Digital Agency",
     locale: "ar_EG",
@@ -1244,7 +1244,7 @@ export default function BacklinksServicePage() {
             badge="بروتوكول الأمان في UNIQUE"
             title="4 معايير صارمة تحمي موقعك"
             highlight="وتضاعف قوة الباك لينكس"
-            subtitle="نلتزم بقواعد Google Spam Policies لنضمن لك ارتفاعاً مستقراً وآمناً في الترتيب."
+            subtitle="نلتزم بقواعد Google Spam Policies لدعم تحسن مستقر وآمن في الترتيب."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">

@@ -301,7 +301,7 @@ const SIX_SEO_PILLARS: SeoPillar[] = [
       "Commercial keyword research & competitor content gap extraction",
       "High-CTR Meta Titles, Descriptions, and clean H1–H3 hierarchies",
       "Strategic Internal Linking Silos that channel authority to money pages",
-      "Content refresh cycles to defend and reclaim Top-3 positions",
+      "Content refresh cycles to recover and improve rankings",
     ],
     whatsappMsg: "Hello UNIQUE, I want a Semantic SEO and content strategy for my website.",
   },
@@ -485,13 +485,13 @@ const ROADMAP_90_DAYS: RoadmapPhase[] = [
     timeframe: "Days 31 – 60",
     title: "Semantic Content, Maps & Authority Building",
     desc: "We publish high-intent commercial pages and topical clusters, optimize Google Maps, and launch safe White-Hat backlink outreach.",
-    output: "Buyer keywords entering Page 1 + measurable click growth",
+    output: "Improving buyer keyword rankings + measurable click growth",
   },
   {
     num: "03",
     timeframe: "Days 61 – 90",
-    title: "Top-3 Consolidation & Conversion Scaling",
-    desc: "We push positions 4–10 into the Top 3, optimize landing page conversion rates (CRO), and expand AI Search (GEO) brand citations.",
+    title: "Ranking Growth & Conversion Scaling",
+    desc: "We work to improve keywords in positions 4–10, optimize landing page conversion rates (CRO), and expand AI Search (GEO) brand citations.",
     output: "Predictable daily organic leads at a lower acquisition cost",
   },
 ];
@@ -821,8 +821,8 @@ export default function SeoServiceEnPage() {
               </h1>
 
               <p className="text-lg sm:text-xl text-neutral-300 leading-relaxed mb-8 max-w-2xl">
-                At <strong className="text-white">UNIQUE Digital Agency</strong>, we position your
-                brand on Page 1 of Google, Google Maps Local 3-Pack, and{" "}
+                At <strong className="text-white">UNIQUE Digital Agency</strong>, we improve your
+                brand's visibility on Google, Google Maps Local 3-Pack, and{" "}
                 <strong className="text-cyan-300">ChatGPT &amp; Google AI Overviews</strong> — through
                 full-stack Technical SEO, Semantic Content, and White-Hat authority backed by Search Console data.
               </p>
@@ -941,7 +941,7 @@ export default function SeoServiceEnPage() {
                     Visibility Channels Covered by UNIQUE:
                   </div>
                   {[
-                    { ch: "Google Page 1 Organic Results (SERP)", status: "Active ✓" },
+                    { ch: "Google Organic Results (SERP)", status: "Active ✓" },
                     { ch: "Google Maps Local Pack (Local 3-Pack)", status: "Active ✓" },
                     { ch: "ChatGPT, Perplexity & AI Overviews (GEO)", status: "Active ✓" },
                   ].map((row, idx) => (
@@ -1129,7 +1129,7 @@ export default function SeoServiceEnPage() {
           <SectionHeader
             badge="UNIQUE Execution Standard"
             title="4 Engineering Checklists Behind"
-            highlight="Sustainable Page-1 Rankings"
+            highlight="Sustainable SEO Growth"
             subtitle="Every deliverable is documented, verifiable, and tracked directly inside Google Search Console and GA4."
           />
 
@@ -1164,8 +1164,8 @@ export default function SeoServiceEnPage() {
 
           <SectionHeader
             badge="90-Day Growth Blueprint"
-            title="How We Scale Your Website to"
-            highlight="Page 1 Within 90 Days"
+            title="How We Improve Your Google Visibility"
+            highlight="in the First 90 Days"
             subtitle="A phased sprint plan moving from technical cleanup to topical authority and compounding organic leads."
           />
 
