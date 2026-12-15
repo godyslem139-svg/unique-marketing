@@ -132,7 +132,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Jeddah | SEO & AI Search Experts | Unique",
   description:
-    "Leading SEO Company in Jeddah, Saudi Arabia. We rank your business #1 on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). 90-day verified SEO growth for clinics, contracting, real estate & Salla, Zid, and Shopify stores in Jeddah.",
+    "SEO company in Jeddah, Saudi Arabia. Improve your visibility on Google, Google Maps and AI search with a clear plan for clinics, contractors, real estate and Salla, Zid and Shopify stores.",
   keywords: [
     "SEO Company in Jeddah",
     "Best SEO Agency Jeddah",
@@ -168,7 +168,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title:
-      "SEO Company in Jeddah | Dominate Google Page #1, Maps & AI Search | Unique",
+      "SEO Company in Jeddah | Google, Maps & AI Search | Unique",
     description:
       "Your strategic SEO partner in Jeddah and Makkah Province. Full-stack Technical SEO, Local 3-Pack Maps domination across Jeddah districts, and E-Commerce SEO for Salla, Zid & Shopify.",
     url: "https://www.uniquee-ws.com/en/seocompanyjeddah",
@@ -312,9 +312,9 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "kpi-jeddah-maps",
-    value: "Top #3",
+    value: "Local Pack",
     title: "Jeddah Google Maps Local Pack",
-    subtitle: "Dominating local searches across Tahlia St, Al Rawdah, Obhur, Al Salamah & King Abdulaziz Road",
+    subtitle: "Targeting local searches across Tahlia St, Al Rawdah, Obhur, Al Salamah & King Abdulaziz Road",
     accent: "cyan",
   },
   {
@@ -327,8 +327,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-jeddah-ai",
     value: "Google + AI",
-    title: "SERP #1 & AI Search (ChatGPT / GEO)",
-    subtitle: "Dual engineering to rank #1 on Google.com.sa and in ChatGPT & Google AI Overviews recommendations",
+    title: "Google & AI Search (ChatGPT / GEO)",
+    subtitle: "Dual optimization to improve visibility on Google.com.sa and in ChatGPT & Google AI Overviews recommendations",
     accent: "blue",
   },
 ];
@@ -365,7 +365,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     title: "Jeddah Local SEO & Google Business Profile (Maps 3-Pack) Domination",
     arabicSubtitle: "السيو المحلي وتصدر خرائط قوقل في أحياء جدة",
     summary:
-      "Most customers in Jeddah search with local intent—such as 'best dental clinic in Jeddah', 'contracting company Jeddah', or 'restaurant near me in Tahlia / Obhur'. We rank your business in the Top 3 Google Maps Local Pack and localized organic results.",
+      "Most customers in Jeddah search with local intent—such as 'best dental clinic in Jeddah', 'contracting company Jeddah', or 'restaurant near me in Tahlia / Obhur'. We work to improve your visibility in the Google Maps Local Pack and localized organic results.",
     businessImpactInJeddah:
       "Generates a 310%+ surge in direct phone calls, WhatsApp inquiries, and showroom/clinic visits across Jeddah.",
     executionChecklist: [
@@ -377,9 +377,9 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     deliverables: [
       "Fully Optimized Jeddah Google Business Profile (GBP)",
       "Localized Jeddah District & Corridor Landing Pages",
-      "Top 3 Google Maps Local Pack Ranking Execution",
+      "Google Maps Local Pack Optimization",
     ],
-    whatsappText: "Hello Unique Agency, I want Local SEO and Google Maps Top-3 ranking for my business in Jeddah.",
+    whatsappText: "Hello Unique Agency, I want Local SEO and Google Maps optimization for my business in Jeddah.",
   },
   {
     id: "jed-en-ecommerce",
@@ -435,7 +435,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     title: "AI Search Optimization (GEO / AEO for ChatGPT & Google AI Overviews)",
     arabicSubtitle: "تحسين الظهور في نتائج الذكاء الاصطناعي ChatGPT & AI Search",
     summary:
-      "Thousands of residents, expats, and corporate buyers in Jeddah now ask ChatGPT and Google AI Overviews directly for the best clinics, contractors, and stores. We implement Generative Engine Optimization (GEO) so AI engines cite and recommend your business #1.",
+      "Thousands of residents, expats, and corporate buyers in Jeddah now ask ChatGPT and Google AI Overviews directly for the best clinics, contractors, and stores. We implement Generative Engine Optimization (GEO) to improve the chances that AI engines cite and recommend your business.",
     businessImpactInJeddah:
       "Captures high-intent buyers using AI assistants to make purchasing decisions in Jeddah.",
     executionChecklist: [
@@ -460,11 +460,11 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     summary:
       "We build undeniable topical authority for your Jeddah website through expert bilingual content clusters backed by contextual White-Hat Dofollow backlinks and Guest Posts on reputable Saudi and GCC publications.",
     businessImpactInJeddah:
-      "Safely increases your Domain Rating (DR) and secures long-term Top-3 rankings for competitive keywords in Jeddah.",
+      "Safely increases your Domain Rating (DR) and supports stronger long-term rankings for competitive keywords in Jeddah.",
     executionChecklist: [
       "Creating a localized content calendar addressing every commercial and informational query in your Jeddah niche",
       "Publishing contextual Guest Posts and Digital PR features on high-traffic Saudi and Arab news/industry portals",
-      "Maintaining a natural, penalty-proof Anchor Text profile across brand, local, and commercial terms",
+      "Maintaining a natural, balanced Anchor Text profile across brand, local, and commercial terms",
       "Auditing your backlink profile and disavowing toxic or spammy legacy links",
     ],
     deliverables: [
@@ -513,8 +513,8 @@ const JEDDAH_DISTRICTS_ZONES: JeddahDistrictZone[] = [
       "A dense commercial zone housing corporate service providers, medical centers, law firms, training academies, and specialized retail stores.",
     targetBusinesses: ["Law Firms & Legal Consultants", "Medical Centers & Diagnostic Labs", "B2B Agencies & Software Companies", "Training Academies & Educational Institutes"],
     localSeoActions: [
-      "Establishing Topical Authority clusters that position your firm as the #1 choice in central and north Jeddah",
-      "Connecting local branch profiles to detailed service pages for Top-3 Map Pack visibility",
+      "Establishing Topical Authority clusters that strengthen your firm's authority in central and north Jeddah",
+      "Connecting local branch profiles to detailed service pages for better Map Pack visibility",
       "Optimizing lead generation forms and instant WhatsApp consultation buttons",
     ],
     localKeywords: ["best law firm in jeddah", "seo company in jeddah", "accredited training center jeddah"],
@@ -549,14 +549,14 @@ const ECOMMERCE_SEO_PLATFORMS_JEDDAH: EcommerceSeoPlatform[] = [
       "Custom CSS UI enhancements to elevate brand prestige, mobile speed, and checkout conversion",
       "Publishing commercial blog clusters on Salla that drive ready-to-buy shoppers directly to product pages",
     ],
-    expectedGrowth: "+260% to +420% growth in organic non-ad traffic and orders within 90 days",
+    expectedGrowth: "Gradual growth in organic non-ad traffic and orders, measured every month",
     whatsappMsg: "Hello Unique Agency, I have a Salla store in Jeddah and want to scale organic sales with SEO.",
   },
   {
     id: "jed-en-zid",
     platformName: "Zid Store SEO in Jeddah (سيو متاجر زد)",
     marketShareTag: "Fast-Growing Retail Ecosystem in KSA",
-    title: "Rank Your Zid Store Categories #1 on Google Saudi Arabia",
+    title: "Grow Your Zid Store Categories on Google Saudi Arabia",
     painPointSolved:
       "Flat category structures and missing semantic copy on collection pages prevent Zid stores from ranking for high-volume retail keywords.",
     technicalSolutions: [
@@ -565,7 +565,7 @@ const ECOMMERCE_SEO_PLATFORMS_JEDDAH: EcommerceSeoPlatform[] = [
       "Adding keyword-rich semantic copy blocks to category headers and footers",
       "Deploying SAR Product Schema and building safe authority backlinks to core store collections",
     ],
-    expectedGrowth: "Sustained Page #1 visibility for commercial retail categories and lower CAC",
+    expectedGrowth: "Stronger search visibility for commercial retail categories and lower CAC",
     whatsappMsg: "Hello Unique Agency, I have a Zid store in Jeddah and need a complete E-Commerce SEO strategy.",
   },
   {
@@ -581,7 +581,7 @@ const ECOMMERCE_SEO_PLATFORMS_JEDDAH: EcommerceSeoPlatform[] = [
       "Bilingual Arabic & English (`ar-SA` / `en-SA`) store optimization to capture all Jeddah demographics",
       "CRO optimization for Tabby, Tamara, Apple Pay, and one-page COD checkouts",
     ],
-    expectedGrowth: "Total domination of brand and commercial product searches in Jeddah and KSA",
+    expectedGrowth: "Stronger coverage of brand and commercial product searches in Jeddah and KSA",
     whatsappMsg: "Hello Unique Agency, I run a Shopify / WooCommerce store in Jeddah and want expert SEO.",
   },
 ];
@@ -655,7 +655,7 @@ const SEO_VS_ADS_COMPARISON_JEDDAH: SeoVsAdsRow[] = [
   },
   {
     criterion: "Website Speed, UX & AI Search Visibility",
-    uniqueSeo: "Boosts PageSpeed to 99/100, improves mobile UX, and ranks you in ChatGPT & AI Overviews",
+    uniqueSeo: "Boosts PageSpeed to 99/100, improves mobile UX, and supports visibility in ChatGPT & AI Overviews",
     paidAds: "Focuses only on ad impressions without fixing your website or building digital equity",
     traditionalOrCheapSeo: "Lacks software engineering expertise in Next.js, WordPress, Salla, Zid, and AI SEO",
   },
@@ -667,7 +667,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     sectorName: "Dental, Dermatology & Cosmetic Clinics in Jeddah",
     projectsCount: "+65 Clinics & Centers",
     avgGrowth: "+295% Patient Bookings",
-    description: "Ranking #1 for high-value treatments in Tahlia, Al Rawdah, and Al Salamah across Google Search and Maps.",
+    description: "Targeting high-value treatment searches in Tahlia, Al Rawdah, and Al Salamah across Google Search and Maps.",
     keySeoFocus: ["Doctor & Treatment Silos", "Jeddah Maps 3-Pack", "Healthcare E-E-A-T"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our medical / dental clinic in Jeddah.",
   },
@@ -712,7 +712,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     sectorName: "Freight Forwarding, Customs Clearance & Port Logistics",
     projectsCount: "+35 Logistics Firms",
     avgGrowth: "+280% B2B Contracts",
-    description: "Ranking #1 for importers and corporations searching for customs clearance and warehousing at Jeddah Islamic Port.",
+    description: "Reaching importers and corporations searching for customs clearance and warehousing at Jeddah Islamic Port.",
     keySeoFocus: ["B2B Industrial Keywords", "RFQ Lead Forms", "High Domain Authority"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our logistics / customs clearance company in Jeddah.",
   },
@@ -753,16 +753,16 @@ const NINETY_DAY_ROADMAP_JEDDAH: NinetyDayPhase[] = [
     description:
       "We optimize your Google Business Profile for Jeddah Map Pack rankings, publish local content, and structure data for ChatGPT/AI Overviews.",
     tasks: ["Jeddah Maps 3-Pack", "Jeddah & Makkah Articles", "AI Search (GEO) Setup", "Review Optimization"],
-    milestoneOutput: "Core keywords enter Page #1 with rising phone calls and WhatsApp leads",
+    milestoneOutput: "Target keywords climbing, with early growth in phone calls and WhatsApp leads",
   },
   {
     phaseNum: "05",
     timeframe: "Weeks 8 - 12+",
-    title: "White-Hat Link Building & Sustained #1 Leadership",
+    title: "White-Hat Link Building & Long-Term Authority",
     description:
       "We acquire safe, high-DR Dofollow Guest Posts on reputable Saudi/Arab portals and scale winning pages with transparent monthly reports.",
     tasks: ["Contextual Guest Posts", "Weekly GSC Tracking", "CRO Rate Scaling", "Monthly ROI Reports"],
-    milestoneOutput: "Locked-in Top-3 rankings in Jeddah and compounding monthly revenue",
+    milestoneOutput: "Ongoing ranking improvements in Jeddah and growth in organic leads",
   },
 ];
 
@@ -804,7 +804,7 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "Everything in Starter Plan + Deep Screaming Frog engineering audit & code fixes",
       "Full E-Commerce & Portal SEO (Categories, Filters, SAR Product Schema, and 30+ pages optimized monthly)",
       "Topical Authority strategy with 12 in-depth commercial articles or landing pages per month",
-      "Multi-district Jeddah & Makkah corridor Local SEO targeting & Google Maps Top-3 domination",
+      "Multi-district Jeddah & Makkah corridor Local SEO targeting & Google Maps Local 3-Pack optimization",
       "High-DR White-Hat Link Building & Digital PR on authoritative Saudi & GCC portals",
       "Generative Engine Optimization (GEO) for Google AI Overviews & ChatGPT Search visibility",
     ],
@@ -859,8 +859,8 @@ const JEDDAH_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   },
   {
     tag: "Boosting Click-Through Rate (CTR)",
-    q: "How do you make sure Jeddah customers click on our website instead of competitors on Page #1?",
-    a: "Ranking on Page #1 is only half the battle. We engineer high-CTR Meta Titles using proven buyer triggers and deploy Rich Snippet Schema that displays 5.0-star ratings, SAR pricing, and stock availability directly underneath your link on Google—making your listing visually dominate the search results.",
+    q: "How do you increase the chances that Jeddah customers click our website instead of competitors?",
+    a: "Ranking well is only half the battle. We engineer high-CTR Meta Titles using proven buyer triggers and deploy Rich Snippet Schema that displays 5.0-star ratings, SAR pricing, and stock availability directly underneath your link on Google—helping your listing stand out in the search results.",
   },
 ];
 
@@ -875,9 +875,9 @@ const JEDDAH_SEO_FAQS: JeddahSeoFaq[] = [
   {
     id: "jfaq-en-2",
     category: "Timeline & ROI",
-    question: "How long does it take to rank #1 on Google in Jeddah?",
+    question: "How long does SEO take to show results in Jeddah?",
     answer:
-      "Technical indexation fixes, speed improvements, and rising Google Search Console impressions typically appear within the first 2 to 4 weeks. Strong Page #1 rankings for competitive Jeddah and commercial keywords—alongside measurable growth in phone calls, WhatsApp leads, and store orders—are achieved within our 60 to 90-day execution roadmap.",
+      "Technical indexation fixes, speed improvements, and rising Google Search Console impressions typically appear within the first 2 to 4 weeks. Noticeable gains for competitive Jeddah keywords, phone calls, WhatsApp leads, and store orders usually take 3 to 6 months, depending on your website's strength and the competition. No agency can guarantee a specific position on Google; what we commit to is a clear plan and monthly reporting.",
   },
   {
     id: "jfaq-en-3",
@@ -889,9 +889,9 @@ const JEDDAH_SEO_FAQS: JeddahSeoFaq[] = [
   {
     id: "jfaq-en-4",
     category: "Google Maps & Local SEO",
-    question: "Can you rank my business in the Top 3 on Google Maps in Jeddah?",
+    question: "Can you help my business appear in the Top 3 on Google Maps in Jeddah?",
     answer:
-      "Absolutely. Local SEO in Jeddah is one of our core strengths. We optimize your Google Business Profile (GBP), build localized district pages, standardize NAP citations across Saudi directories, and implement a review growth strategy to secure Top-3 Local Pack visibility.",
+      "Yes, that is the goal of our local SEO work, although no agency can guarantee a specific position. We optimize your Google Business Profile (GBP), build localized district pages, standardize NAP citations across Saudi directories, and implement a review growth strategy to improve your chances of appearing in the Local Pack.",
   },
   {
     id: "jfaq-en-5",
@@ -1126,7 +1126,7 @@ export default function JeddahSeoEnglishPage() {
             <div>
               <p className="text-xs font-bold text-cyan-400">UNIQUE SEO AGENCY JEDDAH</p>
               <p className="text-[11px] text-slate-400">
-                #1 SEO Company in Jeddah (Tahlia • Al Rawdah • Obhur • Al Salamah)
+                SEO Company in Jeddah (Tahlia • Al Rawdah • Obhur • Al Salamah)
               </p>
             </div>
           </div>
@@ -1220,28 +1220,28 @@ export default function JeddahSeoEnglishPage() {
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-4 py-1.5 text-xs font-bold text-cyan-300">
                 <Award className="h-4 w-4 text-amber-400" />
                 <span>
-                  #1 Strategic SEO & AI Search Partner in the Bride of the Red Sea — Jeddah
+                  Strategic SEO & AI Search Partner in the Bride of the Red Sea — Jeddah
                 </span>
               </div>
 
               <h1 className="mt-6 text-3xl font-black leading-[1.18] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 SEO Company in Jeddah{" "}
                 <span className="bg-gradient-to-r from-cyan-400 via-emerald-300 to-amber-300 bg-clip-text text-transparent">
-                  That Ranks You #1 on Google, Maps & AI Search
+                  for Google, Maps & AI Search Visibility
                 </span>
               </h1>
 
               <p className="mt-6 text-base leading-relaxed text-slate-300 sm:text-lg lg:text-xl">
                 In Jeddah&apos;s fast-moving commercial and tourism economy, simply
                 having a website is no longer enough—real revenue belongs to the
-                brands ranked{" "}
+                brands customers find{" "}
                 <strong className="text-emerald-300">
-                  #1 on Google Search and Google Maps
+                  on Google Search and Google Maps
                 </strong>{" "}
                 the exact moment customers in Tahlia, Al Rawdah, Obhur, or Al
                 Salamah search for your services or products. At{" "}
                 <strong className="font-bold text-white">UNIQUE Digital Agency</strong>,
-                we execute a verified 90-day engineering and content roadmap
+                we execute a 90-day engineering and content roadmap
                 combining{" "}
                 <strong className="text-cyan-300">
                   Technical SEO, Jeddah & Makkah Local SEO, Salla/Zid/Shopify
@@ -1256,13 +1256,13 @@ export default function JeddahSeoEnglishPage() {
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-400" />
                   <span className="text-sm font-medium text-slate-200">
-                    90-Day Verified Growth in Google Search Console
+                    90-Day Plan Tracked in Google Search Console
                   </span>
                 </div>
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-cyan-400" />
                   <span className="text-sm font-medium text-slate-200">
-                    Top-3 Google Maps Local Pack Across Jeddah Districts
+                    Google Maps Local SEO Across Jeddah Districts
                   </span>
                 </div>
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
@@ -1346,12 +1346,12 @@ export default function JeddahSeoEnglishPage() {
                     </span>
                   </div>
                   <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">Jeddah Rank</p>
+                    <p className="text-[10px] text-amber-200">Jeddah Rank (example)</p>
                     <p className="mt-1 font-mono text-lg font-black text-amber-300">
                       #1.1
                     </p>
                     <span className="text-[10px] font-bold text-amber-300">
-                      Top Position
+                      Avg. Position
                     </span>
                   </div>
                 </div>
@@ -1363,7 +1363,7 @@ export default function JeddahSeoEnglishPage() {
                       📍 Google Maps Jeddah Local 3-Pack
                     </span>
                     <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
-                      Ranked #1 in Jeddah
+                      Illustrative example
                     </span>
                   </div>
 
@@ -1524,7 +1524,7 @@ export default function JeddahSeoEnglishPage() {
           <SectionHeader
             badge="Full-Stack Search Engine Optimization in Jeddah"
             title="What Our Jeddah SEO Agency Executes"
-            highlightedWord="To Rank Your Business #1"
+            highlightedWord="To Grow Your Visibility"
             subtitle="From code-level Technical SEO and Core Web Vitals speed to Jeddah Google Maps domination, Salla/Zid/Shopify e-commerce SEO, and AI Search Visibility."
           />
 
@@ -1710,7 +1710,7 @@ export default function JeddahSeoEnglishPage() {
             badge="Scale Non-Ad E-Commerce Sales in Jeddah & Nationwide KSA"
             title="E-Commerce SEO in Jeddah:"
             highlightedWord="Salla, Zid, Shopify & WooCommerce"
-            subtitle="We transform your online store in Jeddah into a 24/7 organic sales machine that ranks #1 for high-intent buyer searches across Saudi Arabia."
+            subtitle="We transform your online store in Jeddah into a 24/7 organic sales channel that targets high-intent buyer searches across Saudi Arabia."
           />
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
@@ -1916,8 +1916,8 @@ export default function JeddahSeoEnglishPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Step-by-Step 90-Day Execution Blueprint"
-            title="How We Rank Your Jeddah Website on"
-            highlightedWord="Google Page #1 Within 90 Days"
+            title="How We Improve Your Jeddah Website's"
+            highlightedWord="Google Visibility in the First 90 Days"
             subtitle="A transparent 5-phase engineering and content roadmap starting with immediate technical fixes in Week 1 and scaling to full local and national authority."
           />
 
@@ -2075,7 +2075,7 @@ export default function JeddahSeoEnglishPage() {
           <SectionHeader
             badge="Direct Answers for Jeddah Decision-Makers"
             title="Key Questions About Jeddah SEO, AI Search"
-            highlightedWord="& Ranking #1 on Google.com.sa"
+            highlightedWord="& Google.com.sa Rankings"
             subtitle="Everything you need to know about our engineering-driven SEO services in Jeddah and Makkah Province."
           />
 
@@ -2157,7 +2157,7 @@ export default function JeddahSeoEnglishPage() {
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
-                Send Us Your Website or Store URL & Rank #1 in Jeddah Within 90 Days
+                Send Us Your Website or Store URL & See Your Growth Opportunities in Jeddah
               </h2>
 
               <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">

@@ -179,7 +179,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title:
-      "SEO Company in Saudi Arabia | Dominate Google Page #1 & Scale Revenue | Unique",
+      "SEO Company in Saudi Arabia | Grow Google Visibility & Sales | Unique",
     description:
       "Your strategic SEO partner in Riyadh, Jeddah, Dammam, and across KSA. Full-stack Technical SEO, Arabic & English Content Engineering, White-Hat Authority Building, and E-Commerce SEO for Salla, Zid & Shopify.",
     url: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
@@ -307,8 +307,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "kpi-first-page",
-    value: "60 - 90 Days",
-    title: "To Reach Google.com.sa Page #1",
+    value: "90 Days",
+    title: "Initial Roadmap With Clear Phases",
     subtitle: "Data-driven engineering combining Technical SEO, Arabic/English buyer content, and safe authority links",
     accent: "cyan",
   },
@@ -322,8 +322,8 @@ const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-ai-seo",
     value: "Google + AI",
-    title: "SERP #1 & AI Overviews (GEO)",
-    subtitle: "Dual optimization to dominate traditional Google search results, ChatGPT Search, and Google AI Overviews",
+    title: "Google & AI Overviews (GEO)",
+    subtitle: "Dual optimization to improve visibility in traditional Google search results, ChatGPT Search, and Google AI Overviews",
     accent: "blue",
   },
 ];
@@ -431,7 +431,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     title: "Local SEO & Google Business Profile Domination Across KSA",
     arabicSubtitle: "السيو المحلي وتصدر خرائط جوجل في مدن المملكة",
     summary:
-      "When customers in Riyadh, Jeddah, Dammam, or Khobar search for 'best [service] near me' or browse Google Maps, we position your business in the Top 3 Local Pack to drive direct phone calls, showroom visits, and WhatsApp inquiries.",
+      "When customers in Riyadh, Jeddah, Dammam, or Khobar search for 'best [service] near me' or browse Google Maps, we work to improve your visibility in the Local Pack to drive direct phone calls, showroom visits, and WhatsApp inquiries.",
     businessImpactInKSA:
       "Drives a 280%+ surge in direct phone calls, direction requests, and local branch appointments across Saudi cities.",
     executionChecklist: [
@@ -443,7 +443,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     deliverables: [
       "Fully Optimized Google Business Profile (GBP)",
       "Dedicated Geo-Targeted Saudi City Landing Pages",
-      "Top 3 Google Maps Local Pack Ranking Strategy",
+      "Google Maps Local Pack Strategy",
     ],
     whatsappText: "Hello Unique Agency, I want Local SEO and Google Maps ranking for my business in Saudi Arabia.",
   },
@@ -456,7 +456,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     summary:
       "Modern search goes beyond isolated keywords. We build comprehensive Topical Authority clusters in Arabic and English that establish your brand as the undisputed industry leader on Google.com.sa, Google AI Overviews, ChatGPT Search, and Perplexity.",
     businessImpactInKSA:
-      "Captures hundreds of commercial and informational search queries while positioning your brand as the #1 AI-recommended solution in KSA.",
+      "Captures hundreds of commercial and informational search queries while improving the chances that AI assistants recommend your brand in KSA.",
     executionChecklist: [
       "Designing Pillar Pages and supporting Content Clusters that cover your entire industry ecosystem in Saudi Arabia",
       "Writing expert-level, human-crafted Arabic & English SEO content tailored to Saudi market regulations and culture",
@@ -483,7 +483,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     executionChecklist: [
       "Reverse-engineering the backlink profiles of top-ranking Saudi competitors to capture high-value link opportunities",
       "Publishing contextual Guest Posts and editorial features on high-traffic Arabic and Gulf news and niche portals",
-      "Maintaining a natural, penalty-proof Anchor Text distribution across brand, naked, and target keywords",
+      "Maintaining a natural, balanced Anchor Text distribution across brand, naked, and target keywords",
       "Auditing your existing backlink profile and submitting Disavow files to neutralize toxic or spammy links",
     ],
     deliverables: [
@@ -525,7 +525,7 @@ const ECOMMERCE_SEO_PLATFORMS_KSA: EcommerceSeoPlatform[] = [
       "Adding keyword-rich semantic content blocks to category headers and footers to boost topical relevance",
       "Activating rich Product Schema and building contextual authority links to priority store collections",
     ],
-    expectedGrowth: "Page #1 visibility for core retail categories and sustainable reduction in ad spend",
+    expectedGrowth: "Stronger search visibility for core retail categories and less reliance on ad spend",
     whatsappMsg: "Hello Unique Agency, I have a Zid store in Saudi Arabia and want a complete E-Commerce SEO plan.",
   },
   {
@@ -541,7 +541,7 @@ const ECOMMERCE_SEO_PLATFORMS_KSA: EcommerceSeoPlatform[] = [
       "Optimizing faceted navigation and collection filters to prevent index bloat",
       "Bilingual Arabic/English SEO architecture (`ar-SA` & `en-SA`) to capture both local and expat shoppers across KSA",
     ],
-    expectedGrowth: "Total domination of brand and non-brand commercial keywords across Google Saudi Arabia",
+    expectedGrowth: "Stronger coverage of brand and non-brand commercial keywords across Google Saudi Arabia",
     whatsappMsg: "Hello Unique Agency, I run a Shopify / WooCommerce store in Saudi Arabia and need expert SEO.",
   },
 ];
@@ -603,7 +603,7 @@ const SEO_VS_ADS_COMPARISON: SeoVsAdsRow[] = [
   },
   {
     criterion: "Customer Acquisition Cost (CAC) Over Time",
-    uniqueSeo: "Drops significantly every month as organic rankings solidify on Page #1",
+    uniqueSeo: "Drops significantly every month as organic rankings improve",
     paidAds: "Increases constantly due to aggressive CPC bidding wars in the Saudi market",
     randomCheapSeo: "Double loss: wasted retainer fees plus expensive recovery costs to clean toxic links",
   },
@@ -674,7 +674,7 @@ const SAUDI_CITIES_ZONES: SaudiCitySeoZone[] = [
     localSeoStrategy: [
       "Multi-city dynamic landing page architecture with zero duplicate content penalties",
       "Multilingual SEO (Arabic, English, and international languages) for hospitality and travel brands",
-      "Fast organic domination in regional search results with high conversion rates",
+      "Stronger organic visibility in regional search results",
     ],
     sampleKeywords: ["SEO Services Makkah", "SEO Agency Madinah", "SEO Company Saudi Arabia"],
   },
@@ -715,16 +715,16 @@ const NINETY_DAY_ROADMAP: NinetyDayPhase[] = [
     description:
       "We publish authoritative content clusters, optimize your Google Business Profile for Local Map Pack rankings, and structure data for AI Overviews.",
     tasks: ["Topical Content Clusters", "Google Maps GBP Boost", "AI Overviews (GEO) Setup", "Product Page Enhancements"],
-    milestoneOutput: "Target keywords enter Google Page #1 with rising organic calls and orders",
+    milestoneOutput: "Target keywords climbing, with early growth in organic calls and orders",
   },
   {
     phaseNum: "05",
     timeframe: "Weeks 8 - 12+",
     title: "White-Hat Link Building & Market Domination",
     description:
-      "We build high-DR contextual Arabic & English backlinks, monitor weekly GSC rankings, and scale winning pages to lock in Top-3 positions.",
+      "We build high-DR contextual Arabic & English backlinks, monitor weekly GSC rankings, and expand the pages that perform best.",
     tasks: ["Contextual Guest Posts", "Weekly GSC Tracking", "CRO Rate Scaling", "Transparent ROI Reports"],
-    milestoneOutput: "Sustained Top-3 rankings on Google.com.sa and compounding monthly revenue",
+    milestoneOutput: "Ongoing ranking improvements on Google.com.sa and growth in organic revenue",
   },
 ];
 
@@ -809,7 +809,7 @@ const SAUDI_SEO_FAQS: SaudiSeoFaq[] = [
     category: "Timeline & ROI",
     question: "How long does it take to see measurable SEO results in Saudi Arabia?",
     answer:
-      "Initial technical improvements—such as faster indexation, resolved canonical errors, and rising Google Search Console impressions—typically appear within the first 2 to 4 weeks. Significant Page #1 rankings and compounding growth in organic traffic, WhatsApp leads, and store orders are achieved within 60 to 90 days depending on your domain history and industry competition in KSA.",
+      "Initial technical improvements—such as faster indexation, resolved canonical errors, and rising Google Search Console impressions—typically appear within the first 2 to 4 weeks. Noticeable gains in rankings, organic traffic, WhatsApp leads, and store orders usually take 3 to 6 months, depending on your domain history and industry competition in KSA. No agency can guarantee a specific position on Google; what we commit to is a clear plan and monthly reporting.",
   },
   {
     id: "faq-en-2",
@@ -823,7 +823,7 @@ const SAUDI_SEO_FAQS: SaudiSeoFaq[] = [
     category: "Safety & Methodology",
     question: "How is Unique different from agencies promising '300 backlinks and 80 articles a month'?",
     answer:
-      "Agencies offering hundreds of cheap links and mass-produced articles use automated spam tools and toxic link farms (Black-Hat SEO) that inevitably trigger Google Spam Updates and de-index your domain. At Unique Digital Agency, we combine real software engineering (Next.js, WordPress, Core Web Vitals 99/100) with persuasive human-crafted content and contextual White-Hat Digital PR links that build permanent, penalty-proof authority.",
+      "Agencies offering hundreds of cheap links and mass-produced articles use automated spam tools and toxic link farms (Black-Hat SEO) that inevitably trigger Google Spam Updates and de-index your domain. At Unique Digital Agency, we combine real software engineering (Next.js, WordPress, Core Web Vitals 99/100) with persuasive human-crafted content and contextual White-Hat Digital PR links that build real authority and reduce the risk of penalties.",
   },
   {
     id: "faq-en-4",
@@ -837,7 +837,7 @@ const SAUDI_SEO_FAQS: SaudiSeoFaq[] = [
     category: "Bilingual SEO",
     question: "Do you optimize for both Arabic and English searches in Saudi Arabia?",
     answer:
-      "Yes. The Saudi market features strong search demand in both Arabic (Saudi dialect and Modern Standard Arabic) and English—especially in Riyadh, Jeddah, Dammam, and NEOM. We implement proper `hreflang` architecture (`ar-SA` and `en-SA`) and native bilingual content so you dominate both audiences.",
+      "Yes. The Saudi market features strong search demand in both Arabic (Saudi dialect and Modern Standard Arabic) and English—especially in Riyadh, Jeddah, Dammam, and NEOM. We implement proper `hreflang` architecture (`ar-SA` and `en-SA`) and native bilingual content so you can reach both audiences.",
   },
   {
     id: "faq-en-6",
@@ -1045,7 +1045,7 @@ export default function SaudiSeoEnglishPage() {
             <div>
               <p className="text-xs font-bold text-emerald-400">UNIQUE SEO AGENCY KSA</p>
               <p className="text-[11px] text-slate-400">
-                #1 SEO Company in Saudi Arabia (Riyadh • Jeddah • Dammam)
+                SEO Company in Saudi Arabia (Riyadh • Jeddah • Dammam)
               </p>
             </div>
           </div>
@@ -1137,20 +1137,20 @@ export default function SaudiSeoEnglishPage() {
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-bold text-emerald-300">
                 <Award className="h-4 w-4 text-amber-400" />
                 <span>
-                  #1 Revenue-Focused SEO Partner in Riyadh, Jeddah, Dammam & Across KSA
+                  Revenue-Focused SEO Partner in Riyadh, Jeddah, Dammam & Across KSA
                 </span>
               </div>
 
               <h1 className="mt-6 text-3xl font-black leading-[1.18] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 SEO Company in Saudi Arabia{" "}
                 <span className="bg-gradient-to-r from-emerald-400 via-cyan-300 to-amber-300 bg-clip-text text-transparent">
-                  That Ranks You #1 & Multiplies Revenue
+                  for Google Visibility & Revenue Growth
                 </span>
               </h1>
 
               <p className="mt-6 text-base leading-relaxed text-slate-300 sm:text-lg lg:text-xl">
-                In Saudi Arabia&apos;s booming Vision 2030 digital economy, ranking on
-                Page #1 of Google when high-intent buyers search for your services
+                In Saudi Arabia&apos;s booming Vision 2030 digital economy, being
+                visible on Google when high-intent buyers search for your services
                 or products is the ultimate competitive moat. At{" "}
                 <strong className="font-bold text-white">UNIQUE Digital Agency</strong>,
                 we combine{" "}
@@ -1261,12 +1261,12 @@ export default function SaudiSeoEnglishPage() {
                     </span>
                   </div>
                   <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">Avg. Position</p>
+                    <p className="text-[10px] text-amber-200">Avg. Position (example)</p>
                     <p className="mt-1 font-mono text-lg font-black text-amber-300">
                       #1.4
                     </p>
                     <span className="text-[10px] font-bold text-amber-300">
-                      Page #1 KSA
+                      Google KSA
                     </span>
                   </div>
                 </div>
@@ -1313,14 +1313,14 @@ export default function SaudiSeoEnglishPage() {
                 <div className="mt-4 rounded-2xl border border-emerald-500/30 bg-[#07111e] p-4">
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
                     <span className="font-bold text-emerald-400">
-                      🏆 Ranked #1 on Google Saudi Arabia
+                      Illustrative Google Saudi Arabia result
                     </span>
                     <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
                       Rich Schema Active
                     </span>
                   </div>
                   <p className="mt-2 text-sm font-bold text-cyan-300">
-                    Your Brand #1 on Google.com.sa | Riyadh, Jeddah & KSA
+                    Your Brand on Google.com.sa | Riyadh, Jeddah & KSA
                   </p>
                   <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
                     <span>★★★★★</span>
@@ -1493,7 +1493,7 @@ export default function SaudiSeoEnglishPage() {
             badge="Specialized Organic Growth for Saudi Online Stores"
             title="E-Commerce SEO in Saudi Arabia:"
             highlightedWord="Salla, Zid, Shopify & WooCommerce"
-            subtitle="If your online store relies 100% on paid ads, you are renting traffic every day. We build permanent organic assets that rank your categories and products #1 on Google Saudi Arabia and generate daily non-ad orders."
+            subtitle="If your online store relies 100% on paid ads, you are renting traffic every day. We build long-term organic assets that help your categories and products get found on Google Saudi Arabia and bring in non-ad orders."
           />
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
@@ -1656,7 +1656,7 @@ export default function SaudiSeoEnglishPage() {
                   <span>Next-Gen AI Search Optimization (GEO) in Saudi Arabia</span>
                 </div>
                 <h2 className="mt-4 text-2xl font-black text-white sm:text-4xl">
-                  Rank #1 in Both Traditional Google Search &{" "}
+                  Improve Visibility in Both Google Search &{" "}
                   <span className="text-cyan-300">
                     Google AI Overviews & ChatGPT
                   </span>
@@ -1672,7 +1672,7 @@ export default function SaudiSeoEnglishPage() {
                   <strong className="text-emerald-300">
                     Generative Engine Optimization (GEO)
                   </strong>{" "}
-                  so AI models recommend your business first.
+                  so AI models can understand and recommend your business.
                 </p>
 
                 <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 text-xs text-slate-200">
@@ -1806,7 +1806,7 @@ export default function SaudiSeoEnglishPage() {
           <SectionHeader
             badge="Transparent Step-by-Step Methodology"
             title="Our 90-Day Scientific Roadmap to"
-            highlightedWord="Google Page #1 in Saudi Arabia"
+            highlightedWord="Google Visibility in Saudi Arabia"
             subtitle="We execute a disciplined 5-phase engineering and content roadmap designed to deliver early technical wins and compounding long-term rankings."
           />
 
@@ -2010,7 +2010,7 @@ export default function SaudiSeoEnglishPage() {
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
-                Send Us Your Website or Store URL & Discover How to Rank #1 in Saudi Arabia
+                Send Us Your Website or Store URL & Discover Your Growth Opportunities in Saudi Arabia
               </h2>
 
               <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
