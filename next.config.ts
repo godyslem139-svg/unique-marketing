@@ -7,10 +7,18 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
   },
   async headers() {
+    // Preview and development deployments serve the same content as production on a
+    // *.vercel.app host. Keep them out of the index; production is unaffected because
+    // VERCEL_ENV is only "preview"/"development" there.
+    const nonProductionDeployment =
+      process.env.VERCEL_ENV === "preview" || process.env.VERCEL_ENV === "development";
     return [
       {
         source: "/:path*",
         headers: [
+          ...(nonProductionDeployment
+            ? [{ key: "X-Robots-Tag", value: "noindex, nofollow" }]
+            : []),
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
