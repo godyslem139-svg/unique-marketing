@@ -40,7 +40,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-[#000000]/95 border-b border-blue-600/40 backdrop-blur-md shadow-[0_4px_30px_rgba(30,58,138,0.25)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between ${isEnglish ? "flex-row-reverse" : ""}`}>
         
         <div className="flex items-center gap-3 sm:gap-4">
           
@@ -49,7 +49,7 @@ export default function Navbar() {
               setIsMenuOpen(!isMenuOpen);
               if (isSearchOpen) setIsSearchOpen(false);
             }}
-            aria-label="فتح القائمة الرئيسية"
+            aria-label={locale === "ar" ? "فتح القائمة الرئيسية" : "Open main menu"}
             className="p-2 rounded-xl bg-[#000000] border border-blue-500/50 text-blue-400 hover:bg-blue-600/10 transition flex items-center justify-center shadow-[0_0_12px_rgba(30,58,138,0.3)]"
           >
             {isMenuOpen ? (
@@ -117,8 +117,8 @@ export default function Navbar() {
               setIsSearchOpen(!isSearchOpen);
               if (isMenuOpen) setIsMenuOpen(false);
             }}
-            aria-label="بحث في الموقع"
-            title="البحث"
+            aria-label={locale === "ar" ? "بحث في الموقع" : "Search the site"}
+            title={locale === "ar" ? "البحث" : "Search"}
             className="p-2 rounded-xl bg-[#000000] border border-blue-500/50 text-blue-400 hover:bg-blue-600/10 transition flex items-center justify-center shadow-[0_0_10px_rgba(30,58,138,0.3)]"
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -128,8 +128,8 @@ export default function Navbar() {
 
         </div>
 
-        <Link href={getLocalizedPath("/")} title={t.Navbar.agencyName} className="flex items-center gap-3 group">
-          <div className="text-right hidden sm:block">
+        <Link href={getLocalizedPath("/")} title={t.Navbar.agencyName} className={`flex items-center gap-3 group ${isEnglish ? "flex-row-reverse" : ""}`}>
+          <div className={`hidden sm:block ${isEnglish ? "text-left" : "text-right"}`}>
             <span className="block text-xs text-blue-400 font-bold tracking-widest">{t.Navbar.agencyName}</span>
             <span className="block text-[10px] text-gray-300">{t.Navbar.agencySub}</span>
           </div>
