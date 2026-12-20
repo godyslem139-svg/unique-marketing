@@ -43,6 +43,34 @@ export function blogPostingJsonLd(page: any, path: string, lang: 'ar' | 'en', im
   }
 }
 
+/**
+ * Blog bodies pasted into Sanity sometimes ship their own Article/BlogPosting
+ * JSON-LD, written from a template: a placeholder domain, no dates, no image.
+ * Drop those blocks so each post emits one accurate BlogPosting built from the
+ * document itself. Other JSON-LD in the same HTML (FAQPage, Breadcrumb) is kept.
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export function stripEmbeddedArticleSchema(page: any) {
+  if (!page?.sections) return page
+
+  const strip = (html: string) =>
+    html.replace(
+      /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,
+      (block: string, json: string) =>
+        /"@type"\s*:\s*"(?:BlogPosting|Article|NewsArticle)"/i.test(json) ? '' : block
+    )
+
+  return {
+    ...page,
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    sections: page.sections.map((section: any) => ({
+      ...section,
+      ...(typeof section?.htmlAr === 'string' ? { htmlAr: strip(section.htmlAr) } : {}),
+      ...(typeof section?.htmlEn === 'string' ? { htmlEn: strip(section.htmlEn) } : {}),
+    })),
+  }
+}
+
 /** Fetches a blog post by its public slug, falling back to a known malformed Sanity slug. */
 export async function fetchBlogPost(rawSlug: string) {
   const slug = rawSlug.replace(/^blog\//, '')

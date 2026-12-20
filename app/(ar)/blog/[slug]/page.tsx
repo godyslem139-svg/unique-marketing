@@ -5,7 +5,7 @@ import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { fitTitle, pageAlternates } from '@/lib/seo'
-import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd } from '@/lib/blog'
+import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd, stripEmbeddedArticleSchema } from '@/lib/blog'
 import { metadataOverride } from '@/lib/metadata-overrides'
 import { blogStaticParams } from '@/lib/static-params'
 
@@ -58,7 +58,8 @@ export default async function BlogPostPage({ params }: Props) {
   const aliasTarget = aliasRedirectSlug(rawSlug)
   if (aliasTarget) permanentRedirect(`/blog/${aliasTarget}`)
 
-  const page = await fetchBlogPost(rawSlug)
+  // A pasted Article JSON-LD in the body would compete with the one emitted below
+  const page = stripEmbeddedArticleSchema(await fetchBlogPost(rawSlug))
 
   if (!page) {
     notFound()
@@ -70,6 +71,7 @@ export default async function BlogPostPage({ params }: Props) {
     page?.image?.asset?.url ||
     page?.featuredImage?.asset?.url ||
     page?.ogImage?.asset?.url ||
+    page?.sections?.find((section: { _type?: string }) => section?._type === 'heroSection')?.bgImageUrl ||
     null;
 
   const articleSchema = blogPostingJsonLd(
