@@ -5,7 +5,7 @@
 type MetaOverride = { title: string; description: string };
 
 const seoCity = (city: string): MetaOverride => ({
-  title: `SEO Company in ${city} | Local SEO & Google Rankings | Unique`,
+  title: `SEO Company in ${city} | Local SEO & Visibility | Unique`,
   description: `SEO company in ${city}: technical SEO, local SEO, content and link building to win more ${city} customers. Get a free site audit from Unique today.`,
 });
 
