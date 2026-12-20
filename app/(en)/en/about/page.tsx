@@ -33,19 +33,9 @@ export default function AboutPageEn() {
       desc: 'A track record of digital success since 2011',
     },
     {
-      number: '+850',
+      number: '+1,200',
       label: 'Completed Web Projects',
       desc: 'Corporate sites, e-commerce stores & custom platforms',
-    },
-    {
-      number: '+1,200',
-      label: 'Top Ranked Keywords',
-      desc: 'Strong visibility in Google search results',
-    },
-    {
-      number: '99%',
-      label: 'Client Retention & Satisfaction',
-      desc: 'Long-term strategic partnerships & 24/7 support',
     },
   ];
 
