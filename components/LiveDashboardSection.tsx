@@ -14,20 +14,19 @@ export default function LiveDashboardSection() {
 
   if (!data) return null;
 
-  const wpLogs = [
-    `[INFO] WordPress Core updated to v6.6`,
-    `[SUCCESS] Google Analytics (GA4) tag connected.`,
-    `[SUCCESS] Google Search Console API verified.`,
-    `[INFO] WP Rocket cache cleared. LCP: 1.2s`,
-    `[CRON] Generating XML Sitemap... done.`,
-    `[API] Screaming Frog crawler connected.`,
-    `[SUCCESS] Yoast SEO Premium installed & indexing.`,
-    `[INFO] Checking Canonical URLs... 100% matched.`,
-    `[PERF] Smush Pro: 14 images compressed (saved 2.4MB)`,
-    `[SEC] Wordfence: Scan complete. No vulnerabilities.`
+  // Real build/deploy events for this site (Next.js on Vercel, Sanity content).
+  const buildLogs = [
+    `[SUCCESS] Next.js App Router build compiled.`,
+    `[INFO] Production build served from the Vercel edge network.`,
+    `[INFO] Sanity content revalidated every 10 minutes (ISR).`,
+    `[CRON] XML sitemap regenerated from app/sitemap.ts.`,
+    `[PERF] next/image serving AVIF/WebP at the requested size.`,
+    `[API] robots.txt and llms.txt served from route handlers.`,
+    `[SUCCESS] Google Tag Manager connected site-wide.`,
+    `[INFO] Arabic and English routes prerendered.`
   ];
   
-  const infiniteLogs = [...wpLogs, ...wpLogs, ...wpLogs, ...wpLogs];
+  const infiniteLogs = [...buildLogs, ...buildLogs, ...buildLogs, ...buildLogs];
 
   const nextFiles = [
     { status: "Layout", color: "text-purple-400 bg-purple-400/10 border-purple-400/20", icon: "🧩", path: "app/layout.tsx", tag: "SEO Metadata", desc: "Global layout with optimized OpenGraph" },
@@ -79,7 +78,7 @@ export default function LiveDashboardSection() {
                   <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
                   Live
                 </span>
-                <span className="text-sm text-gray-200">wp-admin / SEO Tools <span className="text-gray-500 text-xs">▼</span></span>
+                <span className="text-sm text-gray-200">vercel / build log <span className="text-gray-500 text-xs">▼</span></span>
               </div>
               <button className="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600/20 hover:bg-blue-600/30 border border-blue-500/30 text-white text-xs font-medium transition">
                 <svg className="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
@@ -132,7 +131,7 @@ export default function LiveDashboardSection() {
                           {file.status}
                         </span>
                         <span className="text-xs text-gray-500 font-mono">
-                          Next.js 14
+                          Next.js 16
                         </span>
                       </div>
 
