@@ -1803,7 +1803,7 @@ export default function EgyptWebDesignPage() {
             badge="معيار التسليم الهندسي في UNIQUE"
             title="4 قوائم فحص جودة نلتزم بها"
             highlight="قبل تسليم أي موقع إلكتروني"
-            subtitle="نضمن لك السرعة، جاهزية السيو، الأمان، والملكية الكاملة بوثيقة تسليم واضحة قابلة للاختبار."
+            subtitle="نسلّمك السرعة، جاهزية السيو، الأمان، والملكية الكاملة بوثيقة تسليم واضحة قابلة للاختبار."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">

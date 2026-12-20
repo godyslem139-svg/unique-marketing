@@ -441,7 +441,7 @@ const CORE_WEB_SERVICES_EGYPT: WebServicePillar[] = [
       "Clean 100% TypeScript Code",
       "Edge Cloud Hosting",
       "Sanity CMS Studio",
-      "Core Web Vitals Guarantee",
+      "Core Web Vitals measured at handover",
     ],
     whatsappText: "Hello UNIQUE! I want to build a custom high-speed Next.js website for my project in Egypt.",
   },
@@ -817,7 +817,7 @@ const UNIQUE_4_QUALITY_TABLES_EGYPT: QualityTableGroup[] = [
       "HTTPS / SSL encryption and anti-spam form protection",
       "Automated scheduled backups for files and databases",
       "Full source code & admin handover plus team training video",
-      "Post-launch technical support and maintenance guarantee",
+      "Post-launch technical support and maintenance included",
     ],
   },
   {
@@ -1802,7 +1802,7 @@ export default function EgyptWebDesignEnglishPage() {
           <SectionHeader
             badge="UNIQUE Engineering QA"
             title="4 Pre-Launch Quality Checklists"
-            highlight="Guaranteed on Every Build"
+            highlight="Measured on Every Build"
             subtitle="Every website passes our 4-part verification matrix for speed, technical SEO, 100% ownership, and UX conversion."
           />
 
