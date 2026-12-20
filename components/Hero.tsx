@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import ar from "@/messages/ar.json";
 import en from "@/messages/en.json";
@@ -12,6 +13,20 @@ export default function HeroSection() {
 
   const t: any = locale === "ar" ? ar : en;
 
+  // The clip is decorative, so phones and reduced-motion visitors get the poster
+  // frame instead of downloading the video at all.
+  const [showVideo, setShowVideo] = useState(false);
+
+  useEffect(() => {
+    const query = window.matchMedia(
+      "(min-width: 768px) and (prefers-reduced-motion: no-preference)"
+    );
+    const sync = () => setShowVideo(query.matches);
+    sync();
+    query.addEventListener("change", sync);
+    return () => query.removeEventListener("change", sync);
+  }, []);
+
   return (
     <section className="relative min-h-[92vh] flex items-center justify-center px-4 md:px-8 py-12 overflow-hidden">
       
@@ -19,16 +34,31 @@ export default function HeroSection() {
         
         <div className="relative w-full min-h-[720px] md:min-h-[800px] rounded-3xl overflow-hidden flex flex-col lg:flex-row items-center justify-between p-6 md:p-16">
           
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
+          <Image
+            src="/hero-poster.jpg"
+            alt=""
+            aria-hidden="true"
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
             className="absolute inset-0 w-full h-full object-cover filter brightness-50"
-          >
-            <source src="/hero.mp4" type="video/mp4" />
-            متصفحك لا يدعم عرض الفيديو.
-          </video>
+          />
+
+          {showVideo && (
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              poster="/hero-poster.jpg"
+              aria-hidden="true"
+              className="absolute inset-0 w-full h-full object-cover filter brightness-50"
+            >
+              <source src="/hero-web.mp4" type="video/mp4" />
+            </video>
+          )}
           
           <div className="absolute inset-0 bg-black/70 backdrop-blur-[1px]"></div>
 
