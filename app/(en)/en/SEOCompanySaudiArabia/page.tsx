@@ -1314,7 +1314,7 @@ export default function SaudiSeoEnglishPage() {
                 <div className="mt-4 rounded-2xl border border-emerald-500/30 bg-[#07111e] p-4">
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
                     <span className="font-bold text-emerald-400">
-                      Illustrative Google Saudi Arabia result
+                      Illustrative Google Saudi Arabia result (sample numbers)
                     </span>
                     <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
                       Rich Schema Active
@@ -1326,7 +1326,7 @@ export default function SaudiSeoEnglishPage() {
                   <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
                     <span>★★★★★</span>
                     <span className="text-[11px] text-slate-300">
-                      4.9 Rating (480+ Verified Reviews) • In Stock • SAR Pricing
+                      4.9 rating (sample numbers, not real reviews) • In Stock • SAR Pricing
                     </span>
                   </div>
                 </div>
