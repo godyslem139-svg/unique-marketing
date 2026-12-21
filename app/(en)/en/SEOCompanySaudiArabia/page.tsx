@@ -1425,6 +1425,20 @@ export default function SaudiSeoEnglishPage() {
                       {srv.summary}
                     </p>
 
+                    {srv.id === "ksa-seo-local" && (
+                      <p className="mt-4 text-sm leading-relaxed text-slate-200 sm:text-base">
+                        If you are targeting one city, each has its own page:{" "}
+                        <Link href="/en/SEOcompanyinRiyadh" className="font-bold text-emerald-400 underline decoration-emerald-500/40 underline-offset-4 transition-colors hover:text-emerald-300">
+                          SEO company in Riyadh
+                        </Link>{" "}
+                        and{" "}
+                        <Link href="/en/seocompanyjeddah" className="font-bold text-emerald-400 underline decoration-emerald-500/40 underline-offset-4 transition-colors hover:text-emerald-300">
+                          SEO company in Jeddah
+                        </Link>
+                        .
+                      </p>
+                    )}
+
                     <h4 className="mt-6 text-sm font-black text-cyan-300">
                       What Our Engineering & SEO Team Executes:
                     </h4>

@@ -4,13 +4,7 @@ import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 
-interface VideoItem {
-  id: string;
-  title: string;
-  published?: string;
-  views?: string;
-  thumbnail: string;
-}
+import type { VideoItem } from "@/lib/youtube";
 
 // Used only when the channel feed cannot be reached; it is one of our own pieces,
 // never a placeholder clip.
@@ -88,13 +82,17 @@ const DESCRIPTIONS: Record<string, { ar: string; en: string }> = {
   },
 };
 
-export default function MediaGallery() {
+export default function MediaGallery({
+  initialVideos = [],
+}: {
+  initialVideos?: VideoItem[];
+}) {
   const pathname = usePathname();
   const isEnglish = pathname?.startsWith("/en");
   const locale = isEnglish ? "en" : "ar";
 
-  const [videos, setVideos] = useState<VideoItem[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [videos, setVideos] = useState<VideoItem[]>(initialVideos);
+  const [loading, setLoading] = useState(initialVideos.length === 0);
   const [activeVideo, setActiveVideo] = useState<VideoItem | null>(null);
   const [isShortMode, setIsShortMode] = useState(true); // لعرض الـ Shorts بالطول أو بالعرض
   const content = {
@@ -131,6 +129,8 @@ export default function MediaGallery() {
   }[locale];
 
   useEffect(() => {
+    // The list already arrived with the page; only ask the API when it did not.
+    if (initialVideos.length > 0) return;
     async function fetchVideos() {
       try {
         const res = await fetch("/api/youtube");
@@ -147,7 +147,7 @@ export default function MediaGallery() {
       }
     }
     fetchVideos();
-  }, []);
+  }, [initialVideos.length]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {

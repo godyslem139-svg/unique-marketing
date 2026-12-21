@@ -1289,6 +1289,14 @@ export default function UaeWebDesignPage() {
                 إلى عملاء دائمين.
               </p>
 
+              <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+                وإذا كان نشاطك في دبي تحديداً، فلديك صفحة مخصصة لسوق المدينة:{" "}
+                <Link href="/WebsiteDesignCompanyDubai" className="font-bold text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 transition-colors hover:text-cyan-200">
+                  شركة تصميم مواقع في دبي
+                </Link>
+                .
+              </p>
+
               {/* 6 Platform Badges Grid */}
               <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
                 {[

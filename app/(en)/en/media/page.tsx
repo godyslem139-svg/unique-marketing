@@ -1,5 +1,10 @@
 import { pageAlternates } from "@/lib/seo";
 import MediaGallery from "@/components/MediaGallery";
+import { STATIC_VIDEOS } from "@/lib/media-videos";
+
+// Baked-in list: no network call during the build, and the titles and
+// descriptions are in the server HTML. The gallery refreshes it in the browser.
+export const revalidate = 3600;
 
 export const metadata = {
   title: "Media & Video Hub | Unique Agency",
@@ -9,5 +14,5 @@ export const metadata = {
 };
 
 export default function MediaPageEn() {
-  return <MediaGallery />;
+  return <MediaGallery initialVideos={STATIC_VIDEOS} />;
 }
