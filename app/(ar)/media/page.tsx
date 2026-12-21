@@ -1,9 +1,10 @@
 import { pageAlternates } from "@/lib/seo";
 import MediaGallery from "@/components/MediaGallery";
-import { fetchChannelVideos } from "@/lib/youtube";
+import { STATIC_VIDEOS } from "@/lib/media-videos";
 
-// The video list and its descriptions are fetched on the server so they are in
-// the HTML crawlers get; the client component keeps the player interaction.
+// The list is baked in, so this page never makes a network call while it is
+// built: titles and descriptions are in the HTML crawlers get. The gallery asks
+// /api/youtube for the live list in the browser and replaces it when it can.
 export const revalidate = 3600;
 
 export const metadata = {
@@ -12,7 +13,6 @@ export const metadata = {
   alternates: pageAlternates("/media", "/en/media", "ar"),
 };
 
-export default async function MediaPageAr() {
-  const videos = await fetchChannelVideos();
-  return <MediaGallery initialVideos={videos} />;
+export default function MediaPageAr() {
+  return <MediaGallery initialVideos={STATIC_VIDEOS} />;
 }

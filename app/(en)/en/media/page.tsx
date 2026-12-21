@@ -1,7 +1,9 @@
 import { pageAlternates } from "@/lib/seo";
 import MediaGallery from "@/components/MediaGallery";
-import { fetchChannelVideos } from "@/lib/youtube";
+import { STATIC_VIDEOS } from "@/lib/media-videos";
 
+// Baked-in list: no network call during the build, and the titles and
+// descriptions are in the server HTML. The gallery refreshes it in the browser.
 export const revalidate = 3600;
 
 export const metadata = {
@@ -11,7 +13,6 @@ export const metadata = {
   alternates: pageAlternates("/media", "/en/media", "en"),
 };
 
-export default async function MediaPageEn() {
-  const videos = await fetchChannelVideos();
-  return <MediaGallery initialVideos={videos} />;
+export default function MediaPageEn() {
+  return <MediaGallery initialVideos={STATIC_VIDEOS} />;
 }
