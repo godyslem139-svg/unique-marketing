@@ -377,6 +377,11 @@ export default function DynamicPageClient({
               const bgVideoFileUrl = section.bgVideoFile?.asset?.url || section.bgVideoFileUrl
               const bgVideoUrl = section.bgVideoUrl
 
+              // On an article the hero is only ever the cover art: blog documents leave
+              // badge, title and subtitle empty. With the image hidden it would be an
+              // empty panel, so the section is dropped instead of rendered blank.
+              if (hideHeroImage && !badgeText && !titleText && !subtitleContent && !ctaText) return null
+
               return (
                 <section 
                   key={index} 
