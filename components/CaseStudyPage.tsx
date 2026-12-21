@@ -180,9 +180,11 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
                 >
                   {t.visit}
                 </a>
-                <a href="#reviews" className="font-bold text-cyan-300 underline-offset-4 hover:underline">
-                  {t.reviewsLink}
-                </a>
+                {business && (
+                  <a href="#reviews" className="font-bold text-cyan-300 underline-offset-4 hover:underline">
+                    {t.reviewsLink}
+                  </a>
+                )}
               </div>
             </div>
             <Image
@@ -195,7 +197,8 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
               className="h-auto w-full rounded-2xl border border-neutral-700"
             />
           </div>
-          <dl className="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-4">
+          {study.metrics && (
+<dl className="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-4">
             {study.metrics.map((m) => (
               <div key={m.label.en} className="flex flex-col-reverse justify-end border-t-2 border-blue-600 pt-4">
                 <dt className="text-neutral-200">
@@ -208,10 +211,12 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
               </div>
             ))}
           </dl>
+)}
         </div>
       </header>
 
-      <section className="border-b border-neutral-900 py-16 lg:py-20">
+      {study.challenge && (
+<section className="border-b border-neutral-900 py-16 lg:py-20">
         <div className={`${WRAP} grid gap-8 lg:grid-cols-[1fr_2fr]`}>
           <h2 className={H2}>{t.challenge}</h2>
           <ul className="space-y-4 text-lg leading-relaxed text-neutral-300">
@@ -223,8 +228,10 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
           </ul>
         </div>
       </section>
+)}
 
-      <section className="border-b border-neutral-900 bg-[#03050A] py-16 lg:py-20">
+      {study.steps && (
+<section className="border-b border-neutral-900 bg-[#03050A] py-16 lg:py-20">
         <div className={WRAP}>
           <h2 className={H2}>{t.work}</h2>
           <ol className="mt-10 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -240,8 +247,10 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
           </ol>
         </div>
       </section>
+)}
 
-      <section className="border-b border-neutral-900 py-16 lg:py-20">
+      {search && (
+<section className="border-b border-neutral-900 py-16 lg:py-20">
         <div className={WRAP}>
           <h2 className={H2}>{t.search}</h2>
           <p className="mt-4 text-neutral-300">{search.period[lang]}</p>
@@ -268,8 +277,10 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
           </div>
         </div>
       </section>
+)}
 
-      <section id="reviews" className="scroll-mt-24 border-b border-neutral-900 bg-[#03050A] py-16 lg:py-20">
+      {business && (
+<section id="reviews" className="scroll-mt-24 border-b border-neutral-900 bg-[#03050A] py-16 lg:py-20">
         <div className={WRAP}>
           <h2 className={H2}>{t.business}</h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-neutral-300">{t.businessText}</p>
@@ -327,6 +338,7 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
           </div>
         </div>
       </section>
+)}
 
       <section className="border-b border-neutral-900 py-16 lg:py-20">
         <div className={WRAP}>
@@ -340,7 +352,8 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
             ))}
           </ul>
 
-          <h3 className="mt-14 text-2xl font-black">{t.speed}</h3>
+          {pageSpeed && (<>
+<h3 className="mt-14 text-2xl font-black">{t.speed}</h3>
           <p className="mt-3 text-neutral-300">{t.speedText}</p>
           <table className="mt-6 w-full max-w-2xl border-collapse">
             <thead>
@@ -368,6 +381,7 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
               </figure>
             ))}
           </div>
+</>)}
         </div>
       </section>
 

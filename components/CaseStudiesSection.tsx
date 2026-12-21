@@ -33,7 +33,8 @@ function CasePanel({ study, lang, isPage }: { study: CaseStudy; lang: Lang; isPa
         </p>
         <Heading className="mt-3 text-2xl font-black leading-snug text-white sm:text-3xl">{study.title[lang]}</Heading>
         <p className="mt-4 text-base leading-relaxed text-neutral-300">{study.summary[lang]}</p>
-        <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-6">
+        {study.metrics && (
+<dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-6">
           {study.metrics.map((m) => (
             <div key={m.label.en} className="flex flex-col-reverse justify-end border-t border-neutral-800 pt-4">
               <dt className="text-sm text-neutral-300">
@@ -46,6 +47,7 @@ function CasePanel({ study, lang, isPage }: { study: CaseStudy; lang: Lang; isPa
             </div>
           ))}
         </dl>
+)}
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
           <Link
             href={caseStudyPath(study.slug, lang)}
@@ -72,14 +74,16 @@ function CasePanel({ study, lang, isPage }: { study: CaseStudy; lang: Lang; isPa
           sizes="(min-width: 1024px) 560px, 90vw"
           className="h-auto w-full rounded-xl border border-neutral-700"
         />
-        <Image
-          src={study.search.image.src}
-          width={study.search.image.width}
-          height={study.search.image.height}
-          alt={study.search.image.alt[lang]}
-          sizes="(min-width: 1024px) 560px, 90vw"
-          className="h-auto w-full rounded-xl border border-neutral-700"
-        />
+        {study.search && (
+          <Image
+            src={study.search.image.src}
+            width={study.search.image.width}
+            height={study.search.image.height}
+            alt={study.search.image.alt[lang]}
+            sizes="(min-width: 1024px) 560px, 90vw"
+            className="h-auto w-full rounded-xl border border-neutral-700"
+          />
+        )}
       </div>
     </article>
   );
