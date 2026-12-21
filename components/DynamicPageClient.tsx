@@ -144,7 +144,14 @@ function h1OwnerIndex(sections: H1Candidate[] | undefined, lang: 'ar' | 'en', is
   })
 }
 
-export default function DynamicPageClient({ page }: { page: any }) {
+export default function DynamicPageClient({
+  page,
+  hideHeroImage = false,
+}: {
+  page: any
+  /** Articles use the hero as a plain banner: the card artwork stays in the listing. */
+  hideHeroImage?: boolean
+}) {
   const pathname = usePathname()
   const isEnglish = pathname?.startsWith('/en')
   const lang = isEnglish ? 'en' : 'ar'
@@ -398,7 +405,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       />
                       <div className="absolute inset-0 bg-black/60" />
                     </div>
-                  ) : (lang === 'en' ? section.bgImageEnUrl || section.bgImageUrl : section.bgImageUrl) ? (
+                  ) : !hideHeroImage && (lang === 'en' ? section.bgImageEnUrl || section.bgImageUrl : section.bgImageUrl) ? (
                     <div className="absolute inset-0 w-full h-full z-0">
                       <img 
                         {...sanityImgProps(lang === 'en' ? section.bgImageEnUrl || section.bgImageUrl : section.bgImageUrl, { maxWidth: 1600, priority: index === 0 })}
@@ -465,7 +472,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                 <section key={index} className="w-full py-8">
                   <div className={`grid grid-cols-1 gap-10 items-center ${imageUrl ? 'lg:grid-cols-2' : ''} ${imageUrl && layout === 'imageLeft' ? 'lg:grid-flow-dense' : ''}`}>
                     
-                    <div className={`space-y-6 text-start ${imageUrl ? (layout === 'imageLeft' ? 'lg:col-start-2' : '') : 'lg:max-w-3xl'}`}>
+                    <div className={`space-y-6 text-start ${imageUrl ? (layout === 'imageLeft' ? 'lg:col-start-2' : '') : 'lg:mx-auto lg:max-w-3xl'}`}>
                       {title && (
                         <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug text-white text-start">
                           {title}

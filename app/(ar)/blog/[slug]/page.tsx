@@ -1,4 +1,3 @@
-import { sanityImgProps } from '@/lib/image'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import { forLanguage } from '@/lib/page-payload'
 import PostDates from '@/components/PostDates'
@@ -94,19 +93,6 @@ export default async function BlogPostPage({ params }: Props) {
       <div className="max-w-[1050px] mx-auto px-4 sm:px-6 lg:px-8">
         <main className="w-full">
           <article className="bg-[#080B12] border border-neutral-800/90 rounded-3xl overflow-hidden shadow-[0_0_60px_rgba(37,99,235,0.07)]">
-            {/* الصورة العلوية داخل المستطيل (إذا لم تكن مدمجة مسبقاً داخل DynamicPageClient) */}
-            {featuredImageUrl && (
-              <div className="p-4 sm:p-6 pb-0">
-                <div className="w-full h-[240px] sm:h-[360px] md:h-[440px] relative overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-950">
-                  <img
-                    {...sanityImgProps(featuredImageUrl, { maxWidth: 1200, sizes: '(max-width: 1050px) 100vw, 1000px', priority: true })}
-                    alt={page?.pageTitle?.ar || 'صورة المقال'}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              </div>
-            )}
-
             {/* محتوى المقال المنسق داخل المستطيل */}
             <div
               className="p-6 sm:p-10 md:p-12 
@@ -120,7 +106,7 @@ export default async function BlogPostPage({ params }: Props) {
                 [&_hr]:border-neutral-800 [&_hr]:my-8"
             >
               <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="ar" />
-              <DynamicPageClient page={forLanguage(page, 'ar')} />
+              <DynamicPageClient page={forLanguage(page, 'ar')} hideHeroImage />
             </div>
           </article>
         </main>
