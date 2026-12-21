@@ -1159,6 +1159,18 @@ export default function UaeSeoEnglishPage() {
                 website across Dubai, Abu Dhabi, and Sharjah.
               </p>
 
+              <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+                If your market is a single emirate, start from its own page:{" "}
+                <Link href="/en/SEOCompanyDubai" className="font-bold text-blue-400 underline decoration-blue-500/40 underline-offset-4 transition-colors hover:text-blue-300">
+                  SEO company in Dubai
+                </Link>{" "}
+                and{" "}
+                <Link href="/en/SEOCompanySharjah" className="font-bold text-blue-400 underline decoration-blue-500/40 underline-offset-4 transition-colors hover:text-blue-300">
+                  SEO company in Sharjah
+                </Link>
+                .
+              </p>
+
               {/* 4 Trust Badges Grid */}
               <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">

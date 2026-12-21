@@ -2310,6 +2310,17 @@ export default function SEOCompanyUAEClient() {
             <p className="mt-3 text-base text-zinc-400">
               سلوك الباحث في دبي مارينا أو الخليج التجاري يختلف عن الباحث في جزيرة المارية بأبوظبي أو المنطقة الصناعية بالشارقة. اختر الإمارة لتكتشف خطتنا المخصصة لها:
             </p>
+            <p className="mt-3 text-base text-zinc-400">
+              وإذا أردت التعمق في إمارة بعينها، فلدينا صفحة مخصصة لكل سوق:{" "}
+              <Link href="/SEOCompanyDubai" className="font-bold text-blue-400 underline decoration-blue-500/40 underline-offset-4 transition-colors hover:text-blue-300">
+                شركة سيو في دبي
+              </Link>{" "}
+              و{" "}
+              <Link href="/SEOCompanySharjah" className="font-bold text-blue-400 underline decoration-blue-500/40 underline-offset-4 transition-colors hover:text-blue-300">
+                شركة سيو في الشارقة
+              </Link>
+              .
+            </p>
           </div>
 
           <div className="mt-10 flex flex-wrap justify-center gap-3">
