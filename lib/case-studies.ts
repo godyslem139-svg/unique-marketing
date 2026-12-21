@@ -883,6 +883,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع ترافل فريند", en: "The home page of Travel Friend" },
     },
     websitePoints: [{ ar: "واجهة منصة للرحلات", en: "A platform interface for trips" }, { ar: "أرقام هاتف وواتساب", en: "Phone numbers and WhatsApp" }, { ar: "تصميم متجاوب", en: "Responsive layout" }],
+    evidence: [
+      {
+        src: "/case-studies/travel-friend/pagespeed-desktop.jpg",
+        width: 1095,
+        height: 831,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ترافل فريند على الديسكتوب", en: "PageSpeed Insights report for Travel Friend on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/travel-friend/pagespeed-mobile.jpg",
+        width: 1098,
+        height: 888,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ترافل فريند على الموبايل", en: "PageSpeed Insights report for Travel Friend on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
