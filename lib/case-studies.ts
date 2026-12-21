@@ -747,6 +747,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع بوابة الرياض", en: "The home page of Riyadh Gateway" },
     },
     websitePoints: [{ ar: "أقسام خدمات منفصلة", en: "Separate service categories" }, { ar: "واتساب ونموذج تواصل", en: "WhatsApp and a contact form" }, { ar: "واجهة عربية موجهة للرياض", en: "Arabic interface aimed at Riyadh" }],
+    evidence: [
+      {
+        src: "/case-studies/riyadh-gateway/pagespeed-desktop.jpg",
+        width: 1014,
+        height: 829,
+        alt: { ar: "تقرير PageSpeed Insights لموقع بوابة الرياض على الديسكتوب", en: "PageSpeed Insights report for Riyadh Gateway on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/riyadh-gateway/pagespeed-mobile.jpg",
+        width: 1162,
+        height: 831,
+        alt: { ar: "تقرير PageSpeed Insights لموقع بوابة الرياض على الموبايل", en: "PageSpeed Insights report for Riyadh Gateway on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
