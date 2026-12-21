@@ -26,7 +26,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${SITE_URL}${caseStudyPath(study.slug, "en")}`,
       siteName: "UNIQUE Digital Agency",
       locale: "en_US",
-      images: [{ url: `${SITE_URL}${study.websiteImage.src}`, width: study.websiteImage.width, height: study.websiteImage.height, alt: study.websiteImage.alt.en }],
+      images: [study.websiteImage, ...(study.evidence ?? [])].map((img) => ({
+        url: `${SITE_URL}${img.src}`,
+        width: img.width,
+        height: img.height,
+        alt: img.alt.en,
+      })),
     },
   };
 }

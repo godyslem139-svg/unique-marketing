@@ -39,6 +39,13 @@ export interface CaseStudy {
   challenge?: Localized[];
   steps?: { title: Localized; text: Localized }[];
   websiteImage: CaseImage;
+  /**
+   * Optional, ordered. More screenshots that back the case up — PageSpeed and
+   * Lighthouse reports, Search Console, before/after. The website screenshot is
+   * always first on the page; these follow the results section, each with its
+   * own caption. Cases without them render exactly as before.
+   */
+  evidence?: CaseImage[];
   websitePoints: Localized[];
   pageSpeed?: { mobile: CaseImage; desktop: CaseImage; rows: { label: Localized; mobile: number; desktop: number }[] };
   search?: { image: CaseImage; period: Localized; rows: { label: Localized; before: string; after: string }[] };
