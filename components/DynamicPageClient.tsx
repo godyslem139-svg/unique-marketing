@@ -72,15 +72,21 @@ const portableTextComponents = {
               </thead>
             )}
             <tbody className="divide-y divide-neutral-800/70">
-              {rows.map((row: any, rIdx: number) => (
-                <tr key={rIdx} className="hover:bg-neutral-900/40 transition">
-                  {row.cells?.map((cell: string, cIdx: number) => (
-                    <td key={cIdx} className={`p-4 text-gray-300 leading-relaxed align-top ${cIdx === 0 ? 'font-bold text-white' : ''}`}>
-                      {cell}
-                    </td>
-                  ))}
-                </tr>
-              ))}
+              {rows.map((row: any, rIdx: number) => {
+                // A row whose cells are missing or not a list is skipped rather than
+                // crashing the render: one malformed row used to fail the whole build.
+                const cells = Array.isArray(row?.cells) ? row.cells : []
+                if (!cells.length) return null
+                return (
+                  <tr key={rIdx} className="hover:bg-neutral-900/40 transition">
+                    {cells.map((cell: string, cIdx: number) => (
+                      <td key={cIdx} className={`p-4 text-gray-300 leading-relaxed align-top ${cIdx === 0 ? 'font-bold text-white' : ''}`}>
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                )
+              })}
             </tbody>
           </table>
         </div>
@@ -331,7 +337,11 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       )}
                       <tbody className="divide-y divide-neutral-800/70">
                         {rows.map((row: any, rIdx: number) => {
-                          const cells = isEnglish ? (row.cellsEn || row.cellsAr || []) : (row.cellsAr || row.cellsEn || [])
+                          // Cells come from the CMS and have arrived malformed before;
+                          // anything that is not a list is treated as no row at all.
+                          const rawCells = isEnglish ? (row?.cellsEn ?? row?.cellsAr) : (row?.cellsAr ?? row?.cellsEn)
+                          const cells = Array.isArray(rawCells) ? rawCells : []
+                          if (!cells.length) return null
                           return (
                             <tr key={rIdx} className="hover:bg-neutral-900/40 transition">
                               {cells.map((cell: string, cIdx: number) => (
