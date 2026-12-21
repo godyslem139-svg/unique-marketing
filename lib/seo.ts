@@ -88,10 +88,16 @@ export function pageAlternates(
 /**
  * Appends the first brand suffix that keeps the title within `max` characters
  * (Google truncates longer titles). Falls back to the bare title.
+ * A title that already ends with the brand keeps it and gets nothing appended:
+ * Sanity titles are entered with "| Unique" already, which produced
+ * "… | Unique | Unique" on the newer posts.
  */
 export function fitTitle(title: string, suffixes: string[], max = 60): string {
+  const base = title.trim();
+  const tail = base.slice(-12).toLowerCase();
+  if (tail.includes('unique')) return base;
   for (const suffix of suffixes) {
-    if ([...(title + suffix)].length <= max) return title + suffix;
+    if ([...(base + suffix)].length <= max) return base + suffix;
   }
-  return title;
+  return base;
 }

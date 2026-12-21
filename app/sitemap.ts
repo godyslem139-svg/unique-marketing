@@ -10,84 +10,85 @@ const client = createClient({
   useCdn: true,
 });
 
-// Refresh every 10 minutes so new Sanity posts appear without a redeploy.
-export const revalidate = 600;
+// The sitemap used to be cached and refreshed on a timer, and in practice it fell
+// behind: on 21 Dec 2026 it listed 105 URLs while the site served over 200, with
+// 110 published blog URLs missing. Build it from Sanity on every request instead,
+// so a post or page enters the sitemap as soon as it is live. A sitemap request is
+// rare and costs one query.
+export const dynamic = 'force-dynamic';
 
-// Google ignores priority/changefreq, and a build-time lastmod on every URL
-// teaches it to distrust lastmod, so pages only carry lastmod when it is a
-// real edit date (blog posts from Sanity).
+type Entry = MetadataRoute.Sitemap[number];
+
+// Routes that exist in code rather than in Sanity.
+const STATIC_PATHS = ['', '/contact', '/portfolio', '/pricing', '/blog', '/about', '/media'];
+const SERVICE_PATHS = [
+  'services/seo', 'services/backlinks', 'services/wordpress-nextjs',
+  'services/e-commerce', 'services/android', 'services/content-writing',
+  'services/social-media',
+];
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const sitemapEntries: MetadataRoute.Sitemap = [];
+  const entries = new Map<string, Entry>();
 
-  const addLocalizedEntries = (path: string, hasEnglish = true, lastModified?: Date) => {
+  // Google ignores priority/changefreq, so entries only carry lastmod when it is a
+  // real edit date from the document that produced the page.
+  const add = (path: string, hasEnglish = true, lastModified?: Date) => {
     const ar = `${SITE_URL}${path}`;
     const en = `${SITE_URL}${path === '' ? '/en' : `/en${path}`}`;
-    const alternates = hasEnglish
-      ? { languages: { ar, en, 'x-default': ar } }
-      : undefined;
+    const alternates = hasEnglish ? { languages: { ar, en, 'x-default': ar } } : undefined;
 
-    sitemapEntries.push({ url: ar, ...(lastModified ? { lastModified } : {}), ...(alternates ? { alternates } : {}) });
-    if (hasEnglish) {
-      sitemapEntries.push({ url: en, ...(lastModified ? { lastModified } : {}), alternates });
-    }
+    const put = (url: string) => {
+      const next: Entry = {
+        url,
+        ...(lastModified ? { lastModified } : {}),
+        ...(alternates ? { alternates } : {}),
+      };
+      const current = entries.get(url);
+      // A real edit date wins over the same URL added earlier without one
+      if (!current || (!current.lastModified && next.lastModified)) entries.set(url, next);
+    };
+
+    put(ar);
+    if (hasEnglish) put(en);
   };
 
-  // 1. الصفحات الرئيسية الثابتة
-  ['', '/contact', '/portfolio', '/pricing', '/blog', '/about', '/media'].forEach((path) =>
-    addLocalizedEntries(path)
-  );
+  STATIC_PATHS.forEach((path) => add(path));
+  SERVICE_PATHS.forEach((path) => add(`/${path}`));
+  add('/case-studies');
+  CASE_STUDIES.forEach(({ slug }) => add(`/case-studies/${slug}`));
+  // Arabic-only pages with their own route and no Sanity document
+  ARABIC_ONLY_PAGES.forEach((slug) => add(`/${slug}`, false));
 
-  // 2. صفحات السيو الجغرافية
-  const geoSlugs = [
-    'SEOCompanySaudiArabia', 'seocompanyjeddah', 'SEOcompanyinRiyadh',
-    'SEOCompanyUAE', 'SEOCompanySharjah', 'SEOCompanyDubai',
-    'SEOCompanyKuwait', 'SEOCompanyEgypt', 'SEOCompanyAlexandria',
-    'SEOCompanyCairo', 'WebsiteDesignCompanySaudiArabia',
-    'WebsiteDesignCompanyRiyadh', 'WebsiteDesignCompanyJeddah',
-    'WebsiteDesignCompanyKuwait', 'WebsiteDesignCompanyUAE',
-    'WebsiteDesignCompanySharjah', 'WebsiteDesignCompanyDubai',
-    'WebsiteDesignCompanyEgypt', 'WebsiteDesignCompanyAlexandria',
-    'WebsiteDesignCompanyCairo',
-  ];
-
-  // Pages that exist only in Arabic (no /en version)
-
-  geoSlugs.forEach((slug) => addLocalizedEntries(`/${slug}`, !ARABIC_ONLY_PAGES.has(slug)));
-
-  // 3. صفحات الخدمات
-  [
-    'services/seo', 'services/backlinks', 'services/wordpress-nextjs',
-    'services/e-commerce', 'services/android', 'services/content-writing',
-    'services/social-media',
-  ].forEach((service) => addLocalizedEntries(`/${service}`));
-
-  // دراسات الحالة
-  addLocalizedEntries('/case-studies');
-  CASE_STUDIES.forEach(({ slug }) => addLocalizedEntries(`/case-studies/${slug}`));
-
-  // 4. المقالات من Sanity (flexiblePage بمسار blog/)
+  // Every Sanity page, blog posts and standalone pages alike, with the document's
+  // own updated timestamp as lastmod.
   try {
-    const posts = await client.fetch(`*[_type == "flexiblePage" && slug.current match "blog*"] {
-      "currentSlug": slug.current,
-      _updatedAt
-    }`);
+    const docs = await client.fetch<{ slug?: string; updatedAt?: string }[]>(
+      `*[_type == "flexiblePage" && defined(slug.current)]{"slug": slug.current, "updatedAt": _updatedAt}`
+    );
 
-    if (posts && Array.isArray(posts)) {
-      posts.forEach((post: { currentSlug?: string; _updatedAt: string }) => {
-        if (!post.currentSlug) return;
-        const rawSlug = post.currentSlug.startsWith('blog/')
-          ? post.currentSlug.replace('blog/', '')
-          : post.currentSlug;
-        if (!rawSlug) return;
+    for (const doc of docs ?? []) {
+      const slug = (doc.slug ?? '').trim().replace(/^\/+|\/+$/g, '');
+      if (!slug) continue;
+      const lastModified = doc.updatedAt ? new Date(doc.updatedAt) : undefined;
 
+      if (slug === 'blog' || slug.startsWith('blog/')) {
+        const rawSlug = slug.replace(/^blog\//, '');
+        if (!rawSlug) continue;
         // Sitemap URLs must be percent-encoded (Arabic slugs)
         const encodedSlug = publicBlogSlug(rawSlug).split('/').map(encodeURIComponent).join('/');
-        addLocalizedEntries(`/blog/${encodedSlug}`, true, post._updatedAt ? new Date(post._updatedAt) : undefined);
-      });
+        add(`/blog/${encodedSlug}`, true, lastModified);
+        continue;
+      }
+
+      // Service pages are code routes; the Sanity twin does not reflect the page
+      if (SERVICE_PATHS.includes(slug)) continue;
+
+      const encodedPath = slug.split('/').map(encodeURIComponent).join('/');
+      add(`/${encodedPath}`, !ARABIC_ONLY_PAGES.has(slug), lastModified);
     }
   } catch (error) {
-    console.error('Error fetching blog posts for sitemap:', error);
+    console.error('Error fetching Sanity pages for sitemap:', error);
   }
 
-  return sitemapEntries;
+  return [...entries.values()];
 }
