@@ -72,15 +72,21 @@ const portableTextComponents = {
               </thead>
             )}
             <tbody className="divide-y divide-neutral-800/70">
-              {rows.map((row: any, rIdx: number) => (
-                <tr key={rIdx} className="hover:bg-neutral-900/40 transition">
-                  {row.cells?.map((cell: string, cIdx: number) => (
-                    <td key={cIdx} className={`p-4 text-gray-300 leading-relaxed align-top ${cIdx === 0 ? 'font-bold text-white' : ''}`}>
-                      {cell}
-                    </td>
-                  ))}
-                </tr>
-              ))}
+              {rows.map((row: any, rIdx: number) => {
+                // A row whose cells are missing or not a list is skipped rather than
+                // crashing the render: one malformed row used to fail the whole build.
+                const cells = Array.isArray(row?.cells) ? row.cells : []
+                if (!cells.length) return null
+                return (
+                  <tr key={rIdx} className="hover:bg-neutral-900/40 transition">
+                    {cells.map((cell: string, cIdx: number) => (
+                      <td key={cIdx} className={`p-4 text-gray-300 leading-relaxed align-top ${cIdx === 0 ? 'font-bold text-white' : ''}`}>
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                )
+              })}
             </tbody>
           </table>
         </div>
@@ -331,7 +337,11 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       )}
                       <tbody className="divide-y divide-neutral-800/70">
                         {rows.map((row: any, rIdx: number) => {
-                          const cells = isEnglish ? (row.cellsEn || row.cellsAr || []) : (row.cellsAr || row.cellsEn || [])
+                          // Cells come from the CMS and have arrived malformed before;
+                          // anything that is not a list is treated as no row at all.
+                          const rawCells = isEnglish ? (row?.cellsEn ?? row?.cellsAr) : (row?.cellsAr ?? row?.cellsEn)
+                          const cells = Array.isArray(rawCells) ? rawCells : []
+                          if (!cells.length) return null
                           return (
                             <tr key={rIdx} className="hover:bg-neutral-900/40 transition">
                               {cells.map((cell: string, cIdx: number) => (
@@ -453,9 +463,9 @@ export default function DynamicPageClient({ page }: { page: any }) {
 
               return (
                 <section key={index} className="w-full py-8">
-                  <div className={`grid grid-cols-1 lg:grid-cols-2 gap-10 items-center ${layout === 'imageLeft' ? 'lg:grid-flow-dense' : ''}`}>
+                  <div className={`grid grid-cols-1 gap-10 items-center ${imageUrl ? 'lg:grid-cols-2' : ''} ${imageUrl && layout === 'imageLeft' ? 'lg:grid-flow-dense' : ''}`}>
                     
-                    <div className={`space-y-6 text-start ${layout === 'imageLeft' ? 'lg:col-start-2' : ''}`}>
+                    <div className={`space-y-6 text-start ${imageUrl ? (layout === 'imageLeft' ? 'lg:col-start-2' : '') : 'lg:max-w-3xl'}`}>
                       {title && (
                         <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug text-white text-start">
                           {title}
@@ -485,20 +495,16 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       )}
                     </div>
 
-                    <div className={`relative rounded-3xl overflow-hidden border border-blue-500/30 shadow-[0_0_30px_rgba(30,58,138,0.2)] group ${layout === 'imageLeft' ? 'lg:col-start-1' : ''}`}>
-                      {imageUrl ? (
+                    {imageUrl && (
+                      <div className={`relative rounded-3xl overflow-hidden border border-blue-500/30 shadow-[0_0_30px_rgba(30,58,138,0.2)] group ${layout === 'imageLeft' ? 'lg:col-start-1' : ''}`}>
                         <img 
                           {...sanityImgProps(imageUrl, { sizes: '(max-width: 1024px) 100vw, 50vw', priority: index === 0 })}
                           alt={title || "Split Section Image"} 
                           className="w-full h-auto object-cover group-hover:scale-105 transition duration-500"
                         />
-                      ) : (
-                        <div className="w-full h-64 bg-neutral-900 flex items-center justify-center text-gray-500 text-sm">
-                          [No Image Provided]
-                        </div>
-                      )}
-                      <div className="absolute inset-0 bg-blue-600/10 pointer-events-none" />
-                    </div>
+                        <div className="absolute inset-0 bg-blue-600/10 pointer-events-none" />
+                      </div>
+                    )}
 
                   </div>
                 </section>
