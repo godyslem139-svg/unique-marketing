@@ -71,7 +71,9 @@ export default async function EnBlogPostPage({ params }: Props) {
     page,
     `/en/blog/${rawSlug.replace(/^blog\//, '').split('/').map(encodeURIComponent).join('/')}`,
     'en',
-    page?.sections?.find((section: { _type?: string }) => section?._type === 'heroSection')?.bgImageUrl || null
+    page?.sections?.find((section: { _type?: string }) => section?._type === 'heroSection')?.bgImageEnUrl ||
+      page?.sections?.find((section: { _type?: string }) => section?._type === 'heroSection')?.bgImageUrl ||
+      null
   )
 
   return (

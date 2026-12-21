@@ -398,10 +398,10 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       />
                       <div className="absolute inset-0 bg-black/60" />
                     </div>
-                  ) : section.bgImageUrl ? (
+                  ) : (lang === 'en' ? section.bgImageEnUrl || section.bgImageUrl : section.bgImageUrl) ? (
                     <div className="absolute inset-0 w-full h-full z-0">
                       <img 
-                        {...sanityImgProps(section.bgImageUrl, { maxWidth: 1600, priority: index === 0 })}
+                        {...sanityImgProps(lang === 'en' ? section.bgImageEnUrl || section.bgImageUrl : section.bgImageUrl, { maxWidth: 1600, priority: index === 0 })}
                         alt="Hero Background" 
                         className="w-full h-full object-cover opacity-50 scale-105 transform transition-transform duration-1000"
                       />
