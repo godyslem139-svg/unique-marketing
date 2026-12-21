@@ -59,9 +59,13 @@ export const EXACT_TARGETS: Record<string, string> = {
   "/blog/نماذج-تصميم-مواقع": "/portfolio",
 };
 
+/** Old URLs that are not articles at all (an old WooCommerce product) and get a 410 instead of a redirect. */
+export const LEGACY_GONE_PATHS: string[] = [
+  '/blog/Chirurgical-AnAZoz-Lot-De-2pcs-Hypoallerg-nique-422062',
+];
+
 /** The remaining old post slugs under /blog/, which have no impressions and go to the blog index. */
 export const LEGACY_BLOG_SLUGS: string[] = [
-  "Chirurgical-AnAZoz-Lot-De-2pcs-Hypoallerg-nique-422062",
   "seo-خارج-الصفحة",
   "أتمتة-تحسين-محركات-البحث",
   "أدوات-السيو",
