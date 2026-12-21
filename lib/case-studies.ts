@@ -709,6 +709,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع رحال للعلاقات والسفر", en: "The home page of Rahal Al Arab" },
     },
     websitePoints: [{ ar: "محتوى عربي عن الوجهات", en: "Arabic destination content" }, { ar: "نماذج تواصل", en: "Contact forms" }, { ar: "تصميم متجاوب للموبايل", en: "Responsive mobile layout" }],
+    evidence: [
+      {
+        src: "/case-studies/rahal-ar/pagespeed-desktop.jpg",
+        width: 1096,
+        height: 824,
+        alt: { ar: "تقرير PageSpeed Insights لموقع رحال للعلاقات والسفر على الديسكتوب", en: "PageSpeed Insights report for Rahal Al Arab on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/rahal-ar/pagespeed-mobile.jpg",
+        width: 994,
+        height: 818,
+        alt: { ar: "تقرير PageSpeed Insights لموقع رحال للعلاقات والسفر على الموبايل", en: "PageSpeed Insights report for Rahal Al Arab on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
