@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const BLOG_INDEX_QUERY = defineQuery(`
-  *[_type == "flexiblePage" && slug.current match "blog*"]{
+  *[_type == "flexiblePage" && slug.current match "blog*"] | order(_createdAt desc){
     pageTitle,
     slug,
     sections[_type == "heroSection"][0]{
