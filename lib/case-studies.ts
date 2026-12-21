@@ -647,6 +647,15 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع لمسات للتصميم", en: "The home page of Lamsat Design" },
     },
     websitePoints: [{ ar: "خدمات التشطيب والعزل في صفحات واضحة", en: "Fit-out and insulation services laid out clearly" }, { ar: "نماذج لطلب الخدمة", en: "Request forms" }, { ar: "واجهة عربية موجهة للرياض", en: "Arabic interface aimed at Riyadh" }],
+    evidence: [
+      {
+        src: "/case-studies/lmsatt/pagespeed-mobile.jpg",
+        width: 1226,
+        height: 806,
+        alt: { ar: "تقرير PageSpeed Insights لموقع لمسات للتصميم على الموبايل", en: "PageSpeed Insights report for Lamsat Design on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
