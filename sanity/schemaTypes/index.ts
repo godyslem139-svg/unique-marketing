@@ -189,6 +189,13 @@ export const flexiblePage: SchemaTypeDefinition = {
             createMultiLangField('title', 'العنوان الرئيسي'),
             createMultiLangField('subtitle', 'الوصف أو العنوان الفرعي', true),
             { name: 'bgImage', title: 'صورة الخلفية', type: 'image', options: { hotspot: true } },
+            {
+              name: 'bgImageEn',
+              title: 'صورة الخلفية — النسخة الإنجليزية (اختياري)',
+              description: 'تظهر في /en فقط. لو فاضية، الإنجليزية بتستخدم صورة الخلفية العربية.',
+              type: 'image',
+              options: { hotspot: true },
+            },
             { name: 'bgVideoUrl', title: 'رابط فيديو خارجي للخلفية', type: 'url' },
             { name: 'bgVideoFile', title: 'أو رفع فيديو للخلفية من الجهاز', type: 'file', options: { accept: 'video/*' } },
             ...createCtaFields()

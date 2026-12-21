@@ -9,6 +9,7 @@ export const PAGE_QUERY = defineQuery(`
       _type == "heroSection" => {
         ...,
         "bgImageUrl": bgImage.asset->url,
+        "bgImageEnUrl": bgImageEn.asset->url,
         "bgVideoFileUrl": bgVideoFile.asset->url
       },
       _type == "splitSection" => {

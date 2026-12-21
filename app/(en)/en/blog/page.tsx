@@ -22,6 +22,7 @@ const BLOG_INDEX_QUERY = defineQuery(`
     slug,
     sections[_type == "heroSection"][0]{
       "bgImageUrl": bgImage.asset->url,
+      "bgImageEnUrl": bgImageEn.asset->url,
       "bgVideoFileUrl": bgVideoFile.asset->url,
       bgVideoUrl
     }
@@ -48,7 +49,8 @@ export default async function EnBlogIndexPage() {
               if (!rawSlug) return null
 
               const heroSection = post.sections
-              const heroImg = heroSection?.bgImageUrl
+              // The English cover when the document has one; the shared artwork otherwise
+              const heroImg = heroSection?.bgImageEnUrl || heroSection?.bgImageUrl
               const heroVideoFile = heroSection?.bgVideoFileUrl
 
               return (
