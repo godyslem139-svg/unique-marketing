@@ -139,7 +139,7 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
         description: study.metaDescription[lang],
         inLanguage: lang,
         datePublished: study.datePublished,
-        image: `${SITE_URL}${study.websiteImage.src}`,
+        image: [study.websiteImage, ...(study.evidence ?? [])].map((img) => `${SITE_URL}${img.src}`),
         mainEntityOfPage: url,
         author: { "@id": `${SITE_URL}/#organization` },
         publisher: { "@id": `${SITE_URL}/#organization` },
