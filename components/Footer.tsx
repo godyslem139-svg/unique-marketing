@@ -168,7 +168,7 @@ export default function Footer() {
               lang={languageLink.lang}
               className="px-4 py-2 rounded-xl border border-white/10 hover:border-blue-500 text-gray-300 hover:text-white transition"
             >
-              {locale === "ar" ? "English version" : "النسخة العربية"}
+              {locale === "ar" ? "English version" : "Arabic version"}
             </Link>
           )}
         </div>

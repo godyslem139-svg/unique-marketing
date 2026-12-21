@@ -134,7 +134,7 @@ export default function HomePricing() {
                 </div>
 
                 <a
-                  href="https://wa.me/201273327311"
+                  href="https://wa.me/201270506511"
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Order Package via WhatsApp"

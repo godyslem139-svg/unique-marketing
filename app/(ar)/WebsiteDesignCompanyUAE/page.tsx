@@ -360,7 +360,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
     summary:
       "للباحثين عن القمة المطلقة في الأداء والأمان وتصدر محركات البحث في الإمارات؛ نبرمج مواقع ومنصات مخصصة بالكامل باستخدام تقنية Next.js 16 و TypeScript و Tailwind CSS مع لوحة تحكم Sanity CMS السحابية. تفتح هذه المواقع في أقل من نصف ثانية وتتفوق برمجياً على أي موقع تقليدي في السوق.",
     whyBusinessesChooseIt:
-      "توفر سرعة 99/100 مضمونة على Google PageSpeed، وحماية مطلقة ضد الاختراق، ودعماً احترافياً لتعدد اللغات يصل إلى 7 لغات عالمية عبر next-intl مع تحديث فوري للمحتوى والمقالات.",
+      "تستهدف سرعة 99/100 على Google PageSpeed، وحماية قوية ضد الاختراق، ودعماً احترافياً لتعدد اللغات يصل إلى 7 لغات عالمية عبر next-intl مع تحديث فوري للمحتوى والمقالات.",
     keyDeliverables: [
       "بنية برمجية حديثة بمعيار Server-Side Rendering (SSR) لضمان أرشفة فورية في جوجل الإمارات",
       "لوحة تحكم Sanity CMS مرنة وسريعة لإدارة الخدمات، المشاريع، والمدونة مع ظهور التعديلات في نفس اللحظة",
@@ -865,7 +865,7 @@ const PRICING_PACKAGES_AED: PricingPackageAED[] = [
       "تحديث فوري للمقالات والمنتجات (Instant Revalidation) وربط ذكي مع واتساب المبيعات",
     ],
     seoAndSpeedIncluded: [
-      "سرعة مضمونة 98 - 100 / 100 على Google PageSpeed واجتياز Core Web Vitals بالكامل",
+      "سرعة مقاسة عند التسليم: 98 - 100 / 100 على Google PageSpeed مع اجتياز Core Web Vitals",
       "بنية سيو تقني متقدمة: Dynamic Canonicals + Schema.org JSON-LD + فحص Screaming Frog شامل",
       "تهيئة المحتوى والترويسات (H1-H3) لتصدر الكلمات المفتاحية التنافسية في الإمارات",
     ],
@@ -1359,7 +1359,7 @@ export default function UaeWebDesignPage() {
                 <div className="mt-6">
                   <div className="flex items-center justify-between">
                     <p className="text-xs font-bold text-slate-300">
-                      معايير الأداء والسيو المضمونة في مشاريعنا:
+                      معايير الأداء والسيو التي نقيسها في مشاريعنا:
                     </p>
                     <span className="rounded-full bg-emerald-500/15 px-3 py-0.5 text-[11px] font-bold text-emerald-400 border border-emerald-500/30">
                       Core Web Vitals: 99%

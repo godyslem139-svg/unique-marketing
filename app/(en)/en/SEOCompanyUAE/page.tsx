@@ -1307,7 +1307,7 @@ export default function UaeSeoEnglishPage() {
                 <div className="mt-4 rounded-2xl border border-cyan-500/30 bg-[#07111e] p-4">
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
                     <span className="font-bold text-emerald-400">
-                      Illustrative Example
+                      Illustrative example (sample numbers)
                     </span>
                     <span className="rounded bg-cyan-500/15 px-2 py-0.5 text-[10px] font-bold text-cyan-300">
                       Rich Schema Active
@@ -1319,7 +1319,7 @@ export default function UaeSeoEnglishPage() {
                   <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
                     <span>★★★★★</span>
                     <span className="text-[11px] text-slate-300">
-                      4.9 Rating (520+ Verified Reviews) • AED Pricing • Tabby Ready
+                      4.9 rating (sample numbers, not real reviews) • AED Pricing • Tabby Ready
                     </span>
                   </div>
                 </div>

@@ -3,7 +3,7 @@ import "@/app/globals.css";
 import LayoutWrapper from "@/components/LayoutWrapper";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import WebMcpProvider from "@/components/WebMcpProvider";
-import { GoogleTagManager } from "@next/third-parties/google";
+import Script from "next/script";
 import { SITE_URL } from "@/lib/seo";
 
 // Shared <html> document used by both root layouts:
@@ -135,10 +135,18 @@ export default function RootDocument({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(globalSchema) }}
         />
       </head>
-      <GoogleTagManager gtmId={GTM_ID} />
       <body
         className={`bg-[#000000] text-white selection:bg-blue-600 selection:text-white ${cairo.className} antialiased overflow-x-hidden`}
       >
+        {/* GTM is deferred to the browser's idle time: it is analytics, not page
+            content, and loading it eagerly was costing mobile interaction time. */}
+        <Script
+          id="gtm-loader"
+          strategy="lazyOnload"
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`,
+          }}
+        />
         {/* GTM fallback for visitors with JavaScript disabled */}
         <noscript>
           <iframe

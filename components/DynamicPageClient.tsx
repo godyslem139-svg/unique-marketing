@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import { stripPastedScripts } from '@/lib/page-payload'
 import { PortableText } from '@portabletext/react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
@@ -95,7 +96,7 @@ function sanitizeEmbeddedHtml(html: string, eagerFirstImage = false): string {
   const bodyMatch = html.match(/<body[^>]*>([\s\S]*?)<\/body>/i)
   const out = bodyMatch ? bodyMatch[1] : html
 
-  return optimizeImagesInHtml(out, { eagerFirst: eagerFirstImage })
+  return stripPastedScripts(optimizeImagesInHtml(out, { eagerFirst: eagerFirstImage }))
     .replace(/<!DOCTYPE[^>]*>/gi, '')
     .replace(/<head[^>]*>[\s\S]*?<\/head>/gi, '')
     .replace(/<\/?(html|head|body)[^>]*>/gi, '')

@@ -1340,7 +1340,7 @@ export default function SaudiSeoPage() {
                 <div className="mt-4 rounded-2xl border border-emerald-500/30 bg-[#07111e] p-4">
                   <div className="flex items-center justify-between text-[11px] text-slate-400">
                     <span className="font-bold text-emerald-400">
-                      مثال توضيحي لنتيجة بحث في جوجل السعودية
+                      مثال توضيحي لشكل نتيجة البحث في جوجل السعودية (أرقام افتراضية)
                     </span>
                     <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
                       Rich Snippet مفعل
@@ -1352,7 +1352,7 @@ export default function SaudiSeoPage() {
                   <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
                     <span>★★★★★</span>
                     <span className="text-[11px] text-slate-300">
-                      تقييم 4.9 (480+ مراجعة موثقة) • متوفر بالريال السعودي SAR
+                      تقييم 4.9 (أرقام افتراضية للتوضيح، وليست تقييمات حقيقية) • متوفر بالريال السعودي SAR
                     </span>
                   </div>
                 </div>

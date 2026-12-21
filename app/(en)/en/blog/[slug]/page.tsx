@@ -1,10 +1,11 @@
 import DynamicPageClient from '@/components/DynamicPageClient'
+import { forLanguage } from '@/lib/page-payload'
 import PostDates from '@/components/PostDates'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { fitTitle, pageAlternates } from '@/lib/seo'
-import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd } from '@/lib/blog'
+import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd, stripEmbeddedArticleSchema } from '@/lib/blog'
 import { metadataOverride } from '@/lib/metadata-overrides'
 import { blogStaticParams } from '@/lib/static-params'
 
@@ -59,7 +60,8 @@ export default async function EnBlogPostPage({ params }: Props) {
   const aliasTarget = aliasRedirectSlug(rawSlug)
   if (aliasTarget) permanentRedirect(`/en/blog/${aliasTarget}`)
 
-  const page = await fetchBlogPost(rawSlug)
+  // A pasted Article JSON-LD in the body would compete with the one emitted below
+  const page = stripEmbeddedArticleSchema(await fetchBlogPost(rawSlug))
 
   if (!page) {
     notFound()
@@ -69,7 +71,7 @@ export default async function EnBlogPostPage({ params }: Props) {
     page,
     `/en/blog/${rawSlug.replace(/^blog\//, '').split('/').map(encodeURIComponent).join('/')}`,
     'en',
-    null
+    page?.sections?.find((section: { _type?: string }) => section?._type === 'heroSection')?.bgImageUrl || null
   )
 
   return (
@@ -83,7 +85,7 @@ export default async function EnBlogPostPage({ params }: Props) {
       <div className="max-w-[1050px] mx-auto px-4 md:px-8 py-12">
         <main className="w-full">
           <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="en" />
-          <DynamicPageClient page={page} />
+          <DynamicPageClient page={forLanguage(page, 'en')} />
         </main>
       </div>
 

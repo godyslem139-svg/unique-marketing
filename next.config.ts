@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { legacyRedirects } from "./lib/legacy-redirects";
 
 const nextConfig: NextConfig = {
   images: {
@@ -7,10 +8,18 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
   },
   async headers() {
+    // Preview and development deployments serve the same content as production on a
+    // *.vercel.app host. Keep them out of the index; production is unaffected because
+    // VERCEL_ENV is only "preview"/"development" there.
+    const nonProductionDeployment =
+      process.env.VERCEL_ENV === "preview" || process.env.VERCEL_ENV === "development";
     return [
       {
         source: "/:path*",
         headers: [
+          ...(nonProductionDeployment
+            ? [{ key: "X-Robots-Tag", value: "noindex, nofollow" }]
+            : []),
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -55,25 +64,28 @@ const nextConfig: NextConfig = {
       { source: "/services/mobile-apps", destination: "/services/android", permanent: true },
       { source: "/en/services/mobile-apps", destination: "/en/services/android", permanent: true },
       {
-        source: '/blog/أفضل-شركة-سيو',
+        source: encodeURI('/blog/أفضل-شركة-سيو'),
         destination: '/SEOCompanyEgypt',
         permanent: true,
       },
       {
-        source: '/blog/أفضل-شركة-سيو-بالسعودية',
+        source: encodeURI('/blog/أفضل-شركة-سيو-بالسعودية'),
         destination: '/SEOCompanySaudiArabia',
         permanent: true,
       },
       {
-        source: '/blog/افضل-شركة-سيو',
+        source: encodeURI('/blog/افضل-شركة-سيو'),
         destination: '/',
         permanent: true,
       },
       {
-        source: '/blog/افضل-شركة-سيو-فى-الامارات',
+        source: encodeURI('/blog/افضل-شركة-سيو-فى-الامارات'),
         destination: '/SEOCompanyUAE',
         permanent: true,
       },
+      // Old WordPress URLs still crawled by Google (Search Console 404 export).
+      // Explicit list, so it can never catch a live page.
+      ...legacyRedirects(),
     ];
   },
 };
