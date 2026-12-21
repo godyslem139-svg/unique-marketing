@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { legacyRedirects } from "./lib/legacy-redirects";
 
 const nextConfig: NextConfig = {
   images: {
@@ -63,25 +64,28 @@ const nextConfig: NextConfig = {
       { source: "/services/mobile-apps", destination: "/services/android", permanent: true },
       { source: "/en/services/mobile-apps", destination: "/en/services/android", permanent: true },
       {
-        source: '/blog/أفضل-شركة-سيو',
+        source: encodeURI('/blog/أفضل-شركة-سيو'),
         destination: '/SEOCompanyEgypt',
         permanent: true,
       },
       {
-        source: '/blog/أفضل-شركة-سيو-بالسعودية',
+        source: encodeURI('/blog/أفضل-شركة-سيو-بالسعودية'),
         destination: '/SEOCompanySaudiArabia',
         permanent: true,
       },
       {
-        source: '/blog/افضل-شركة-سيو',
+        source: encodeURI('/blog/افضل-شركة-سيو'),
         destination: '/',
         permanent: true,
       },
       {
-        source: '/blog/افضل-شركة-سيو-فى-الامارات',
+        source: encodeURI('/blog/افضل-شركة-سيو-فى-الامارات'),
         destination: '/SEOCompanyUAE',
         permanent: true,
       },
+      // Old WordPress URLs still crawled by Google (Search Console 404 export).
+      // Explicit list, so it can never catch a live page.
+      ...legacyRedirects(),
     ];
   },
 };
