@@ -785,6 +785,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع تاكسي 24 الكويت", en: "The home page of Taxi 24 Kuwait" },
     },
     websitePoints: [{ ar: "أرقام هاتف للطلب الفوري", en: "Phone numbers for immediate booking" }, { ar: "واتساب للتواصل", en: "WhatsApp contact" }, { ar: "واجهة عربية", en: "Arabic interface" }],
+    evidence: [
+      {
+        src: "/case-studies/taxi24-kuwait/pagespeed-desktop.jpg",
+        width: 975,
+        height: 824,
+        alt: { ar: "تقرير PageSpeed Insights لموقع تكسي 24 الكويت على الديسكتوب", en: "PageSpeed Insights report for Taxi 24 Kuwait on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/taxi24-kuwait/pagespeed-mobile.jpg",
+        width: 913,
+        height: 822,
+        alt: { ar: "تقرير PageSpeed Insights لموقع تكسي 24 الكويت على الموبايل", en: "PageSpeed Insights report for Taxi 24 Kuwait on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
