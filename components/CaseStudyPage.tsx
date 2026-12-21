@@ -20,6 +20,9 @@ const TEXT = {
     metric: "المقياس",
     mobile: "الجوال",
     desktop: "الكمبيوتر",
+    evidence: "ما يثبت النتيجة",
+    evidenceText: "لقطات من الأدوات التي نقيس بها العمل: تقارير Google PageSpeed و Lighthouse وSearch Console. اضغط على أي صورة لعرضها بالحجم الكامل.",
+    evidenceHint: "اضغط على الصورة لعرضها بالحجم الكامل",
     search: "النتائج في بحث جوجل",
     before: "قبل",
     after: "بعد",
@@ -54,6 +57,9 @@ const TEXT = {
     metric: "Metric",
     mobile: "Mobile",
     desktop: "Desktop",
+    evidence: "What backs the result up",
+    evidenceText: "Screenshots from the tools we measure the work with: Google PageSpeed, Lighthouse and Search Console reports. Tap any image to open it full size.",
+    evidenceHint: "Tap the image to open it full size",
     search: "Results in Google Search",
     before: "Before",
     after: "After",
@@ -79,7 +85,17 @@ const TEXT = {
 const H2 = "text-2xl font-black leading-tight text-white sm:text-4xl";
 const WRAP = "mx-auto max-w-6xl px-4 sm:px-6 lg:px-8";
 
-function Shot({ image, lang, sizes }: { image: CaseImage; lang: Lang; sizes: string }) {
+function Shot({
+  image,
+  lang,
+  sizes,
+  frame = "rounded-2xl border border-neutral-700 bg-white",
+}: {
+  image: CaseImage;
+  lang: Lang;
+  sizes: string;
+  frame?: string;
+}) {
   return (
     <a href={image.src} target="_blank" rel="noopener" className="block">
       <Image
@@ -88,7 +104,7 @@ function Shot({ image, lang, sizes }: { image: CaseImage; lang: Lang; sizes: str
         height={image.height}
         alt={image.alt[lang]}
         sizes={sizes}
-        className="h-auto w-full rounded-2xl border border-neutral-700 bg-white"
+        className={`h-auto w-full ${frame}`}
       />
     </a>
   );
@@ -384,6 +400,31 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
 </>)}
         </div>
       </section>
+
+      {study.evidence && study.evidence.length > 0 && (
+        <section className="border-b border-neutral-900 py-16 lg:py-20">
+          <div className={WRAP}>
+            <h2 className={H2}>{t.evidence}</h2>
+            <p className="mt-3 max-w-2xl leading-relaxed text-neutral-300">{t.evidenceText}</p>
+            <div className="mt-10 space-y-12">
+              {study.evidence.map((img) => (
+                <figure key={img.src} className="-mx-4 sm:mx-0">
+                  <Shot
+                    image={img}
+                    lang={lang}
+                    sizes="(min-width: 1152px) 1080px, 100vw"
+                    frame="border border-neutral-700 bg-white sm:rounded-2xl"
+                  />
+                  <figcaption className="mt-3 px-4 text-sm leading-relaxed text-neutral-400 sm:px-0">
+                    {img.caption?.[lang] ?? img.alt[lang]}
+                    <span className="mt-1 block text-xs text-neutral-500 sm:hidden">{t.evidenceHint}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="border-b border-neutral-900 bg-[#03050A] py-16 lg:py-20">
         <div className={WRAP}>

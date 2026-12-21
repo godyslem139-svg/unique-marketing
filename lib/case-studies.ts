@@ -39,6 +39,13 @@ export interface CaseStudy {
   challenge?: Localized[];
   steps?: { title: Localized; text: Localized }[];
   websiteImage: CaseImage;
+  /**
+   * Optional, ordered. More screenshots that back the case up — PageSpeed and
+   * Lighthouse reports, Search Console, before/after. The website screenshot is
+   * always first on the page; these follow the results section, each with its
+   * own caption. Cases without them render exactly as before.
+   */
+  evidence?: CaseImage[];
   websitePoints: Localized[];
   pageSpeed?: { mobile: CaseImage; desktop: CaseImage; rows: { label: Localized; mobile: number; desktop: number }[] };
   search?: { image: CaseImage; period: Localized; rows: { label: Localized; before: string; after: string }[] };
@@ -324,6 +331,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع شركة أحمد مصر للسياحة", en: "The home page of AHMT Egypt Travel" },
     },
     websitePoints: [{ ar: "واجهة عربية للزائر المحلي", en: "Arabic interface for local visitors" }, { ar: "واتساب وأرقام هاتف مباشرة", en: "WhatsApp and phone links" }, { ar: "عرض البرامج في أقسام واضحة", en: "Programmes grouped in clear sections" }],
+    evidence: [
+      {
+        src: "/case-studies/ahmt-egypt-travel/pagespeed-desktop.jpg",
+        width: 1231,
+        height: 820,
+        alt: { ar: "تقرير PageSpeed Insights لموقع شركة أحمد مصر للسياحة على الديسكتوب", en: "PageSpeed Insights report for AHMT Egypt Travel on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/ahmt-egypt-travel/pagespeed-mobile.jpg",
+        width: 1104,
+        height: 813,
+        alt: { ar: "تقرير PageSpeed Insights لموقع شركة أحمد مصر للسياحة على الموبايل", en: "PageSpeed Insights report for AHMT Egypt Travel on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -390,6 +413,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع مؤسسة المملكة", en: "The home page of Al Mamlaka" },
     },
     websitePoints: [{ ar: "نموذج تواصل لطلب الخدمة", en: "Contact form for service requests" }, { ar: "أرقام هاتف وواتساب مباشرة", en: "Phone and WhatsApp links" }, { ar: "واجهة عربية", en: "Arabic interface" }],
+    evidence: [
+      {
+        src: "/case-studies/elmamlaka/pagespeed-desktop.jpg",
+        width: 1096,
+        height: 814,
+        alt: { ar: "تقرير PageSpeed Insights لموقع مؤسسة المملكة على الديسكتوب", en: "PageSpeed Insights report for Al Mamlaka on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/elmamlaka/pagespeed-mobile.jpg",
+        width: 1071,
+        height: 788,
+        alt: { ar: "تقرير PageSpeed Insights لموقع مؤسسة المملكة على الموبايل", en: "PageSpeed Insights report for Al Mamlaka on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -434,6 +473,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع جولدن شيلد السعودية", en: "The home page of Gold Shield Saudi Arabia" },
     },
     websitePoints: [{ ar: "خدمات مكافحة الحشرات والتنظيف في صفحات منفصلة", en: "Pest control and cleaning on separate pages" }, { ar: "واتساب وأرقام هاتف مباشرة", en: "WhatsApp and phone links" }, { ar: "واجهة عربية موجهة للرياض", en: "Arabic interface aimed at Riyadh" }],
+    evidence: [
+      {
+        src: "/case-studies/goldshield-sa/pagespeed-desktop.jpg",
+        width: 1153,
+        height: 808,
+        alt: { ar: "تقرير PageSpeed Insights لموقع جولدن شيلد السعودية على الديسكتوب", en: "PageSpeed Insights report for Gold Shield Saudi Arabia on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/goldshield-sa/pagespeed-mobile.jpg",
+        width: 1125,
+        height: 806,
+        alt: { ar: "تقرير PageSpeed Insights لموقع جولدن شيلد السعودية على الموبايل", en: "PageSpeed Insights report for Gold Shield Saudi Arabia on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -456,6 +511,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع حفلوري للمقاولات والخدمات", en: "The home page of Haflorry Contracting" },
     },
     websitePoints: [{ ar: "أرقام هاتف متعددة لكل قسم", en: "Several phone numbers per department" }, { ar: "واجهة عربية", en: "Arabic interface" }, { ar: "تصميم متجاوب للموبايل", en: "Responsive mobile layout" }],
+    evidence: [
+      {
+        src: "/case-studies/haflorry/pagespeed-desktop.jpg",
+        width: 1065,
+        height: 811,
+        alt: { ar: "تقرير PageSpeed Insights لموقع حفلوري للمقاولات والخدمات على الديسكتوب", en: "PageSpeed Insights report for Haflorry Contracting on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/haflorry/pagespeed-mobile.jpg",
+        width: 1073,
+        height: 818,
+        alt: { ar: "تقرير PageSpeed Insights لموقع حفلوري للمقاولات والخدمات على الموبايل", en: "PageSpeed Insights report for Haflorry Contracting on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -478,6 +549,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع موقع هالة سليم", en: "The home page of Dr. Hala Salem" },
     },
     websitePoints: [{ ar: "تعريف بالتخصص والخدمات الطبية", en: "The specialty and medical services set out" }, { ar: "واتساب وأرقام للتواصل", en: "WhatsApp and phone links" }, { ar: "واجهة عربية واضحة", en: "Clear Arabic interface" }],
+    evidence: [
+      {
+        src: "/case-studies/hala-salem/pagespeed-desktop.jpg",
+        width: 974,
+        height: 817,
+        alt: { ar: "تقرير PageSpeed Insights لموقع موقع هالة سليم على الديسكتوب", en: "PageSpeed Insights report for Dr. Hala Salem on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/hala-salem/pagespeed-mobile.jpg",
+        width: 1033,
+        height: 823,
+        alt: { ar: "تقرير PageSpeed Insights لموقع موقع هالة سليم على الموبايل", en: "PageSpeed Insights report for Dr. Hala Salem on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -500,6 +587,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع مؤسسة السبيعي للإنشاءات", en: "The home page of Al Subaie Contracting" },
     },
     websitePoints: [{ ar: "عرض أنواع الأعمال والخدمات", en: "The types of work and services laid out" }, { ar: "واتساب ونموذج تواصل", en: "WhatsApp and a contact form" }, { ar: "أرقام هاتف مباشرة", en: "Direct phone numbers" }],
+    evidence: [
+      {
+        src: "/case-studies/elsubaie/pagespeed-desktop.jpg",
+        width: 1161,
+        height: 815,
+        alt: { ar: "تقرير PageSpeed Insights لموقع مؤسسة السبيعي للإنشاءات على الديسكتوب", en: "PageSpeed Insights report for Al Subaie Contracting on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/elsubaie/pagespeed-mobile.jpg",
+        width: 1022,
+        height: 819,
+        alt: { ar: "تقرير PageSpeed Insights لموقع مؤسسة السبيعي للإنشاءات على الموبايل", en: "PageSpeed Insights report for Al Subaie Contracting on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -544,6 +647,15 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع لمسات للتصميم", en: "The home page of Lamsat Design" },
     },
     websitePoints: [{ ar: "خدمات التشطيب والعزل في صفحات واضحة", en: "Fit-out and insulation services laid out clearly" }, { ar: "نماذج لطلب الخدمة", en: "Request forms" }, { ar: "واجهة عربية موجهة للرياض", en: "Arabic interface aimed at Riyadh" }],
+    evidence: [
+      {
+        src: "/case-studies/lmsatt/pagespeed-mobile.jpg",
+        width: 1226,
+        height: 806,
+        alt: { ar: "تقرير PageSpeed Insights لموقع لمسات للتصميم على الموبايل", en: "PageSpeed Insights report for Lamsat Design on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -566,6 +678,15 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع منصة قرآني للتعليم", en: "The home page of Quraany" },
     },
     websitePoints: [{ ar: "واجهة إنجليزية للمنصة", en: "English platform interface" }, { ar: "واتساب ونموذج تواصل", en: "WhatsApp and a contact form" }, { ar: "صفحات مسارات تعليمية", en: "Learning-track pages" }],
+    evidence: [
+      {
+        src: "/case-studies/quraany/pagespeed-mobile.jpg",
+        width: 1113,
+        height: 811,
+        alt: { ar: "تقرير PageSpeed Insights لموقع منصة قرآني للتعليم على الموبايل", en: "PageSpeed Insights report for Quraany on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -588,6 +709,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع رحال للعلاقات والسفر", en: "The home page of Rahal Al Arab" },
     },
     websitePoints: [{ ar: "محتوى عربي عن الوجهات", en: "Arabic destination content" }, { ar: "نماذج تواصل", en: "Contact forms" }, { ar: "تصميم متجاوب للموبايل", en: "Responsive mobile layout" }],
+    evidence: [
+      {
+        src: "/case-studies/rahal-ar/pagespeed-desktop.jpg",
+        width: 1096,
+        height: 824,
+        alt: { ar: "تقرير PageSpeed Insights لموقع رحال للعلاقات والسفر على الديسكتوب", en: "PageSpeed Insights report for Rahal Al Arab on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/rahal-ar/pagespeed-mobile.jpg",
+        width: 994,
+        height: 818,
+        alt: { ar: "تقرير PageSpeed Insights لموقع رحال للعلاقات والسفر على الموبايل", en: "PageSpeed Insights report for Rahal Al Arab on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -610,6 +747,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع بوابة الرياض", en: "The home page of Riyadh Gateway" },
     },
     websitePoints: [{ ar: "أقسام خدمات منفصلة", en: "Separate service categories" }, { ar: "واتساب ونموذج تواصل", en: "WhatsApp and a contact form" }, { ar: "واجهة عربية موجهة للرياض", en: "Arabic interface aimed at Riyadh" }],
+    evidence: [
+      {
+        src: "/case-studies/riyadh-gateway/pagespeed-desktop.jpg",
+        width: 1014,
+        height: 829,
+        alt: { ar: "تقرير PageSpeed Insights لموقع بوابة الرياض على الديسكتوب", en: "PageSpeed Insights report for Riyadh Gateway on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/riyadh-gateway/pagespeed-mobile.jpg",
+        width: 1162,
+        height: 831,
+        alt: { ar: "تقرير PageSpeed Insights لموقع بوابة الرياض على الموبايل", en: "PageSpeed Insights report for Riyadh Gateway on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -632,6 +785,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع تاكسي 24 الكويت", en: "The home page of Taxi 24 Kuwait" },
     },
     websitePoints: [{ ar: "أرقام هاتف للطلب الفوري", en: "Phone numbers for immediate booking" }, { ar: "واتساب للتواصل", en: "WhatsApp contact" }, { ar: "واجهة عربية", en: "Arabic interface" }],
+    evidence: [
+      {
+        src: "/case-studies/taxi24-kuwait/pagespeed-desktop.jpg",
+        width: 975,
+        height: 824,
+        alt: { ar: "تقرير PageSpeed Insights لموقع تكسي 24 الكويت على الديسكتوب", en: "PageSpeed Insights report for Taxi 24 Kuwait on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/taxi24-kuwait/pagespeed-mobile.jpg",
+        width: 913,
+        height: 822,
+        alt: { ar: "تقرير PageSpeed Insights لموقع تكسي 24 الكويت على الموبايل", en: "PageSpeed Insights report for Taxi 24 Kuwait on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -654,6 +823,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع ذا لايت هاوس (الغوص والسياحة)", en: "The home page of The Light House Diving" },
     },
     websitePoints: [{ ar: "واجهة إنجليزية موجهة للزائر الأجنبي", en: "English interface for international visitors" }, { ar: "رحلات ودورات غوص في صفحات منفصلة", en: "Dive trips and courses on separate pages" }, { ar: "واتساب للتواصل", en: "WhatsApp contact" }],
+    evidence: [
+      {
+        src: "/case-studies/lighthouse-diving/pagespeed-desktop.jpg",
+        width: 974,
+        height: 823,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ذا لايت هاوس للغوص على الديسكتوب", en: "PageSpeed Insights report for The Light House diving on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/lighthouse-diving/pagespeed-mobile.jpg",
+        width: 978,
+        height: 818,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ذا لايت هاوس للغوص على الموبايل", en: "PageSpeed Insights report for The Light House diving on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
@@ -698,6 +883,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع ترافل فريند", en: "The home page of Travel Friend" },
     },
     websitePoints: [{ ar: "واجهة منصة للرحلات", en: "A platform interface for trips" }, { ar: "أرقام هاتف وواتساب", en: "Phone numbers and WhatsApp" }, { ar: "تصميم متجاوب", en: "Responsive layout" }],
+    evidence: [
+      {
+        src: "/case-studies/travel-friend/pagespeed-desktop.jpg",
+        width: 1095,
+        height: 831,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ترافل فريند على الديسكتوب", en: "PageSpeed Insights report for Travel Friend on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/travel-friend/pagespeed-mobile.jpg",
+        width: 1098,
+        height: 888,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ترافل فريند على الموبايل", en: "PageSpeed Insights report for Travel Friend on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
