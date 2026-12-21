@@ -678,6 +678,15 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع منصة قرآني للتعليم", en: "The home page of Quraany" },
     },
     websitePoints: [{ ar: "واجهة إنجليزية للمنصة", en: "English platform interface" }, { ar: "واتساب ونموذج تواصل", en: "WhatsApp and a contact form" }, { ar: "صفحات مسارات تعليمية", en: "Learning-track pages" }],
+    evidence: [
+      {
+        src: "/case-studies/quraany/pagespeed-mobile.jpg",
+        width: 1113,
+        height: 811,
+        alt: { ar: "تقرير PageSpeed Insights لموقع منصة قرآني للتعليم على الموبايل", en: "PageSpeed Insights report for Quraany on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
