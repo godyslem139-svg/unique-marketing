@@ -453,9 +453,9 @@ export default function DynamicPageClient({ page }: { page: any }) {
 
               return (
                 <section key={index} className="w-full py-8">
-                  <div className={`grid grid-cols-1 lg:grid-cols-2 gap-10 items-center ${layout === 'imageLeft' ? 'lg:grid-flow-dense' : ''}`}>
+                  <div className={`grid grid-cols-1 gap-10 items-center ${imageUrl ? 'lg:grid-cols-2' : ''} ${imageUrl && layout === 'imageLeft' ? 'lg:grid-flow-dense' : ''}`}>
                     
-                    <div className={`space-y-6 text-start ${layout === 'imageLeft' ? 'lg:col-start-2' : ''}`}>
+                    <div className={`space-y-6 text-start ${imageUrl ? (layout === 'imageLeft' ? 'lg:col-start-2' : '') : 'lg:max-w-3xl'}`}>
                       {title && (
                         <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug text-white text-start">
                           {title}
@@ -485,20 +485,16 @@ export default function DynamicPageClient({ page }: { page: any }) {
                       )}
                     </div>
 
-                    <div className={`relative rounded-3xl overflow-hidden border border-blue-500/30 shadow-[0_0_30px_rgba(30,58,138,0.2)] group ${layout === 'imageLeft' ? 'lg:col-start-1' : ''}`}>
-                      {imageUrl ? (
+                    {imageUrl && (
+                      <div className={`relative rounded-3xl overflow-hidden border border-blue-500/30 shadow-[0_0_30px_rgba(30,58,138,0.2)] group ${layout === 'imageLeft' ? 'lg:col-start-1' : ''}`}>
                         <img 
                           {...sanityImgProps(imageUrl, { sizes: '(max-width: 1024px) 100vw, 50vw', priority: index === 0 })}
                           alt={title || "Split Section Image"} 
                           className="w-full h-auto object-cover group-hover:scale-105 transition duration-500"
                         />
-                      ) : (
-                        <div className="w-full h-64 bg-neutral-900 flex items-center justify-center text-gray-500 text-sm">
-                          [No Image Provided]
-                        </div>
-                      )}
-                      <div className="absolute inset-0 bg-blue-600/10 pointer-events-none" />
-                    </div>
+                        <div className="absolute inset-0 bg-blue-600/10 pointer-events-none" />
+                      </div>
+                    )}
 
                   </div>
                 </section>
