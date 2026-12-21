@@ -1,5 +1,6 @@
 import { sanityImgProps } from '@/lib/image'
 import DynamicPageClient from '@/components/DynamicPageClient'
+import { forLanguage } from '@/lib/page-payload'
 import PostDates from '@/components/PostDates'
 import GeoKeywordsSection from '@/components/GeoKeywordsSection'
 import { notFound, permanentRedirect } from 'next/navigation'
@@ -119,7 +120,7 @@ export default async function BlogPostPage({ params }: Props) {
                 [&_hr]:border-neutral-800 [&_hr]:my-8"
             >
               <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="ar" />
-              <DynamicPageClient page={page} />
+              <DynamicPageClient page={forLanguage(page, 'ar')} />
             </div>
           </article>
         </main>
