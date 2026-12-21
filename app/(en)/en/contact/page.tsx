@@ -100,6 +100,29 @@ export default function EnContactPage() {
                   </p>
                 </div>
               </div>
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-2xl bg-blue-600/20 border border-blue-500/40 text-blue-400 flex items-center justify-center shrink-0 font-bold text-lg">
+                  🕐
+                </div>
+                <div>
+                  <h4 className="text-sm font-bold text-zinc-400">Working hours</h4>
+                  <p className="text-white font-extrabold text-base">
+                    Around the clock
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-2xl bg-blue-600/20 border border-blue-500/40 text-blue-400 flex items-center justify-center shrink-0 font-bold text-lg">
+                  ⏱️
+                </div>
+                <div>
+                  <h4 className="text-sm font-bold text-zinc-400">Reply time</h4>
+                  <p className="text-white font-extrabold text-base">
+                    Within 10 minutes
+                  </p>
+                </div>
+              </div>
             </div>
 
             <div className="pt-6 border-t border-neutral-800">

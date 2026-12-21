@@ -12,14 +12,81 @@ interface VideoItem {
   thumbnail: string;
 }
 
+// Used only when the channel feed cannot be reached; it is one of our own pieces,
+// never a placeholder clip.
 const FALLBACK_VIDEOS: VideoItem[] = [
   {
-    id: "dQw4w9WgXcQ", 
-    title: "كيف تتصدر نتائج البحث في جوجل (SEO) وتحقق مبيعات مضاعفة؟",
-    views: "1.2K",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    id: "rDvYkhQubR0",
+    title: "Unique | تصاميم إعلانات وإنتاج فيديو وتسويق إلكتروني",
+    thumbnail: "https://i.ytimg.com/vi/rDvYkhQubR0/hqdefault.jpg",
   },
 ];
+
+// One line per piece, written from the footage and the creator's own description:
+// what the short shows and which service it demonstrates. Keyed by YouTube id, so a
+// new upload without an entry simply shows no description.
+const DESCRIPTIONS: Record<string, { ar: string; en: string }> = {
+  "2YKpWLM7MHY": {
+    ar: "تسجيل شاشة من لوحة ووردبريس: فحص «صحة الموقع» وتقرير الأوتولودد أوبشنز اللي بيتحمّل مع كل صفحة، وإزاي تشوف الإعدادات اللي عدّت ١٥٠ كيلوبايت.",
+    en: "A screen recording inside WordPress: the Site Health check and the autoloaded-options report that loads with every page, and how to spot the settings past 150 KB.",
+  },
+  "rYgxQnVxeB8": {
+    ar: "تسجيل شاشة للقفزة اللي بتحصل لما الصورة تنزل متأخرة، وإزاي aspect-ratio مع object-fit بيحجزوا مكانها قبل ما تتحمّل.",
+    en: "A screen demo of the jump a page takes when an image loads late, and how aspect-ratio with object-fit reserve the space before it arrives.",
+  },
+  "kqiw2CguJpg": {
+    ar: "شرح مؤشر LCP: الرقم ٢.٥ ثانية اللي جوجل بتحكم بيه، وإزاي تقراه في PageSpeed Insights وتحدد أبطأ عنصر في الصفحة.",
+    en: "An explainer on LCP: Google's 2.5-second threshold, how to read it in PageSpeed Insights, and how to find the slowest element on the page.",
+  },
+  "rDvYkhQubR0": {
+    ar: "شوريل من إنتاجنا: إعلانات مطاعم وبرفانات ومنتجات، تصوير ومونتاج وتصميم إعلانات.",
+    en: "A showreel of our production work: restaurant, perfume and product ads, shot, cut and designed in-house.",
+  },
+  "_76-pRiW4-Y": {
+    ar: "كارت نصي عن كتابة صفحة المنتج بكلام العميل نفسه بدل قائمة مواصفات، مع شكل الصفحة اللي بتحوّل السؤال لجواب.",
+    en: "A text-card tip on writing product pages in the customer's own words instead of a spec list, with the layout that turns the question into an answer.",
+  },
+  "t3CUi7YYzyc": {
+    ar: "ريل مصوّر عن تحويل فكرة بسيطة لإعلان بيوقف السكرول: تصوير ومونتاج وإدارة صفحات.",
+    en: "A filmed short on turning a simple idea into an ad that stops the scroll: shooting, editing and page management.",
+  },
+  "QdVtlHhGT6E": {
+    ar: "معلومة اليوم ١١: التحميل الكسول للصور، وليه أول صورة فوق بتفضل من غير lazy عشان تظهر بسرعة.",
+    en: "Tip 11: lazy loading images, and why the first image above the fold stays eager so it appears fast.",
+  },
+  "P0-sp28cc34": {
+    ar: "كارت متحرك بالصوت عن ٣ أسباب بتخلي الزائر يسيب المتجر: البطء على الموبايل، معلومات ناقصة عن المنتج، وخطوات شراء كتير.",
+    en: "An animated card with voice-over on the three reasons visitors leave a store: mobile speed, missing product information, too many checkout steps.",
+  },
+  "wP9zrm3U7As": {
+    ar: "معلومة اليوم ١٠: مقاسات الخط بـ rem بدل البكسل، عشان الموقع يتبع إعداد حجم الخط في متصفح الزائر.",
+    en: "Tip 10: font sizes in rem instead of pixels, so the site follows the visitor's browser font setting.",
+  },
+  "1P4IAhtV3YA": {
+    ar: "ليه العنصر بيطلع برة الشاشة رغم إن عرضه ١٠٠٪، والحل في سطر واحد: box-sizing: border-box.",
+    en: "Why an element overflows the screen at 100% width, and the one-line fix: box-sizing: border-box.",
+  },
+  "L87rFS8CaeQ": {
+    ar: "ريل عن الثقة: رأي عميل حقيقي باسمه، ورقم واتساب ظاهر فوق بدل ما يكون مدفون في صفحة اتصل بنا.",
+    en: "A short on trust: a real review with a name, and a WhatsApp number in the header instead of buried on the contact page.",
+  },
+  "lrv08QRiq_k": {
+    ar: "سطر واحد يوفر وقتك: gap على العنصر الأب بدل مارجن على كل عنصر جواه.",
+    en: "One line that saves time: gap on the parent element instead of a margin on every child.",
+  },
+  "WX1SUjoUM8k": {
+    ar: "شرح الباك لينك: إزاي الروابط من مواقع موثوقة بتدعم مصداقية الموقع وقوة الدومين.",
+    en: "A backlinks explainer: how links from trusted sites support a site's credibility and domain strength.",
+  },
+  "x-53GaErO_U": {
+    ar: "تجربة الموبايل في ٣ نقاط: خط واضح، أزرار كبيرة، وواتساب بضغطة واحدة.",
+    en: "The mobile experience in three points: readable type, large buttons, WhatsApp in one tap.",
+  },
+  "rZXiLwXbHdY": {
+    ar: "متغيرات CSS: تغيير الألوان والتفاصيل من مكان واحد بدل إعادة تصميم كاملة.",
+    en: "CSS variables: change colours and details from one place instead of a full redesign.",
+  },
+};
 
 export default function MediaGallery() {
   const pathname = usePathname();
@@ -36,7 +103,7 @@ export default function MediaGallery() {
       title: "شاهد كواليس النجاح ونصائح",
       titleHighlight: "السيو والبرمجة",
       subtitle:
-        "مقاطع قصيرة (Shorts) وشروحات عملية من قناة Unique Agency لمساعدتك على تطوير موقعك وتصدر نتائج البحث الأولى.",
+        "مقاطع قصيرة من شغلنا: إعلانات وإنتاج فيديو، وشروحات عملية في السيو وتطوير المواقع من قناة Unique.",
       channelBtn: "زيارة قناتنا على يوتيوب",
       watchNow: "تشغيل الفيديو",
       closeBtn: "إغلاق النافذة",
@@ -51,7 +118,7 @@ export default function MediaGallery() {
       title: "Watch Our Success Insights &",
       titleHighlight: "SEO & Dev Tips",
       subtitle:
-        "Exclusive YouTube Shorts and practical tutorials from Unique Agency to help you scale your website and dominate search rankings.",
+        "Short pieces from our own work: ads and video production, plus practical SEO and web-development explainers from the Unique channel.",
       channelBtn: "Visit Our YouTube Channel",
       watchNow: "Play Video",
       closeBtn: "Close Player",
@@ -182,6 +249,11 @@ export default function MediaGallery() {
                   <h3 className="text-white font-bold text-sm sm:text-base line-clamp-2 group-hover:text-blue-300 transition-colors">
                     {video.title}
                   </h3>
+                  {DESCRIPTIONS[video.id] && (
+                    <p className="mt-1.5 text-[11px] sm:text-xs leading-relaxed text-gray-300 line-clamp-3">
+                      {DESCRIPTIONS[video.id][locale]}
+                    </p>
+                  )}
                   <span className="inline-flex items-center gap-1.5 text-blue-400 text-xs font-semibold mt-2">
                     <span>{content.watchNow}</span>
                     <span>{locale === "ar" ? "←" : "→"}</span>
