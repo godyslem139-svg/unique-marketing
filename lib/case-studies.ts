@@ -823,6 +823,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع ذا لايت هاوس (الغوص والسياحة)", en: "The home page of The Light House Diving" },
     },
     websitePoints: [{ ar: "واجهة إنجليزية موجهة للزائر الأجنبي", en: "English interface for international visitors" }, { ar: "رحلات ودورات غوص في صفحات منفصلة", en: "Dive trips and courses on separate pages" }, { ar: "واتساب للتواصل", en: "WhatsApp contact" }],
+    evidence: [
+      {
+        src: "/case-studies/lighthouse-diving/pagespeed-desktop.jpg",
+        width: 974,
+        height: 823,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ذا لايت هاوس للغوص على الديسكتوب", en: "PageSpeed Insights report for The Light House diving on desktop" },
+        caption: { ar: "ديسكتوب", en: "Desktop" },
+      },
+      {
+        src: "/case-studies/lighthouse-diving/pagespeed-mobile.jpg",
+        width: 978,
+        height: 818,
+        alt: { ar: "تقرير PageSpeed Insights لموقع ذا لايت هاوس للغوص على الموبايل", en: "PageSpeed Insights report for The Light House diving on mobile" },
+        caption: { ar: "موبايل", en: "Mobile" },
+      },
+    ],
     video: "",
     datePublished: "2026-12-21",
   },
