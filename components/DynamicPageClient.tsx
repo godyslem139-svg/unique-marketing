@@ -465,7 +465,7 @@ export default function DynamicPageClient({ page }: { page: any }) {
                 <section key={index} className="w-full py-8">
                   <div className={`grid grid-cols-1 gap-10 items-center ${imageUrl ? 'lg:grid-cols-2' : ''} ${imageUrl && layout === 'imageLeft' ? 'lg:grid-flow-dense' : ''}`}>
                     
-                    <div className={`space-y-6 text-start ${imageUrl ? (layout === 'imageLeft' ? 'lg:col-start-2' : '') : 'lg:max-w-3xl'}`}>
+                    <div className={`space-y-6 text-start ${imageUrl ? (layout === 'imageLeft' ? 'lg:col-start-2' : '') : 'lg:mx-auto lg:max-w-3xl'}`}>
                       {title && (
                         <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-snug text-white text-start">
                           {title}
