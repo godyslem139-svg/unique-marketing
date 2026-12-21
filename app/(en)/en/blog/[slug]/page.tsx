@@ -87,7 +87,7 @@ export default async function EnBlogPostPage({ params }: Props) {
       <div className="max-w-[1050px] mx-auto px-4 md:px-8 py-12">
         <main className="w-full">
           <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="en" />
-          <DynamicPageClient page={forLanguage(page, 'en')} />
+          <DynamicPageClient page={forLanguage(page, 'en')} hideHeroImage />
         </main>
       </div>
 
