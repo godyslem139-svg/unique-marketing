@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:sitemap": "node scripts/check-sitemap-routes.mjs",
+    "prebuild": "node scripts/check-sitemap-routes.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^16.5.0",

@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { createClient } from '@sanity/client';
 import { SITE_URL, publicBlogSlug, ARABIC_ONLY_PAGES } from '@/lib/seo';
 import { CASE_STUDIES } from '@/lib/case-studies';
+import { CODE_ONLY_PAGES } from '@/lib/code-routes';
 
 const client = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || 'ff1dwnu5',
@@ -56,6 +57,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   SERVICE_PATHS.forEach((path) => add(`/${path}`));
   add('/case-studies');
   CASE_STUDIES.forEach(({ slug }) => add(`/case-studies/${slug}`));
+  // Code-only city pages, with an English twin at /en/<slug>
+  CODE_ONLY_PAGES.forEach((slug) => add(`/${slug}`));
   // Arabic-only pages with their own route and no Sanity document
   ARABIC_ONLY_PAGES.forEach((slug) => add(`/${slug}`, false));
 
