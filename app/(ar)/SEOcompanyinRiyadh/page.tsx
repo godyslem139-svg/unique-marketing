@@ -336,7 +336,6 @@ const HERO_KPIS: HeroKpiCard[] = [
     accent: "amber",
   },
 ];
-];
 
 const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
   {
@@ -435,7 +434,6 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     ],
     whatsappText: "مرحباً Unique، أرغب في خدمة سيو لشركة أو مصنع في الرياض.",
   },
-];
 ];
 
 const RIYADH_DISTRICTS_ZONES: RiyadhDistrictZone[] = [
@@ -551,7 +549,6 @@ const RIYADH_DISTRICTS_ZONES: RiyadhDistrictZone[] = [
     ],
     localKeywords: ["شركة استشارات الرياض", "حلول تقنية KAFD", "خدمات أعمال الرياض"],
   },
-];
 ];
 
 const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
@@ -1016,7 +1013,6 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
     answer:
       "نقولها في التقرير الشهري، ونوضح السبب: منافسة، أو مشكلة تقنية، أو أن الكلمة ليست كلمة شراء، ونقترح البديل.",
   },
-];
 ];
 
 const RIYADH_SEMANTIC_KEYWORDS: string[] = [
