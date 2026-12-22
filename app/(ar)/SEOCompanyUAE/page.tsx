@@ -372,7 +372,7 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
     ],
     sampleKeywordsAr: ["أفضل شركة سيو في دبي", "عيادة أسنان في جميرا دبي", "تأسيس شركة في المنطقة الحرة دبي", "شراء شقة في الخليج التجاري"],
     sampleKeywordsEn: ["Best SEO Agency in Dubai", "Luxury Real Estate Business Bay", "Business Setup Dubai Freezone", "Dental Clinic Dubai Marina"],
-    avgCpcSavedAed: "28 - 65 د.إ للنقرة",
+    avgCpcSavedAed: "لا تكلفة نقرة في البحث العضوي",
   },
   {
     id: "abudhabi",
@@ -398,7 +398,7 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
     ],
     sampleKeywordsAr: ["شركة سيو في أبوظبي", "مكتب محاماة في أبوظبي", "شركة مقاولات في مصفح", "عيادة جلدية في جزيرة الريم"],
     sampleKeywordsEn: ["SEO Company Abu Dhabi", "Corporate Law Firm ADGM", "Real Estate Saadiyat Island", "Medical Center Khalifa City"],
-    avgCpcSavedAed: "22 - 52 د.إ للنقرة",
+    avgCpcSavedAed: "لا تكلفة نقرة في البحث العضوي",
   },
   {
     id: "sharjah",
@@ -423,7 +423,7 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
     ],
     sampleKeywordsAr: ["شركة تسويق وسيو في الشارقة", "شركة صيانة وتكييف في الشارقة", "تأسيس شركة في مطار الشارقة", "مركز تدريب في مويلح"],
     sampleKeywordsEn: ["SEO Services Sharjah", "SAIF Zone Business Setup", "Industrial Suppliers Sharjah", "Packaging Factory UAE"],
-    avgCpcSavedAed: "15 - 38 د.إ للنقرة",
+    avgCpcSavedAed: "لا تكلفة نقرة في البحث العضوي",
   },
   {
     id: "northern-emirates",
@@ -447,7 +447,7 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
     ],
     sampleKeywordsAr: ["شركة سيو في عجمان", "استثمار عقاري في جزيرة المرجان رأس الخيمة", "شركة شحن في الفجيرة", "تأسيس شركة في راكز RAKEZ"],
     sampleKeywordsEn: ["Al Marjan Island Real Estate", "RAKEZ Business Setup Cost", "Logistics Company Fujairah", "SEO Agency Ajman"],
-    avgCpcSavedAed: "12 - 30 د.إ للنقرة",
+    avgCpcSavedAed: "لا تكلفة نقرة في البحث العضوي",
   },
 ];
 
@@ -511,7 +511,7 @@ const INDUSTRY_PLAYBOOKS: IndustryPlaybook[] = [
     buyerJourney:
       "يبدأ المستثمر بالبحث عن مناطق الاستثمار أو مشاريع الخارطة (Off-Plan) ومقارنة العائد الإيجاري (ROI)، ثم يبحث عن المطور أو الوسيط المعتمد قبل طلب الكتيب (Brochure) أو حجز جولة عقارية.",
     coreChallenges: [
-      "ارتفاع تكلفة النقرة الإعلانية في Google Ads إلى مستويات قياسية (35 - 80 د.إ للنقرة)",
+      "ارتفاع تكلفة النقرة الإعلانية في Google Ads على الكلمات العقارية التنافسية",
       "منافسة المنصات العقارية الكبرى (Property Finder, Bayut) على الكلمات العامة",
       "تعدد اللغات والجنسيات المستهدفة (العربية، الإنجليزية، الروسية، الأوروبية)",
     ],
@@ -527,7 +527,7 @@ const INDUSTRY_PLAYBOOKS: IndustryPlaybook[] = [
       "Off plan properties Dubai high ROI",
     ],
     expectedTimeframe: "3 - 6 أشهر",
-    avgLeadValueAed: "15,000 - 120,000+ د.إ عمولة صفقة",
+    avgLeadValueAed: "عمولة صفقة عقارية",
   },
   {
     id: "ind-healthcare",
@@ -553,7 +553,7 @@ const INDUSTRY_PLAYBOOKS: IndustryPlaybook[] = [
       "Best Hollywood Smile Clinic Dubai",
     ],
     expectedTimeframe: "2 - 5 أشهر",
-    avgLeadValueAed: "1,500 - 25,000 د.إ للمراجع",
+    avgLeadValueAed: "قيمة المراجع تختلف بحسب الإجراء",
   },
   {
     id: "ind-ecommerce",
@@ -579,7 +579,7 @@ const INDUSTRY_PLAYBOOKS: IndustryPlaybook[] = [
       "Buy Niche Perfumes Online UAE",
     ],
     expectedTimeframe: "3 - 5 أشهر",
-    avgLeadValueAed: "350 - 4,500 د.إ متوسط سلة الشراء",
+    avgLeadValueAed: "متوسط سلة الشراء يختلف بحسب المنتج",
   },
   {
     id: "ind-b2b-corporate",
@@ -605,7 +605,7 @@ const INDUSTRY_PLAYBOOKS: IndustryPlaybook[] = [
       "Business Setup Consultants Dubai",
     ],
     expectedTimeframe: "3 - 6 أشهر",
-    avgLeadValueAed: "8,000 - 65,000 د.إ للعقد",
+    avgLeadValueAed: "قيمة العقد تختلف بحسب نطاق العمل",
   },
 ];
 
