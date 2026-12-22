@@ -1239,7 +1239,7 @@ export default function RiyadhSeoPage() {
           <a href="#riyadh-seo-services" className="hover:text-cyan-300 transition">خدمات السيو بالرياض</a>
           <a href="#riyadh-districts" className="hover:text-cyan-300 transition">أحياء ومحاور الرياض</a>
           <a href="#riyadh-ecommerce-seo" className="hover:text-cyan-300 transition">سيو متاجر سلة وزد</a>
-          <a href="#riyadh-gsc-results" className="hover:text-cyan-300 transition">نتائج Search Console</a>
+          <a href="#riyadh-gsc-results" className="hover:text-cyan-300 transition">القطاعات</a>
           <a href="#riyadh-audit-tables" className="hover:text-cyan-300 transition">جداول الفحص والمهام</a>
           <a href="#riyadh-pricing" className="hover:text-cyan-300 transition">الباقات بالدولار (USD)</a>
           <a href="#riyadh-faq" className="hover:text-cyan-300 transition">الأسئلة الشائعة</a>
@@ -1250,20 +1250,6 @@ export default function RiyadhSeoPage() {
           SECTION 2: CREATIVE RIYADH HERO SECTION WITH GSC & LOCAL MAP PACK SIMULATOR
       ===================================================================== */}
       <header className="relative z-10 overflow-hidden border-b border-white/10 pt-12 pb-20 lg:pt-20 lg:pb-28">
-        {/* Background Video Layer */}
-        <div className="pointer-events-none absolute inset-0 -z-10 opacity-25">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            poster="/globe.svg"
-            className="h-full w-full object-cover"
-          >
-            <source src="/vedio1.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-gradient-to-b from-[#000000] via-[#000000]/85 to-[#000000]" />
-        </div>
 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb Navigation */}
@@ -1359,7 +1345,7 @@ export default function RiyadhSeoPage() {
                   className="inline-flex items-center justify-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-base font-bold text-slate-200 backdrop-blur-md transition-all hover:border-cyan-400/50 hover:bg-white/10 hover:text-white"
                 >
                   <TrendingUp className="h-5 w-5 text-cyan-400" />
-                  <span>شاهد نتائج عملائنا بالرياض</span>
+                  <span>القطاعات التي نعمل معها في الرياض</span>
                 </a>
               </div>
             </div>
@@ -1731,85 +1717,14 @@ export default function RiyadhSeoPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="أرقام موثقة من حسابات Google Search Console لعملائنا"
-            title="قصص نجاح ونتائج حقيقية لشركات ومتاجر"
-            highlightedWord="في العاصمة الرياض"
-            subtitle="شاهد كيف تضاعفت الزيارات والاتصالات والمبيعات العضوية لشركائنا في الرياض خلال 60 إلى 90 يوماً."
+            badge="قطاعات نعمل معها في الرياض"
+            title="القطاعات التي نعمل معها"
+            highlightedWord="داخل الرياض"
+            subtitle="لكل قطاع في الرياض طريقة بحث مختلفة: العيادة تُبحث بالحي، والمصنع يُبحث بمواصفة، والمتجر يُبحث بالمنتج. هذه هي القطاعات التي نبني لها صفحات ومحتوى، وما نركّز عليه في كل واحد منها."
           />
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {GSC_DOCUMENTED_RESULTS_RIYADH.map((item) => (
-              <div
-                key={item.id}
-                className="flex flex-col justify-between rounded-3xl border border-cyan-500/30 bg-gradient-to-b from-[#071928] to-[#030710] p-7 shadow-2xl"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="rounded-lg bg-cyan-500/15 px-3 py-1 font-bold text-cyan-300">
-                      {item.sector}
-                    </span>
-                    <span className="font-mono text-slate-400">
-                      {item.districtInRiyadh}
-                    </span>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-black text-white">
-                    {item.projectTitle}
-                  </h3>
-                  <p className="mt-1 font-mono text-xs text-emerald-400">
-                    المنصة: {item.platform} • المدة: {item.timeframe}
-                  </p>
-
-                  <div className="mt-5 grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-black/60 p-4">
-                    <div>
-                      <p className="text-[11px] text-slate-400">النقرات قبل السيو</p>
-                      <p className="mt-1 text-sm font-bold text-slate-300 line-through">
-                        {item.clicksBefore}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-[11px] text-emerald-300">
-                        النقرات بعد السيو
-                      </p>
-                      <p className="mt-1 text-base font-black text-emerald-400">
-                        {item.clicksAfter}
-                      </p>
-                    </div>
-                    <div className="col-span-2 border-t border-white/10 pt-2.5 flex items-center justify-between text-xs">
-                      <span className="text-slate-400">إجمالي الظهور الشهري:</span>
-                      <span className="font-bold text-cyan-300">
-                        {item.impressionsAfter}
-                      </span>
-                    </div>
-                  </div>
-
-                  <p className="mt-4 text-xs leading-relaxed text-slate-300">
-                    {item.summary}
-                  </p>
-
-                  <div className="mt-4">
-                    <p className="text-[11px] font-bold text-amber-300 mb-2">
-                      أبرز الكلمات المتصدرة في الرياض:
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {item.topKeywordsRanked.map((kw) => (
-                        <span
-                          key={kw}
-                          className="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-white border border-white/10"
-                        >
-                          #{kw}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-6 rounded-xl bg-emerald-500/15 p-3 text-center text-xs font-black text-emerald-300 border border-emerald-500/30">
-                  {item.revenueGrowth}
-                </div>
-              </div>
-            ))}
-          </div>
+                      </div>
 
           {/* 6 Riyadh Economic Sectors Grid */}
           <div className="mt-20">
@@ -1824,12 +1739,6 @@ export default function RiyadhSeoPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between text-xs">
-                      <span className="rounded-lg bg-blue-500/15 px-3 py-1 font-bold text-cyan-300">
-                        {sec.projectsCount}
-                      </span>
-                      <span className="font-bold text-emerald-400">
-                        {sec.avgGrowth}
-                      </span>
                     </div>
                     <h4 className="mt-4 text-lg font-black text-white">
                       {sec.sectorName}
