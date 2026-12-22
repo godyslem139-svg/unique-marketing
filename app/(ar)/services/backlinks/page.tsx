@@ -304,7 +304,7 @@ const BACKLINK_4_CATEGORIES: BacklinkCategoryGroup[] = [
     badge: "سلطة المحتوى والمقالات",
     title: "روابط المقالات ومنصات Web 2.0 القوية",
     subtitle: "روابط سياقية (Contextual Links) داخل محتوى ذي صلة مباشرة بكلماتك المفتاحية.",
-    seoBenefit: "أقوى إشارة لجوجل لفهم تخصص موقعك ورفع ترتيب صفحات الخدمات والمقالات.",
+    seoBenefit: "إشارة واضحة لجوجل لفهم تخصص موقعك ورفع ترتيب صفحات الخدمات والمقالات.",
     platforms: [
       { name: "جست بست (Guest Posts)", role: "مقالات متخصصة تمنحك ثقة وسلطة عالية" },
       { name: "ويب 2.0 (Web 2.0)", role: "مدونات مصغّرة قوية بمحتوى فريد وروابط سياقية" },
@@ -435,7 +435,7 @@ const BACKLINK_PACKAGES: BacklinkPackageItem[] = [
     tierEn: "RANK SUMMIT 500 BACKLINK",
     title: "باقة رانك القمة الـ 500",
     totalLinks: "500 باك لينك",
-    perTypeCount: "أقوى تغطية شاملة + Substack & Quora",
+    perTypeCount: "تغطية شاملة + Substack & Quora",
     idealFor: "المواقع الكبيرة وحملات تصدر الكلمات عالية الربحية في مصر والخليج.",
     image: "/backlink.webp",
     price: "25",

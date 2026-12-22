@@ -550,7 +550,7 @@ const SOCIAL_PACKAGES_USD: SocialPackageUSD[] = [
   {
     id: "social-elite",
     name: "باقة النخبة",
-    subtitle: "أقوى حضور وتفاعل وسيطرة على منصات التواصل",
+    subtitle: "حضور وتفاعل وإدارة على منصات التواصل",
     image: "/priceee.webp",
     badge: "خصم 27%",
     price: "200",

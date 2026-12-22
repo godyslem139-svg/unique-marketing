@@ -354,7 +354,7 @@ const CORE_PLATFORM_SERVICES: CorePlatformService[] = [
   },
   {
     id: "service-nextjs",
-    badge: "أقوى تكنولوجيا للمنصات الكبرى والسرعة الخارقة",
+    badge: "تكنولوجيا للمنصات الكبرى وسرعة تحميل عالية",
     title: "تطوير وبرمجة مواقع Next.js المخصصة فائقة السرعة",
     englishSubtitle: "Enterprise Next.js 16, TypeScript, Tailwind CSS & Sanity CMS",
     summary:
