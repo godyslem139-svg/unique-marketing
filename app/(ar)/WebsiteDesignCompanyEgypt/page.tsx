@@ -987,7 +987,7 @@ const EGYPT_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "اختيار التقنية",
     q: "أيهما أفضل لمشروعي في مصر: WordPress أم Next.js أم Shopify؟",
-    a: "إذا كنت تطلق براند محلي سريع وتعتمد على إعلانات ميتا وتيك توك فإن Shopify أو WooCommerce خيار عملي ممتاز؛ وإذا كنت شركة تعريفية بميزانية متوسطة فإن WordPress المنفذ باحترافية يفي بالغرض؛ أما إذا كنت تستهدف تصدر جوجل في قطاعات تنافسية مثل العقارات والسياحة والخدمات الطبية بأقصى سرعة وأمان، فإن Next.js هو الاختيار الأقوى والأطول عمراً.",
+    a: "إذا كنت تطلق براند محلي سريع وتعتمد على إعلانات ميتا وتيك توك فإن Shopify أو WooCommerce خيار عملي ممتاز؛ وإذا كنت شركة تعريفية بميزانية متوسطة فإن WordPress المنفذ باحترافية يفي بالغرض؛ أما إذا كنت تستهدف تصدر جوجل في قطاعات تنافسية مثل العقارات والسياحة والخدمات الطبية بأقصى سرعة وأمان، فإن Next.js هو الاختيار الأطول عمراً.",
   },
   {
     tag: "الدفع والشحن في مصر",
@@ -1248,7 +1248,6 @@ export default function EgyptWebDesignPage() {
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.18] mb-6">
-                أقوى{" "}
                 <span className="bg-gradient-to-l from-blue-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
                   شركة تصميم مواقع الكترونية في مصر
                 </span>{" "}

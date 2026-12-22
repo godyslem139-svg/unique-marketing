@@ -620,7 +620,7 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
   {
     id: "shopify-easyorder",
     platformName: "Shopify & EasyOrder",
-    marketShareTag: "الأقوى للبراندات المحلية",
+    marketShareTag: "مناسب للبراندات المحلية",
     title: "سيو متاجر شوبيفاي وإيزي أوردر",
     painPointSolved:
       "تعتمد معظم البراندات المحلية على إعلانات ميتا وتيك توك فقط وتخسر آلاف عمليات البحث اليومية المجانية عن منتجاتها في جوجل مصر.",
