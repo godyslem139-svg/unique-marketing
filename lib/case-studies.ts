@@ -369,7 +369,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع مدونة كويت مارت", en: "The home page of Kuwait Mart Blog" },
     },
     websitePoints: [{ ar: "مدونة عربية منفصلة عن المتجر", en: "Separate Arabic blog" }, { ar: "مقالات مرتبطة بصفحات المنتجات", en: "Articles linked to product pages" }],
-    video: "",
+    video: "case-studies/kuwaitmart-blog/kuwaitmart-blog-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
