@@ -39,7 +39,7 @@ const OVERRIDES: Record<string, MetaOverride> = {
       "تعرّف على معنى السيو (SEO) وكيف تعمل محركات البحث وأهم عناصر تحسين الموقع من الكلمات المفتاحية إلى الروابط، مع خطوات عملية للمبتدئين.",
   },
   "/blog/seo-company": {
-    title: "كيف تختار أفضل شركة سيو لتحسين ظهورك في جوجل | Unique",
+    title: "كيف تختار شركة سيو لتحسين ظهورك في جوجل | Unique",
     description:
       "دليل عملي لاختيار شركة سيو: معايير التقييم، الخدمات التي يجب أن تتوقعها، أسئلة قبل التعاقد، وعلامات الخطر التي تستدعي الحذر.",
   },
@@ -54,7 +54,7 @@ const OVERRIDES: Record<string, MetaOverride> = {
       "Learn what SEO is, how search engines rank pages, and the key steps from keyword research to technical fixes and links, explained for beginners.",
   },
   "/en/blog/seo-company": {
-    title: "How to Choose the Best SEO Company for Google Rankings",
+    title: "How to Choose the SEO Company for Google Rankings",
     description:
       "A practical guide to choosing an SEO company: evaluation criteria, services to expect, questions to ask before signing, and red flags to avoid.",
   },

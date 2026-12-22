@@ -147,7 +147,7 @@ export const metadata: Metadata = {
     "Leading SEO Company in Saudi Arabia (Riyadh, Jeddah, Dammam). We scale organic traffic and sales for Salla, Zid, Shopify, WordPress & Next.js websites with technical SEO, AI search optimization (GEO), and verified Google Search Console results.",
   keywords: [
     "SEO Company in Saudi Arabia",
-    "Best SEO Agency Saudi Arabia",
+    "SEO Agency Saudi Arabia",
     "SEO Agency Riyadh",
     "SEO Services Jeddah",
     "SEO Company Dammam",
@@ -190,7 +190,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Company in Saudi Arabia | Best SEO Agency KSA | Unique",
+    title: "SEO Company in Saudi Arabia | SEO Agency KSA | Unique",
     description:
       "Verified Google Search Console growth for Saudi enterprises and e-commerce stores in Riyadh, Jeddah, and Dammam.",
   },
@@ -1635,7 +1635,7 @@ export default function SaudiSeoEnglishPage() {
                 </h2>
                 <p className="mt-4 text-sm leading-relaxed text-slate-200 sm:text-base">
                   Thousands of buyers and executives in Riyadh and Jeddah now ask
-                  AI engines directly: &ldquo;What is the best company/store for
+                  AI engines directly: &ldquo;What is company/store for
                   [service] in Saudi Arabia?&rdquo; While traditional agencies
                   remain stuck in outdated keyword stuffing,{" "}
                   <strong className="text-white">Unique Digital Agency</strong>{" "}

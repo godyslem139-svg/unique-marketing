@@ -136,7 +136,7 @@ export const metadata: Metadata = {
     "SEO company in Jeddah, Saudi Arabia. Improve your visibility on Google, Google Maps and AI search with a clear plan for clinics, contractors, real estate and Salla, Zid and Shopify stores.",
   keywords: [
     "SEO Company in Jeddah",
-    "Best SEO Agency Jeddah",
+    "SEO Agency Jeddah",
     "SEO Services in Jeddah",
     "Local SEO Jeddah",
     "Google Maps SEO Jeddah",
@@ -179,7 +179,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Company in Jeddah | Best SEO Agency in Jeddah KSA | Unique",
+    title: "SEO Company in Jeddah | SEO Agency in Jeddah KSA | Unique",
     description:
       "Verified 90-day Google Search Console growth for clinics, contracting firms, real estate developers, and online stores in Jeddah.",
   },
@@ -436,7 +436,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     title: "AI Search Optimization (GEO / AEO for ChatGPT & Google AI Overviews)",
     arabicSubtitle: "تحسين الظهور في نتائج الذكاء الاصطناعي ChatGPT & AI Search",
     summary:
-      "Thousands of residents, expats, and corporate buyers in Jeddah now ask ChatGPT and Google AI Overviews directly for the best clinics, contractors, and stores. We implement Generative Engine Optimization (GEO) to improve the chances that AI engines cite and recommend your business.",
+      "Thousands of residents, expats, and corporate buyers in Jeddah now ask ChatGPT and Google AI Overviews directly for clinics, contractors, and stores. We implement Generative Engine Optimization (GEO) to improve the chances that AI engines cite and recommend your business.",
     businessImpactInJeddah:
       "Captures high-intent buyers using AI assistants to make purchasing decisions in Jeddah.",
     executionChecklist: [
@@ -846,7 +846,7 @@ const JEDDAH_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "AI Search & ChatGPT Visibility in Jeddah",
     q: "How does your Jeddah SEO company help my brand appear in ChatGPT and Google AI Overviews?",
-    a: "When customers in Jeddah ask ChatGPT or Google AI Overviews 'What is the best clinic / contractor / store in Jeddah?', AI engines retrieve answers from websites with clear semantic authority, direct-answer formatting, interconnected Schema.org JSON-LD, and strong local trust signals. We engineer your website with Generative Engine Optimization (GEO & AEO) so AI models cite and recommend your business first.",
+    a: "When customers in Jeddah ask ChatGPT or Google AI Overviews 'What is clinic / contractor / store in Jeddah?', AI engines retrieve answers from websites with clear semantic authority, direct-answer formatting, interconnected Schema.org JSON-LD, and strong local trust signals. We engineer your website with Generative Engine Optimization (GEO & AEO) so AI models cite and recommend your business first.",
   },
   {
     tag: "Hyper-Local Jeddah District Targeting",
@@ -905,7 +905,7 @@ const JEDDAH_SEO_FAQS: JeddahSeoFaq[] = [
 
 const JEDDAH_SEMANTIC_KEYWORDS_EN: string[] = [
   "SEO Company in Jeddah",
-  "Best SEO Agency Jeddah",
+  "SEO Agency Jeddah",
   "SEO Services Jeddah KSA",
   "Local SEO Jeddah & Makkah",
   "Google Maps SEO Jeddah",

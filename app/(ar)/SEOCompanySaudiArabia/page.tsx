@@ -144,10 +144,10 @@ export const metadata: Metadata = {
   title:
     "شركة سيو في السعودية | تحسين محركات البحث SEO | Unique",
   description:
-    "أفضل شركة سيو في السعودية (الرياض، جدة، الدمام). نضاعف زيارات ومبيعات موقعك ومتجرك على سلة وزد وشوبيفاي وووردبريس و Next.js عبر استراتيجيات SEO تقنية، محتوى بيعي، وباك لينك آمن بنتائج موثقة في Google Search Console.",
+    "شركة سيو في السعودية (الرياض، جدة، الدمام). نضاعف زيارات ومبيعات موقعك ومتجرك على سلة وزد وشوبيفاي وووردبريس و Next.js عبر استراتيجيات SEO تقنية، محتوى بيعي، وباك لينك آمن بنتائج موثقة في Google Search Console.",
   keywords: [
     "شركة سيو في السعودية",
-    "أفضل شركة سيو في السعودية",
+    "شركة سيو في السعودية",
     "شركة تحسين محركات البحث في السعودية",
     "شركة سيو في الرياض",
     "شركة سيو في جدة",
@@ -162,7 +162,7 @@ export const metadata: Metadata = {
     "تصدر نتائج بحث جوجل السعودية",
     "تحسين محركات البحث بالذكاء الاصطناعي",
     "SEO Company Saudi Arabia",
-    "Best SEO Agency Riyadh",
+    "SEO Agency Riyadh",
     "SEO Services Jeddah",
     "UNIQUE Digital Agency",
   ],
@@ -194,7 +194,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "شركة سيو في السعودية | أفضل شركة تحسين محركات البحث SEO | Unique",
+    title: "شركة سيو في السعودية | شركة تحسين محركات البحث SEO | Unique",
     description:
       "نتائج موثقة من Google Search Console لمضاعفة الزيارات والمبيعات العضوية للشركات والمتاجر الإلكترونية في المملكة العربية السعودية.",
   },
@@ -876,11 +876,11 @@ const jsonLdSchemas = [
     "@type": "ProfessionalService",
     "@id": "https://www.uniquee-ws.com/SEOCompanySaudiArabia#agency",
     name: "Unique Digital Agency - شركة سيو في السعودية",
-    alternateName: "يونيك أفضل شركة تحسين محركات البحث SEO في السعودية والرياض وجدة",
+    alternateName: "يونيك شركة تحسين محركات البحث SEO في السعودية والرياض وجدة",
     url: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
     telephone: "+201270506511",
     description:
-      "أفضل شركة سيو في السعودية متخصصة في تحسين محركات البحث SEO للشركات والمتاجر الإلكترونية (سلة، زد، شوبيفاي، ووردبريس، Next.js) في الرياض وجدة والدمام وكافة مدن المملكة.",
+      "شركة سيو في السعودية متخصصة في تحسين محركات البحث SEO للشركات والمتاجر الإلكترونية (سلة، زد، شوبيفاي، ووردبريس، Next.js) في الرياض وجدة والدمام وكافة مدن المملكة.",
     areaServed: [
       { "@type": "City", name: "Riyadh" },
       { "@type": "City", name: "Jeddah" },

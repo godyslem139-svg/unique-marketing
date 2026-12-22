@@ -136,7 +136,7 @@ export const metadata: Metadata = {
     "شركة سيو في جدة لتحسين ظهورك في جوجل وخرائط جوجل ونتائج الذكاء الاصطناعي. سيو للشركات والعيادات والمقاولات ومتاجر سلة وزد وشوبيفاي بخطة عمل واضحة وتقارير من Google Search Console.",
   keywords: [
     "شركة سيو في جدة",
-    "أفضل شركة سيو في جدة",
+    "شركة سيو في جدة",
     "شركة تحسين محركات البحث في جدة",
     "خبير سيو في جدة",
     "خدمات سيو جدة",
@@ -149,7 +149,7 @@ export const metadata: Metadata = {
     "أسعار السيو في جدة",
     "تحسين الظهور في نتائج الذكاء الاصطناعي جدة",
     "SEO Company Jeddah",
-    "Best SEO Agency in Jeddah",
+    "SEO Agency in Jeddah",
     "Local SEO Services Jeddah",
     "UNIQUE Digital Agency",
   ],
@@ -181,7 +181,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "شركة سيو في جدة | أفضل شركة تحسين محركات البحث SEO بجدة | Unique",
+    title: "شركة سيو في جدة | شركة تحسين محركات البحث SEO بجدة | Unique",
     description:
       "نتائج موثقة من Google Search Console لمضاعفة الزيارات والمبيعات العضوية للشركات والمتاجر في جدة ومنطقة مكة المكرمة.",
   },
@@ -912,7 +912,7 @@ const JEDDAH_SEO_FAQS: JeddahSeoFaq[] = [
 
 const JEDDAH_SEMANTIC_KEYWORDS: string[] = [
   "شركة سيو في جدة",
-  "أفضل شركة سيو في جدة",
+  "شركة سيو في جدة",
   "خبير سيو في جدة",
   "شركة تحسين محركات البحث بجدة",
   "سيو المتاجر الإلكترونية في جدة",
@@ -938,11 +938,11 @@ const jsonLdSchemas = [
     "@type": "ProfessionalService",
     "@id": "https://www.uniquee-ws.com/seocompanyjeddah#agency",
     name: "Unique Digital Agency - شركة سيو في جدة",
-    alternateName: "يونيك أفضل شركة تحسين محركات البحث SEO في جدة ومكة",
+    alternateName: "يونيك شركة تحسين محركات البحث SEO في جدة ومكة",
     url: "https://www.uniquee-ws.com/seocompanyjeddah",
     telephone: "+201270506511",
     description:
-      "أفضل شركة سيو في جدة متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، العيادات، المقاولات، ومتاجر سلة وزد وشوبيفاي في جدة.",
+      "شركة سيو في جدة متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، العيادات، المقاولات، ومتاجر سلة وزد وشوبيفاي في جدة.",
     geo: {
       "@type": "GeoCoordinates",
       latitude: 21.5433,

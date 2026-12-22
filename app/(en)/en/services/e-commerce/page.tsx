@@ -688,7 +688,7 @@ function SectionHeader({
 
 export default function EcommerceServiceEnPage() {
   const heroStoreWhatsapp = getWhatsAppUrl(
-    "Hello UNIQUE Digital Agency! I want to build a professional e-commerce store and discuss the best platform and package for my business."
+    "Hello UNIQUE Digital Agency! I want to build a professional e-commerce store and discuss platform and package for my business."
   );
 
   return (

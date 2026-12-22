@@ -863,56 +863,7 @@ const PRICING_TIERS: PricingTier[] = [
   },
 ];
 
-const TESTIMONIALS_SLIDES: TestimonialSlide[] = [
-  {
-    id: "test-1",
-    authorName: "م. راشد المنصوري",
-    role: "المدير التنفيذي للتطوير العقاري",
-    companySector: "شركة وساطة واستثمار عقاري - دبي",
-    emirate: "دبي",
-    rating: 5,
-    reviewDate: "أكتوبر 2026",
-    quote:
-      "تعاملنا سابقاً مع أكثر من وكالة في دبي وكانت التقارير مجرد أرقام زيارات بدون عملاء حقيقيين. مع فريق Unique تغير الوضع جذرياً؛ أعادوا هيكلة الموقع برمجياً باللغتين العربية والإنجليزية، وخلال 5 أشهر أصبحت صفحات مشاريعنا في الخليج التجاري ودبي مارينا تتصدر جوجل وتجلب لنا مستثمرين مباشرين يومياً بتكلفة أقل بـ 70% من الإعلانات.",
-    verifiedMetric: "+340% نمو الزيارات العقارية المؤهلة",
-  },
-  {
-    id: "test-2",
-    authorName: "د. سارة الهاشمي",
-    role: "المدير الطبي والمؤسس",
-    companySector: "مركز تخصصي لطب الأسنان والتجميل",
-    emirate: "أبوظبي",
-    rating: 5,
-    reviewDate: "سبتمبر 2026",
-    quote:
-      "أكثر ما أبهرني في شركة Unique هو فهمهم العميق للسيو الطبي ومعايير الثقة في أبوظبي. لم يكتفوا بكتابة مقالات، بل طوروا صفحات الأطباء والخدمات وربطوها بخرائط جوجل. اليوم عيادتنا في المراكز الثلاثة الأولى على Google Maps، وأغلب حجوزات الواتساب تأتي من البحث العضوي.",
-    verifiedMetric: "+168% زيادة في حجوزات العيادة الشهرية",
-  },
-  {
-    id: "test-3",
-    authorName: "أ. طارق العتيبي",
-    role: "مدير التجارة الإلكترونية والنمو",
-    companySector: "علامة تجارية للعطور والهدايا الفاخرة",
-    emirate: "دبي والشارقة",
-    rating: 5,
-    reviewDate: "أغسطس 2026",
-    quote:
-      "كان متجرنا يعاني من بطء شديد وآلاف الصفحات المكررة التي تمنع أرشفة المنتجات الجديدة. الفريق البرمجي والسيو في Unique عالج المشكلة من الجذور، وفعلوا ظهور الأسعار بالدرهم والتقييمات في نتائج جوجل. المبيعات العضوية تضاعفت أكثر من 4 مرات في أقل من نصف عام.",
-    verifiedMetric: "8.2x عائد على الاستثمار من القناة العضوية",
-  },
-  {
-    id: "test-4",
-    authorName: "أ. خالد السويدي",
-    role: "الشريك الإداري",
-    companySector: "مكتب تأسيس شركات واستشارات قانونية",
-    emirate: "دبي - DIFC",
-    rating: 5,
-    reviewDate: "نوفمبر 2026",
-    quote:
-      "المنافسة في قطاع تأسيس الشركات في دبي شرسة للغاية. استراتيجية العناقيد الموضوعية والـ GEO التي نفذتها Unique جعلت موقعنا يظهر ليس فقط في الصفحة الأولى لجوجل، بل حتى عندما يسأل المستثمرون ChatGPT عن تأسيس الشركات في المناطق الحرة. احترافية وشفافية عالية جداً في التقارير.",
-    verifiedMetric: "49 كلمة تجارية في المراكز الثلاثة الأولى",
-  },
-];
+
 
 const MONTHLY_REPORT_KEYWORDS: MonthlyReportKeywordRow[] = [
   {
@@ -981,7 +932,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     id: "faq-1",
     category: "general",
-    question: "ما الذي يجعل شركة Unique أفضل شركة سيو في الإمارات مقارنة بالوكالات التقليدية؟",
+    question: "ما الذي يجعل شركة Unique شركة سيو في الإمارات مقارنة بالوكالات التقليدية؟",
     answer:
       "الفرق الجوهري يكمن في دمج الهندسة البرمجية المتقدمة (Next.js, React, Core Web Vitals) مع استراتيجيات السيو التجاري وتهيئة الذكاء الاصطناعي (GEO/AEO). بينما تكتفي الوكالات التقليدية بكتابة مقالات عامة وإرسال تقارير PDF جامدة، نبدأ نحن من إصلاح البنية البرمجية لموقعك، بناء صفحات قرار ثنائية اللغة (عربي/إنجليزي) تطابق نية المشتري الإماراتي، وربط كل خطوة بلوحة Looker Studio حية تقيس المكالمات، محادثات الواتساب، والمبيعات الفعلية بالدرهم الإماراتي.",
     keyTakeaway: "دمج البرمجة السريعة + السيو ثنائي اللغة + GEO + تتبع العائد الفعلي.",
@@ -1173,8 +1124,6 @@ export default function SEOCompanyUAEClient() {
   const [isCaseSliderPaused, setIsCaseSliderPaused] = useState<boolean>(false);
 
   // حالات السلايدر الثاني: سلايدر آراء العملاء (Testimonials Slider)
-  const [activeTestimonialIndex, setActiveTestimonialIndex] = useState<number>(0);
-  const [isTestimonialPaused, setIsTestimonialPaused] = useState<boolean>(false);
 
   // حالات السلايدر الثالث: سلايدر مقارنة الموقع قبل وبعد السيو التقني (Before/After Interactive Slider)
   const [beforeAfterSliderPos, setBeforeAfterSliderPos] = useState<number>(52);
@@ -1221,13 +1170,6 @@ export default function SEOCompanyUAEClient() {
   }, [isCaseSliderPaused]);
 
   // تشغيل تلقائي لسلايدر آراء العملاء
-  useEffect(() => {
-    if (isTestimonialPaused) return;
-    const timer = setInterval(() => {
-      setActiveTestimonialIndex((prev) => (prev + 1) % TESTIMONIALS_SLIDES.length);
-    }, 5500);
-    return () => clearInterval(timer);
-  }, [isTestimonialPaused]);
 
   // دوال التحكم بفيديو الهيرو (vedio1.mp4)
   const toggleHeroVideoPlay = () => {
@@ -1730,7 +1672,7 @@ export default function SEOCompanyUAEClient() {
                     3. السيو للذكاء الاصطناعي (GEO & AEO)
                   </div>
                   <p className="mt-2 text-sm text-zinc-300 leading-relaxed">
-                    نؤهل صفحاتك لتكون المرجع الأول الذي تقتبسه نماذج ChatGPT و Gemini و Perplexity و Google AI Overviews عند ترشيح أفضل الشركات في الإمارات.
+                    نؤهل صفحاتك لتكون مرجعاً الذي تقتبسه نماذج ChatGPT و Gemini و Perplexity و Google AI Overviews عند ترشيح أفضل الشركات في الإمارات.
                   </p>
                 </div>
 
@@ -3061,83 +3003,24 @@ export default function SEOCompanyUAEClient() {
         </div>
       </section>
 
-      {/* =====================================================================
-          13. سلايدر آراء وتجارب العملاء في الإمارات (Testimonials Slider)
+            {/* =====================================================================
+          13. تقييمات العملاء: ما كتبه العملاء فعلاً على جوجل، لا شهادات مكتوبة
       ===================================================================== */}
-      <section
-        className="relative z-10 py-20 lg:py-28 border-b border-white/10"
-        onMouseEnter={() => setIsTestimonialPaused(true)}
-        onMouseLeave={() => setIsTestimonialPaused(false)}
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
-            <div>
-              <span className="inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1.5 text-xs font-bold text-blue-400">
-                ثقة عملائنا في دبي وأبوظبي والشارقة
-              </span>
-              <h2 className="mt-4 text-2xl sm:text-4xl font-black text-white">
-                ماذا يقول مديرو الشركات عن نتائج{" "}
-                <span className="text-blue-500">Unique SEO</span>؟
-              </h2>
-            </div>
-
-            <div className="flex items-center gap-2">
-              {TESTIMONIALS_SLIDES.map((_, idx) => (
-                <button
-                  key={idx}
-                  type="button"
-                  onClick={() => setActiveTestimonialIndex(idx)}
-                  aria-label={`عرض التقييم رقم ${idx + 1}`}
-                  className={`h-3 rounded-full transition-all ${
-                    activeTestimonialIndex === idx
-                      ? "w-10 bg-blue-500"
-                      : "w-3 bg-zinc-700 hover:bg-zinc-500"
-                  }`}
-                />
-              ))}
-            </div>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
-            {[
-              TESTIMONIALS_SLIDES[activeTestimonialIndex],
-              TESTIMONIALS_SLIDES[(activeTestimonialIndex + 1) % TESTIMONIALS_SLIDES.length],
-            ].map((item) => (
-              <div
-                key={item.id}
-                className="flex flex-col justify-between rounded-3xl border border-white/10 bg-gradient-to-b from-zinc-900/90 to-black p-6 sm:p-8"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-4">
-                    <div className="flex items-center gap-1 text-amber-400 text-sm">
-                      {"★★★★★"}
-                    </div>
-                    <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-300">
-                      {item.verifiedMetric}
-                    </span>
-                  </div>
-
-                  <p className="mt-5 text-sm sm:text-base leading-relaxed text-zinc-200">
-                    &ldquo;{item.quote}&rdquo;
-                  </p>
-                </div>
-
-                <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
-                  <div>
-                    <div className="font-black text-white text-sm sm:text-base">
-                      {item.authorName}
-                    </div>
-                    <div className="text-xs text-zinc-400">
-                      {item.role} — {item.companySector}
-                    </div>
-                  </div>
-                  <span className="rounded-lg bg-blue-600/20 border border-blue-500/30 px-3 py-1 text-xs font-bold text-blue-300">
-                    📍 {item.emirate}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
+      <section className="relative z-10 py-20 lg:py-28 border-b border-white/10">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-2xl sm:text-4xl font-black text-white">
+            تقييمات العملاء كما كتبوها
+          </h2>
+          <p className="mt-4 text-sm sm:text-base leading-relaxed text-slate-300">
+            لا نكتب شهادات عن أنفسنا. نعرض تقييمات العملاء كما كتبوها على جوجل،
+            بلقطات من ملف النشاط التجاري، داخل دراسات الحالة.
+          </p>
+          <a
+            href="/case-studies/amnkhaligi"
+            className="mt-8 inline-flex items-center justify-center rounded-2xl border border-cyan-500/40 bg-cyan-500/10 px-6 py-3 text-sm font-bold text-cyan-300 transition hover:bg-cyan-400 hover:text-black"
+          >
+            اقرأ دراسة الحالة وتقييمات العملاء
+          </a>
         </div>
       </section>
 

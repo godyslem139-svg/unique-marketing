@@ -378,7 +378,7 @@ const SIX_APP_SOLUTIONS: AppSolution[] = [
 const TECH_STACK_CARDS: TechStackCard[] = [
   {
     name: "Flutter (Dart)",
-    tag: "Best Speed & ROI",
+    tag: "Speed & ROI",
     bestFor: "Simultaneous Android & iOS apps from one codebase at 60 FPS.",
     points: [
       "Cuts development & maintenance costs by up to 45%",

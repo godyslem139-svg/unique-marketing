@@ -136,7 +136,7 @@ export const metadata: Metadata = {
     "تحسين محركات البحث للشركات والمصانع والمتاجر في الرياض: سيو تقني، وصفحات لكل حي أو قطاع، وملف نشاط موثّق على خرائط جوجل، ومحتوى عربي يخاطب عميل العاصمة.",
   keywords: [
     "شركة سيو في الرياض",
-    "أفضل شركة سيو في الرياض",
+    "شركة سيو في الرياض",
     "شركة تحسين محركات البحث في الرياض",
     "خبير سيو بالرياض",
     "خدمات سيو الرياض",
@@ -150,7 +150,7 @@ export const metadata: Metadata = {
     "أسعار السيو في الرياض",
     "تحسين الظهور في نتائج الذكاء الاصطناعي الرياض",
     "SEO Company Riyadh",
-    "Best SEO Agency in Riyadh",
+    "SEO Agency in Riyadh",
     "Local SEO Services Riyadh",
     "UNIQUE Digital Agency",
   ],
@@ -182,7 +182,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "شركة سيو في الرياض | أفضل شركة تحسين محركات البحث SEO بالرياض | Unique",
+    title: "شركة سيو في الرياض | شركة تحسين محركات البحث SEO بالرياض | Unique",
     description:
       "نتائج موثقة من Google Search Console لمضاعفة الزيارات والمبيعات العضوية للشركات والمصانع والمتاجر في العاصمة الرياض.",
   },
@@ -1017,7 +1017,7 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
 
 const RIYADH_SEMANTIC_KEYWORDS: string[] = [
   "شركة سيو في الرياض",
-  "أفضل شركة سيو في الرياض",
+  "شركة سيو في الرياض",
   "خبير سيو بالرياض",
   "شركة تحسين محركات البحث بالرياض",
   "سيو المتاجر الإلكترونية في الرياض",
@@ -1043,11 +1043,11 @@ const jsonLdSchemas = [
     "@type": "ProfessionalService",
     "@id": "https://www.uniquee-ws.com/SEOcompanyinRiyadh#agency",
     name: "Unique Digital Agency - شركة سيو في الرياض",
-    alternateName: "يونيك أفضل شركة تحسين محركات البحث SEO في الرياض",
+    alternateName: "يونيك شركة تحسين محركات البحث SEO في الرياض",
     url: "https://www.uniquee-ws.com/SEOcompanyinRiyadh",
     telephone: "+201270506511",
     description:
-      "أفضل شركة سيو في الرياض متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، المصانع، العيادات، العقارات، ومتاجر سلة وزد وشوبيفاي في الرياض.",
+      "شركة سيو في الرياض متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، المصانع، العيادات، العقارات، ومتاجر سلة وزد وشوبيفاي في الرياض.",
     geo: {
       "@type": "GeoCoordinates",
       latitude: 24.7136,

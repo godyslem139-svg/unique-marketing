@@ -8,7 +8,7 @@
  */
 const HERO_TITLE_EN: Record<string, string> = {
   "/en/WebsiteDesignCompanyKuwait":
-    "The Best Web Design Company in Kuwait | Get Your Professional Website Today",
+    "Web Design Company in Kuwait | Get Your Professional Website Today",
 };
 
 export function applyHeroTitleOverride<T>(page: T, path: string): T {

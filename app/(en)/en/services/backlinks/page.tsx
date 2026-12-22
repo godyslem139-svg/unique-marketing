@@ -693,7 +693,7 @@ function SectionHeader({
 
 export default function BacklinksServiceEnglishPage() {
   const heroWhatsapp = getWhatsAppUrl(
-    "Hello UNIQUE Digital Agency! I would like a free consultation to choose the best Backlinks package for my website."
+    "Hello UNIQUE Digital Agency! I would like a free consultation to choose Backlinks package for my website."
   );
 
   return (

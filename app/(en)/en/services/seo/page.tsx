@@ -363,7 +363,7 @@ const SIX_SEO_PILLARS: SeoPillar[] = [
     title: "AI Search Optimization (GEO & WebMCP)",
     subLabel: "ChatGPT • Perplexity • Google AI Overviews",
     summary:
-      "Prepare your brand and website to be the verified, cited recommendation whenever buyers ask ChatGPT, Perplexity, or Google AI Overviews for the best provider in your industry.",
+      "Prepare your brand and website to be the verified, cited recommendation whenever buyers ask ChatGPT, Perplexity, or Google AI Overviews for provider in your industry.",
     impact: "Gives you an early-mover advantage over competitors stuck in legacy SEO playbooks.",
     tasks: [
       "Entity SEO & connected Organization/Service Schema Knowledge Graph signals",

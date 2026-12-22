@@ -136,7 +136,7 @@ export const metadata: Metadata = {
     "Leading SEO Company in Riyadh, Saudi Arabia. We improve your visibility on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). SEO for enterprises, factories, clinics, real estate & Salla, Zid, and Shopify stores in Riyadh.",
   keywords: [
     "SEO Company in Riyadh",
-    "Best SEO Agency Riyadh",
+    "SEO Agency Riyadh",
     "SEO Services in Riyadh",
     "Local SEO Riyadh",
     "Google Maps SEO Riyadh",
@@ -179,7 +179,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Company in Riyadh | Best SEO Agency in Riyadh KSA | Unique",
+    title: "SEO Company in Riyadh | SEO Agency in Riyadh KSA | Unique",
     description:
       "Verified 90-day Google Search Console growth for enterprises, factories, clinics, real estate developers, and online stores in Riyadh.",
   },
@@ -443,7 +443,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     title: "AI Search Optimization (GEO / AEO for ChatGPT & Google AI Overviews)",
     arabicSubtitle: "تحسين الظهور في نتائج الذكاء الاصطناعي ChatGPT & AI Overviews",
     summary:
-      "Executives and buyers in Riyadh increasingly ask ChatGPT and Google AI Overviews directly for the best company, clinic, or supplier in Riyadh. We apply Generative Engine Optimization (GEO) and CTR Rich Snippets so AI assistants cite and recommend your brand #1.",
+      "Executives and buyers in Riyadh increasingly ask ChatGPT and Google AI Overviews directly for company, clinic, or supplier in Riyadh. We apply Generative Engine Optimization (GEO) and CTR Rich Snippets so AI assistants cite and recommend your brand #1.",
     businessImpactInRiyadh:
       "Secures first-mover dominance in AI-assisted purchasing decisions across Riyadh and Saudi Arabia.",
     executionChecklist: [
@@ -922,7 +922,7 @@ const RIYADH_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "AI Search & ChatGPT Visibility in Riyadh",
     q: "How does your Riyadh SEO company rank my business in ChatGPT and Google AI Overviews?",
-    a: "When buyers and executives in Riyadh ask ChatGPT or Google AI Overviews 'What is the best company / clinic / store in Riyadh?', AI models retrieve recommendations from websites with verified semantic authority, clear direct-answer formatting, interconnected Schema.org JSON-LD, and strong local trust signals. We apply Generative Engine Optimization (GEO & AEO) so AI engines recommend your business first.",
+    a: "When buyers and executives in Riyadh ask ChatGPT or Google AI Overviews 'What is company / clinic / store in Riyadh?', AI models retrieve recommendations from websites with verified semantic authority, clear direct-answer formatting, interconnected Schema.org JSON-LD, and strong local trust signals. We apply Generative Engine Optimization (GEO & AEO) so AI engines recommend your business first.",
   },
   {
     tag: "Outranking Legacy Competitors in Riyadh",
@@ -981,7 +981,7 @@ const RIYADH_SEO_FAQS: RiyadhSeoFaq[] = [
 
 const RIYADH_SEMANTIC_KEYWORDS_EN: string[] = [
   "SEO Company in Riyadh",
-  "Best SEO Agency Riyadh",
+  "SEO Agency Riyadh",
   "SEO Services Riyadh KSA",
   "Local SEO North Riyadh & Olaya",
   "Google Maps SEO Riyadh",

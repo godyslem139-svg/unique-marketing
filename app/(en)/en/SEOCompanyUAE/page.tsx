@@ -146,7 +146,7 @@ export const metadata: Metadata = {
     "Leading SEO Company in the UAE (Dubai, Abu Dhabi, Sharjah). We improve Google.ae visibility and organic revenue for Next.js, WordPress, Shopify, Salla & EasyOrder websites with Technical SEO, Multilingual SEO, AI Search (GEO), and verified Google Search Console results.",
   keywords: [
     "SEO Company in UAE",
-    "Best SEO Agency Dubai",
+    "SEO Agency Dubai",
     "SEO Services Abu Dhabi",
     "SEO Company Sharjah",
     "Search Engine Optimization UAE",
@@ -189,7 +189,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Company in UAE | Best SEO Agency in Dubai & Abu Dhabi | Unique",
+    title: "SEO Company in UAE | SEO Agency in Dubai & Abu Dhabi | Unique",
     description:
       "Verified Google Search Console growth for UAE enterprises, real estate portals, clinics, and e-commerce stores in Dubai, Abu Dhabi, and Sharjah.",
   },
@@ -368,7 +368,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
       "Writing persuasive, conversion-focused English & Arabic product descriptions that outrank generic competitor pages",
       "Implementing rich Product Schema displaying prices in UAE Dirhams (AED), stock availability, Tabby/Tamara options, and star ratings",
       "Resolving Shopify duplicate product URLs (/collections/ vs /products/) and faceted filter indexation waste",
-      "Building high-converting commercial blog clusters that capture shoppers researching the best products in the UAE",
+      "Building high-converting commercial blog clusters that capture shoppers researching products in the UAE",
     ],
     deliverables: [
       "Full E-Commerce Category & Keyword Architecture",
@@ -1625,7 +1625,7 @@ export default function UaeSeoEnglishPage() {
                 <p className="mt-4 text-sm leading-relaxed text-slate-200 sm:text-base">
                   High-net-worth buyers, expats, and corporate executives in Dubai
                   and Abu Dhabi increasingly ask AI assistants directly:
-                  &ldquo;What is the best company/clinic/store for [service] in
+                  &ldquo;What is company/clinic/store for [service] in
                   Dubai?&rdquo; At{" "}
                   <strong className="text-white">Unique Digital Agency</strong>, we
                   engineer your brand entities, interconnected JSON-LD schemas,
