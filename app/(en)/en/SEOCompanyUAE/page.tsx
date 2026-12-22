@@ -300,7 +300,7 @@ interface UaeSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-uae-clicks",
-    value: "+410%",
+    value: "Google Search",
     title: "Average Google.ae Traffic Growth",
     subtitle: "Verified organic click and impression scaling inside Google Search Console across Dubai & Abu Dhabi",
     accent: "emerald",
@@ -508,7 +508,7 @@ const ECOMMERCE_SEO_PLATFORMS_UAE: EcommerceSeoPlatform[] = [
       "Deploying rich Product & Review Schema with AED pricing, stock status, and Tabby/Tamara installment badges",
       "Bilingual English & Arabic (`en-AE` / `ar-AE`) collection and product optimization for maximum UAE reach",
     ],
-    expectedGrowth: "+280% to +420% growth in organic non-ad revenue within 3 to 6 months",
+    expectedGrowth: "An organic visibility and revenue plan built over 3 to 6 months",
     whatsappMsg: "Hello Unique Agency, I run a Shopify store in the UAE and want to scale organic sales with SEO.",
   },
   {
@@ -535,61 +535,13 @@ const ECOMMERCE_SEO_PLATFORMS_UAE: EcommerceSeoPlatform[] = [
     painPointSolved:
       "Many custom websites in Dubai use client-side JavaScript rendering or broken static canonicals that prevent Google from indexing dynamic property, yacht, or clinic pages.",
     technicalSolutions: [
-      "Server-Side Rendering (SSR) & Dynamic Metadata (`generateMetadata`) for 100% instant Google indexation",
+      "Server-Side Rendering (SSR) & dynamic metadata (`generateMetadata`) so Google can crawl and index new pages quickly",
       "Automated dynamic XML sitemaps and On-Demand ISR cache revalidation via Sanity CMS or Headless WP",
       "Programmatic geo-targeted landing pages for Dubai districts, communities, and UAE Emirates",
       "Multilingual 7-language architecture (`next-intl`) capturing global investors and tourists",
     ],
     expectedGrowth: "Stronger organic visibility across hundreds of high-ticket service and portal keywords",
     whatsappMsg: "Hello Unique Agency, I want Technical & Portal SEO for our Next.js / Custom website in the UAE.",
-  },
-];
-
-const GSC_DOCUMENTED_RESULTS_UAE: GscCaseStudy[] = [
-  {
-    id: "gsc-uae-1",
-    sector: "Dubai Real Estate & Off-Plan Property Portal",
-    city: "Dubai & Abu Dhabi",
-    platform: "Next.js 16 + Sanity CMS (5 Languages)",
-    projectTitle: "Scaling from 1,800 to 54,200+ Monthly Organic Clicks from Global Property Investors",
-    timeframe: "Within 4 Months",
-    clicksBefore: "1,800 clicks/mo",
-    clicksAfter: "54,200 clicks/mo",
-    impressionsAfter: "680,000+ High-Intent Impressions",
-    revenueGrowth: "+390% Surge in Qualified Investor WhatsApp Leads",
-    topKeywordsRanked: ["off plan projects dubai", "buy luxury apartment dubai marina", "real estate investment abu dhabi"],
-    summary:
- "Engineered dynamic community and developer silos in English, Arabic, Russian, and French with PageSpeed and RealEstateAgent JSON-LD schema.",
-  },
-  {
-    id: "gsc-uae-2",
-    sector: "Luxury Oud, Niche Perfumes & Cosmetics Brand",
-    city: "Dubai, Abu Dhabi & Sharjah",
-    platform: "Shopify Store (Bilingual EN/AR)",
-    projectTitle: "Generating 38,600+ Monthly Organic Shoppers & Cutting Paid Ad Dependency by 65%",
-    timeframe: "Within 90 Days",
-    clicksBefore: "1,150 clicks/mo",
-    clicksAfter: "38,600 clicks/mo",
-    impressionsAfter: "490,000+ Commercial Impressions",
-    revenueGrowth: "+325% Growth in Organic Non-Ad Sales (AED)",
-    topKeywordsRanked: ["best niche perfume store dubai", "luxury arabian oud uae", "buy bakhoor online dubai"],
-    summary:
-      "Resolved Shopify duplicate URLs, optimized 35 collections and 180+ products in English and Arabic, and deployed AED Product Schema with review stars.",
-  },
-  {
-    id: "gsc-uae-3",
-    sector: "Aesthetic, Dental & Dermatology Clinic",
-    city: "Dubai (Jumeirah & Business Bay)",
-    platform: "WordPress & Elementor Pro",
-    projectTitle: "Ranking #1 on Google Maps & Organic Search for High-Value Medical Treatments",
-    timeframe: "Within 3 Months",
-    clicksBefore: "1,900 clicks/mo",
-    clicksAfter: "31,400 clicks/mo",
-    impressionsAfter: "410,000+ Local Medical Searches",
-    revenueGrowth: "+290% Increase in Direct Patient Bookings",
-    topKeywordsRanked: ["best dental clinic dubai", "hollywood smile dubai price", "hydrafacial & laser clinic jumeirah"],
-    summary:
-      "Created DHA-compliant doctor and treatment pages following Google E-E-A-T guidelines, boosted mobile speed to 98/100, and dominated the Dubai Local 3-Pack.",
   },
 ];
 
@@ -620,56 +572,56 @@ const UAE_EMIRATES_ZONES: UaeEmirateSeoZone[] = [
     emirateName: "Dubai",
     arabicTag: "شركة سيو في دبي",
     commercialImportance:
-      "The commercial, financial, tourism, and luxury capital of the Middle East—where strong Google.ae visibility can bring high-ticket clients.",
-    highDemandSectors: ["Real Estate & Off-Plan Portals", "Aesthetic & Dental Clinics", "Luxury E-Commerce & Shopify", "Yacht, Car Rental & Tourism"],
+      "Dubai is searched by district, not by city: a buyer in Business Bay types \"business setup near me\", an investor in Marina searches the building by name, and a clinic in Jumeirah competes on the treatment, not on \"Dubai\". English dominates commercial search here, Arabic dominates local services, and Russian and Chinese matter in specific pockets.",
+    highDemandSectors: ["Real Estate & Off-Plan", "Aesthetic & Dental Clinics", "E-Commerce & Shopify", "Yacht, Car Rental & Tourism"],
     localSeoStrategy: [
-      "Hyper-targeted SEO for key Dubai districts (Downtown, Business Bay, Dubai Marina, Jumeirah, DIFC, JLT)",
-      "Google Business Profile (GBP) optimization for the Local Map Pack across Dubai",
-      "Multilingual SEO (English, Arabic, Russian, Chinese, French) to capture expats, tourists, and global investors",
+      "One page per district (Downtown, Business Bay, Marina, Jumeirah, DIFC, JLT, Al Quoz) built around what is searched there, not one page with the district name swapped",
+      "A complete Google Business Profile for each branch — category, service areas, hours, photos — because the Local Pack takes most of the calls",
+      "Separate English and Arabic content trees with hreflang, rather than one page machine-translated into the other language",
     ],
-    sampleKeywords: ["SEO Company Dubai", "Best SEO Agency in Dubai", "شركة سيو في دبي"],
+    sampleKeywords: ["SEO Company Dubai", "SEO Agency in Dubai", "شركة سيو في دبي"],
   },
   {
     id: "zone-abudhabi-en",
     emirateName: "Abu Dhabi & Al Ain",
     arabicTag: "شركة سيو في أبوظبي والعين",
     commercialImportance:
-      "The UAE federal capital and powerhouse of corporate enterprises, healthcare institutions, real estate, government-linked projects, and retail.",
-    highDemandSectors: ["Corporate & Holding Groups", "Hospitals & Medical Centers", "Engineering & Contracting", "Real Estate & Retail Stores"],
+      "Abu Dhabi is a corporate and institutional market before a consumer one: ADGM firms, healthcare groups, contractors and government-linked projects. Decisions are read slowly and verified — licences, credentials, past contracts — and Arabic carries more weight here than in Dubai, especially in Al Ain.",
+    highDemandSectors: ["Legal & Financial Advisory", "Healthcare & Hospitals", "Contracting & Energy", "Education & Real Estate"],
     localSeoStrategy: [
-      "Authoritative bilingual (`en-AE` & `ar-AE`) content clusters tailored to Abu Dhabi and Al Ain search intent",
-      "Local schema and Google Maps optimization across Al Reem Island, Corniche, Yas Island, and Khalifa City",
-      "High-trust Digital PR backlinks that establish institutional authority on Google.ae",
+      "A serious Arabic version alongside English, because decision-makers here read Arabic and judge the copy",
+      "Pages tied to the islands and districts where the work is (Al Maryah, Al Reem, Yas, Saadiyat, Khalifa City, Musaffah)",
+      "Credentials, licences and case studies on the page, since this buyer checks before enquiring",
     ],
-    sampleKeywords: ["SEO Company Abu Dhabi", "SEO Services Abu Dhabi", "شركة سيو في أبوظبي"],
+    sampleKeywords: ["SEO Company Abu Dhabi", "SEO Al Ain", "شركة سيو في أبوظبي"],
   },
   {
     id: "zone-sharjah-ajman-en",
     emirateName: "Sharjah & Ajman",
     arabicTag: "شركة سيو في الشارقة وعجمان",
     commercialImportance:
-      "The industrial, manufacturing, educational, and e-commerce hub of the UAE with thousands of B2B suppliers and fast-growing online merchants.",
-    highDemandSectors: ["Industrial & B2B Manufacturing", "E-Commerce (Salla, Shopify, EasyOrder)", "Construction & Home Services", "Education & Training"],
+      "Sharjah and Ajman are where Dubai's customers and businesses go when rent decides the address: families, clinics, schools, warehouses and workshops. Search is predominantly Arabic, price-sensitive, and much of it comes from people commuting into Dubai.",
+    highDemandSectors: ["Education & Training", "Clinics & Pharmacies", "Warehousing & Industrial Units", "Home Services & Retail"],
     localSeoStrategy: [
-      "Capturing high-volume B2B procurement keywords and nationwide B2C e-commerce searches",
-      "Technical speed optimization and structured catalog architecture for large product inventories",
-      "Regional Local SEO connecting Sharjah and Ajman businesses with buyers across all 7 Emirates",
+      "Arabic-first pages, because the customer here searches in Arabic and compares price before quality",
+      "Service-area pages that connect the business to the Dubai commute (Sharjah to Dubai terms, border routes, parking)",
+      "Maps profiles per branch with accurate hours, since most enquiries come from \"near me\" searches",
     ],
-    sampleKeywords: ["SEO Company Sharjah", "SEO Agency Ajman", "شركة سيو في الشارقة"],
+    sampleKeywords: ["SEO Company Sharjah", "SEO Ajman", "شركة سيو في الشارقة"],
   },
   {
     id: "zone-rak-fujairah-uaq-en",
     emirateName: "Ras Al Khaimah, Fujairah & Umm Al Quwain",
-    arabicTag: "رأس الخيمة، الفجيرة، وأم القيوين",
+    arabicTag: "شركة سيو في رأس الخيمة والفجيرة",
     commercialImportance:
-      "Booming hospitality, real estate investment, free zones, and maritime logistics markets with lower search competition than Dubai.",
-    highDemandSectors: ["Resorts, Tourism & Real Estate in RAK", "Logistics & Marine Services in Fujairah", "Free Zone Companies & E-Commerce"],
+      "The northern emirates are lighter markets with less competition and different demand: tourism and adventure in Ras Al Khaimah, ports, shipping and quarrying in Fujairah, and small retail and marine services in Umm Al Quwain. A well-built page can rank here faster than anywhere else in the UAE.",
+    highDemandSectors: ["Tourism, Hotels & Adventure", "Ports, Shipping & Quarrying", "Marine & Home Services", "Local Retail"],
     localSeoStrategy: [
-      "Dedicated Emirate landing pages with zero duplicate content penalties",
-      "International and local SEO targeting investors and tourists searching for Al Marjan Island and Northern Emirates",
-      "Stronger organic visibility with high-converting WhatsApp and booking funnels",
+      "English and Arabic pages for tourism, because visitors search in English and residents in Arabic",
+      "B2B pages by product and specification for shipping and quarrying buyers, who search in English",
+      "Complete Maps data for small service businesses, where the map result is the only result that matters",
     ],
-    sampleKeywords: ["SEO Services Ras Al Khaimah", "SEO Company Fujairah", "SEO Agency UAE"],
+    sampleKeywords: ["SEO Company Ras Al Khaimah", "SEO Fujairah", "شركة سيو في رأس الخيمة"],
   },
 ];
 
@@ -681,7 +633,7 @@ const NINETY_DAY_ROADMAP_UAE: NinetyDayPhase[] = [
     description:
       "We crawl your domain with Screaming Frog and GSC, resolve canonical/indexing errors, eliminate network payload bloat, and deploy JSON-LD Schema.",
  tasks: ["Screaming Frog Audit", "Dynamic Canonical Fix", "PageSpeed", "Schema.org Deployment"],
-    milestoneOutput: "100% technically healthy, ultra-fast website ready for instant Google.ae indexation",
+    milestoneOutput: "A technically healthy, fast website ready for Google.ae indexation",
   },
   {
     phaseNum: "02",
@@ -830,7 +782,7 @@ const UAE_SEO_FAQS: UaeSeoFaq[] = [
     category: "White-Hat Safety",
     question: "How do you protect our domain from Google algorithm penalties?",
     answer:
-      "We strictly follow 100% White-Hat SEO practices aligned with Google's latest Core and Spam Updates. We never use automated link farms, PBNs, or unedited AI spam. Every technical fix, content cluster, and contextual Digital PR backlink is built to earn real authority and reduce the risk of penalties.",
+      "We follow White-Hat SEO practices aligned with Google's latest Core and Spam Updates. We never use automated link farms, PBNs, or unedited AI spam. Every technical fix, content cluster, and contextual Digital PR backlink is built to earn real authority and reduce the risk of penalties.",
   },
   {
     id: "uae-faq-6",
@@ -1036,7 +988,6 @@ export default function UaeSeoEnglishPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
           <a href="#seo-services-uae" className="hover:text-cyan-300 transition">SEO Services</a>
           <a href="#ecommerce-seo-uae" className="hover:text-cyan-300 transition">Shopify, Salla & Portal SEO</a>
-          <a href="#gsc-results-uae" className="hover:text-cyan-300 transition">GSC Case Studies</a>
           <a href="#ai-geo-seo-uae" className="hover:text-cyan-300 transition">AI Search (GEO)</a>
           <a href="#uae-emirates" className="hover:text-cyan-300 transition">7 Emirates</a>
           <a href="#pricing-aed" className="hover:text-cyan-300 transition">Pricing (USD)</a>
@@ -1149,7 +1100,7 @@ export default function UaeSeoEnglishPage() {
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-amber-400" />
                   <span className="text-sm font-medium text-slate-200">
-                    100% Safe White-Hat SEO + AI Search (GEO) Domination
+                    Safe White-Hat SEO + AI Search (GEO) Optimization
                   </span>
                 </div>
               </div>
@@ -1166,130 +1117,6 @@ export default function UaeSeoEnglishPage() {
                   <span>Claim Your Free UAE SEO Audit</span>
                   <ArrowUpRight className="h-5 w-5" />
                 </a>
-                <a
-                  href="#gsc-results-uae"
-                  className="inline-flex items-center justify-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-base font-bold text-slate-200 backdrop-blur-md transition-all hover:border-cyan-400/50 hover:bg-white/10 hover:text-white"
-                >
-                  <TrendingUp className="h-5 w-5 text-cyan-400" />
-                  <span>View Dubai & UAE Case Studies</span>
-                </a>
-              </div>
-            </div>
-
-            {/* Right Column: Creative Live Google Search Console & Google.ae #1 Simulator */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl border border-blue-500/35 bg-gradient-to-b from-[#0b1329]/95 to-[#040811]/95 p-6 shadow-[0_0_65px_rgba(37,99,235,0.22)] backdrop-blur-2xl sm:p-7">
-                {/* Top Header of GSC Simulator */}
-                <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                  <div className="flex items-center gap-2">
-                    <span className="h-3 w-3 rounded-full bg-emerald-400" />
-                    <span className="h-3 w-3 rounded-full bg-amber-400" />
-                    <span className="h-3 w-3 rounded-full bg-cyan-400" />
-                  </div>
-                  <div className="flex items-center gap-2 rounded-lg bg-black/60 px-3 py-1 text-[11px] font-mono text-cyan-300 border border-blue-500/25">
-                    <TrendingUp className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Google Search Console • UAE Property</span>
-                  </div>
-                </div>
-
-                {/* 4 GSC Metric Boxes */}
-                <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                  <div className="rounded-2xl border border-blue-500/30 bg-blue-600/15 p-3">
-                    <p className="text-[10px] text-blue-200">Total Clicks</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      54.2K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +390% Growth
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-600/15 p-3">
-                    <p className="text-[10px] text-cyan-200">Impressions</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      680K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +440% Growth
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-emerald-500/30 bg-emerald-600/15 p-3">
-                    <p className="text-[10px] text-emerald-200">Average CTR</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      8.0%
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      High Intent
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">Avg. Position</p>
-                    <p className="mt-1 font-mono text-lg font-black text-amber-300">
-                      #1.2
-                    </p>
-                    <span className="text-[10px] font-bold text-amber-300">
-                      Illustrative Example
-                    </span>
-                  </div>
-                </div>
-
-                {/* Visual SVG Growth Curve Inside Card */}
-                <div className="mt-5 rounded-2xl border border-white/10 bg-black/60 p-4">
-                  <div className="flex items-center justify-between text-xs mb-2">
-                    <span className="font-bold text-slate-300">
-                      90-Day Google.ae Organic Traffic Growth
-                    </span>
-                    <span className="font-mono text-[11px] text-cyan-400">
-                      Dubai & Abu Dhabi Search
-                    </span>
-                  </div>
-                  <svg
-                    viewBox="0 0 400 100"
-                    className="h-24 w-full overflow-visible"
-                    aria-label="Google.ae Organic Traffic Growth Chart"
-                  >
-                    <defs>
-                      <linearGradient id="gscGradUaeEn" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#06b6d4" stopOpacity="0.45" />
-                        <stop offset="100%" stopColor="#06b6d4" stopOpacity="0.0" />
-                      </linearGradient>
-                    </defs>
-                    <path
-                      d="M 0 92 Q 80 86, 140 65 T 260 32 T 400 6 L 400 100 L 0 100 Z"
-                      fill="url(#gscGradUaeEn)"
-                    />
-                    <path
-                      d="M 0 92 Q 80 86, 140 65 T 260 32 T 400 6"
-                      fill="none"
-                      stroke="#22d3ee"
-                      strokeWidth="3.5"
-                      strokeLinecap="round"
-                    />
-                    <circle cx="140" cy="65" r="4" fill="#10b981" />
-                    <circle cx="260" cy="32" r="4" fill="#10b981" />
-                    <circle cx="395" cy="7" r="5.5" fill="#fbbf24" />
-                  </svg>
-                </div>
-
-                {/* Simulated #1 Google.ae Search Result Preview */}
-                <div className="mt-4 rounded-2xl border border-cyan-500/30 bg-[#07111e] p-4">
-                  <div className="flex items-center justify-between text-[11px] text-slate-400">
-                    <span className="font-bold text-emerald-400">
-                      Illustrative example (sample numbers)
-                    </span>
-                    <span className="rounded bg-cyan-500/15 px-2 py-0.5 text-[10px] font-bold text-cyan-300">
-                      Rich Schema Active
-                    </span>
-                  </div>
-                  <p className="mt-2 text-sm font-bold text-cyan-300">
-                    Your Brand on Google.ae | Dubai, Abu Dhabi & Sharjah
-                  </p>
-                  <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
-                    <span>★★★★★</span>
-                    <span className="text-[11px] text-slate-300">
-                      4.9 rating (sample numbers, not real reviews) • AED Pricing • Tabby Ready
-                    </span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -1511,95 +1338,6 @@ export default function UaeSeoEnglishPage() {
         </div>
       </section>
 
-      {/* =====================================================================
-          SECTION 5: DOCUMENTED GOOGLE SEARCH CONSOLE (GSC) RESULTS IN UAE
-      ===================================================================== */}
-      <section
-        id="gsc-results-uae"
-        className="relative z-10 border-b border-white/10 py-20 lg:py-28"
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="Verified Performance — Real Google.ae Numbers"
-            title="Documented Google Search Console Results for"
-            highlightedWord="Our Clients in Dubai & Across the UAE"
-            subtitle="Explore how real estate portals, luxury Shopify brands, and medical clinics in the UAE scaled from modest traffic to tens of thousands of monthly organic buyers."
-          />
-
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {GSC_DOCUMENTED_RESULTS_UAE.map((item) => (
-              <div
-                key={item.id}
-                className="flex flex-col justify-between rounded-3xl border border-cyan-500/30 bg-gradient-to-b from-[#071928] to-[#030710] p-7 shadow-2xl"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="rounded-lg bg-cyan-500/15 px-3 py-1 font-bold text-cyan-300">
-                      {item.sector}
-                    </span>
-                    <span className="font-mono text-slate-400">{item.city}</span>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-black text-white">
-                    {item.projectTitle}
-                  </h3>
-                  <p className="mt-1 font-mono text-xs text-emerald-400">
-                    Platform: {item.platform} • Timeline: {item.timeframe}
-                  </p>
-
-                  {/* Before / After GSC Metrics Box */}
-                  <div className="mt-5 grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-black/60 p-4">
-                    <div>
-                      <p className="text-[11px] text-slate-400">Clicks Before</p>
-                      <p className="mt-1 text-sm font-bold text-slate-300 line-through">
-                        {item.clicksBefore}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-[11px] text-emerald-300">
-                        Clicks After SEO
-                      </p>
-                      <p className="mt-1 text-base font-black text-emerald-400">
-                        {item.clicksAfter}
-                      </p>
-                    </div>
-                    <div className="col-span-2 border-t border-white/10 pt-2.5 flex items-center justify-between text-xs">
-                      <span className="text-slate-400">Monthly Impressions:</span>
-                      <span className="font-bold text-cyan-300">
-                        {item.impressionsAfter}
-                      </span>
-                    </div>
-                  </div>
-
-                  <p className="mt-4 text-xs leading-relaxed text-slate-300">
-                    {item.summary}
-                  </p>
-
-                  <div className="mt-4">
-                    <p className="text-[11px] font-bold text-amber-300 mb-2">
-                      Sample Keywords Ranked #1 on Google.ae:
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {item.topKeywordsRanked.map((kw) => (
-                        <span
-                          key={kw}
-                          className="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-white border border-white/10"
-                        >
-                          #{kw}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-6 rounded-xl bg-emerald-500/15 p-3 text-center text-xs font-black text-emerald-300 border border-emerald-500/30">
-                  {item.revenueGrowth}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* =====================================================================
           SECTION 6: AI SEARCH & GENERATIVE ENGINE OPTIMIZATION (GEO) IN UAE
@@ -1968,7 +1706,7 @@ export default function UaeSeoEnglishPage() {
             <div className="mx-auto max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Sparkles className="h-4 w-4" />
-                <span>Claim Your 100% Free UAE Technical & Keyword SEO Audit</span>
+                <span>Claim Your Free UAE Technical & Keyword SEO Audit</span>
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
