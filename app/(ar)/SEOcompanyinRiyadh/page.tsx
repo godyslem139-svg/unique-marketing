@@ -681,7 +681,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
   {
     id: "rsec-clinics",
     sectorName: "العيادات الطبية، الأسنان، التجميل، والجلدية بالرياض",
-    projectsCount: "+80 عيادة ومجمع",
+    projectsCount: "عيادة ومجمع",
     avgGrowth: "+320% حجوزات مواعيد",
     description: "تصدر بحث المرضى في الملقا، العليا، الياسمين، والتحلية عن إجراءات الأسنان، الليزر، والجلدية.",
     keySeoFocus: ["صفحات الأطباء والخدمات", "خرائط قوقل الرياض", "معايير E-E-A-T الطبية"],
@@ -690,7 +690,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
   {
     id: "rsec-realestate-contracting",
     sectorName: "العقارات، المقاولات، الهناجر، الساندوتش بانل، والمظلات",
-    projectsCount: "+90 شركة ومطور",
+    projectsCount: "شركة ومطور",
     avgGrowth: "+440% اتصالات وعروض أسعار",
     description: "السيطرة على كلمات الشقق والفلل في شمال الرياض، وكلمات المقاولات والمستودعات بالصناعية والسلي.",
     keySeoFocus: ["صفحات أحياء الرياض", "معارض مشاريع سريعة", "كلمات B2B والمناقصات"],
@@ -699,7 +699,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
   {
     id: "rsec-ecommerce",
     sectorName: "المتاجر الإلكترونية في الرياض (سلة، زد، شوبيفاي)",
-    projectsCount: "+120 متجر وبراند",
+    projectsCount: "متجر وبراند",
     avgGrowth: "+375% مبيعات عضوية",
     description: "مضاعفة الطلبات اليومية من قوقل للعطور، العود، العبايات، الأثاث، القهوة المختصة، والإلكترونيات.",
     keySeoFocus: ["Product Schema بالريال", "هيكلة التصنيفات", "معالجة تكرار الفلاتر"],
@@ -708,7 +708,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
   {
     id: "rsec-factories-b2b",
     sectorName: "المصانع، التوريدات الصناعية، والشركات اللوجستية بالرياض",
-    projectsCount: "+55 مصنع وشركة",
+    projectsCount: "مصنع وشركة",
     avgGrowth: "+310% عقود B2B",
     description: "استقطاب مديري المشتريات والشركات الباحثين عن مصانع وموردين في المدينة الصناعية الثانية والثالثة.",
     keySeoFocus: ["كتالوجات فنية B2B", "نماذج RFQ سريعة", "سلطة دومين عالية"],
@@ -717,7 +717,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
   {
     id: "rsec-law-finance",
     sectorName: "مكاتب المحاماة، الاستشارات المالية، وتأسيس الشركات",
-    projectsCount: "+50 مكتب وشركة",
+    projectsCount: "مكتب وشركة",
     avgGrowth: "+285% استشارات وعقود",
     description: "بناء مرجعية قانونية واستشارية تتصدر بحث المستثمرين والشركات في العليا ومركز الملك عبدالله المالي KAFD.",
     keySeoFocus: ["محتوى قانوني ومالي موثوق", "عناقيد موضوعية", "استهداف المستثمرين"],
@@ -726,7 +726,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
   {
     id: "rsec-hospitality-events",
     sectorName: "المطاعم، الكافيهات، الفنادق، وتنظيم الفعاليات بالرياض",
-    projectsCount: "+65 علامة وجهة",
+    projectsCount: "علامة وجهة",
     avgGrowth: "+340% حجوزات وزيارات",
     description: "تصدر خرائط قوقل وبحث الفعاليات والضيافة والسياحة في مواسم الرياض والدرعية وشمال الرياض.",
  keySeoFocus: ["خرائط قوقل للفروع", "سيو متعدد اللغات", "سرعة جوال "],

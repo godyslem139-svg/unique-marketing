@@ -645,7 +645,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-clinics",
     sectorName: "العيادات الطبية، الأسنان، الجلدية والتجميل في جدة",
-    projectsCount: "+65 عيادة ومجمع",
+    projectsCount: "عيادة ومجمع",
  avgGrowth: " حجوزات مواعيد",
     description: "تصدر بحث المرضى في التحلية، الروضة، والسلامة عن خدمات الأسنان، الليزر، الفيلر، والجلدية.",
     keySeoFocus: ["صفحات الأطباء والخدمات", "خرائط قوقل جدة", "معايير E-E-A-T الطبية"],
@@ -654,7 +654,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-contracting",
     sectorName: "شركات المقاولات، المظلات، السواتر، الساندوتش بانل والهناجر",
-    projectsCount: "+75 شركة ومؤسسة",
+    projectsCount: "شركة ومؤسسة",
  avgGrowth: " اتصالات وطلبات تسعير",
     description: "السيطرة على كلمات الإنشاءات، المظلات، الساندوتش بانل، والمستودعات في جدة ومكة.",
  keySeoFocus: ["صفحات خدمات محلية", "معارض أعمال وفيديو", "سرعة جوال "],
@@ -663,7 +663,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-ecommerce",
     sectorName: "المتاجر الإلكترونية في جدة (سلة، زد، شوبيفاي)",
-    projectsCount: "+95 متجر إلكتروني",
+    projectsCount: "متجر إلكتروني",
  avgGrowth: " مبيعات عضوية",
     description: "مضاعفة الطلبات اليومية من جوجل للعطور، الأزياء، العبايات، الإلكترونيات، والهدايا.",
     keySeoFocus: ["Product Schema بالريال", "هيكلة الأقسام", "معالجة تكرار الفلاتر"],
@@ -672,7 +672,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-realestate",
     sectorName: "التطوير العقاري، شقق التمليك، والتصميم الداخلي بجدة",
-    projectsCount: "+50 شركة عقارية",
+    projectsCount: "شركة عقارية",
  avgGrowth: " عملاء ومستثمرون",
     description: "تصدر كلمات شراء الشقق والفلل في أبحر، الشاطئ، وشمال جدة بالإضافة لشركات الديكور والتشطيب.",
     keySeoFocus: ["صفحات أحياء جدة", "كتالوجات المشاريع", "استهداف كلمات التمليك"],
@@ -681,7 +681,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-tourism-yachts",
     sectorName: "المنتجعات البحرية، الفنادق، تأجير اليخوت والسيارات، والعمرة",
-    projectsCount: "+45 شركة ومنتجع",
+    projectsCount: "شركة ومنتجع",
  avgGrowth: " حجوزات مباشرة",
     description: "استقطاب السياح والزوار والمعتمرين عبر سيو محلي ودولي متعدد اللغات في جدة ومكة.",
     keySeoFocus: ["سيو متعدد اللغات", "خرائط الكورنيش وأبحر", "سرعة الحجز الفوري"],
@@ -690,7 +690,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-logistics",
     sectorName: "شركات الشحن، التخليص الجمركي، والخدمات اللوجستية",
-    projectsCount: "+35 شركة لوجستية",
+    projectsCount: "شركة لوجستية",
  avgGrowth: " عقود شركات B2B",
     description: "تصدر بحث التجار والمستوردين الباحثين عن تخليص جمركي وشحن ومستودعات في ميناء جدة الإسلامي.",
     keySeoFocus: ["كلمات B2B الصناعية", "نماذج طلب عروض أسعار", "سلطة دومين عالية"],

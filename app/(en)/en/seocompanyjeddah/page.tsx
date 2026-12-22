@@ -618,7 +618,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-en-clinics",
     sectorName: "Dental, Dermatology & Cosmetic Clinics in Jeddah",
-    projectsCount: "+65 Clinics & Centers",
+    projectsCount: "Clinics & Centers",
     avgGrowth: "Patient Bookings from Google",
     description: "Targeting high-value treatment searches in Tahlia, Al Rawdah, and Al Salamah across Google Search and Maps.",
     keySeoFocus: ["Doctor & Treatment Silos", "Jeddah Maps 3-Pack", "Healthcare E-E-A-T"],
@@ -627,7 +627,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-en-contracting",
     sectorName: "General Contracting, Shades, Sandwich Panel & Steel Hangars",
-    projectsCount: "+75 Contracting Firms",
+    projectsCount: "Contracting Firms",
     avgGrowth: "RFQ & Calls from Google",
     description: "Dominating construction, shade structures, sandwich panel, and warehouse keywords in Jeddah & Makkah.",
  keySeoFocus: ["Localized Service Pages", "Fast Project Galleries", " Mobile Speed"],
@@ -636,7 +636,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-en-ecommerce",
     sectorName: "E-Commerce Stores in Jeddah (Salla, Zid, Shopify)",
-    projectsCount: "+95 Online Stores",
+    projectsCount: "Online Stores",
     avgGrowth: "Organic Orders from Google",
     description: "Scaling daily non-ad orders for perfumes, abayas, fashion, electronics, and specialty retail.",
     keySeoFocus: ["SAR Product Schema", "Category Architecture", "Duplicate Filter Fix"],
@@ -645,7 +645,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-en-realestate",
     sectorName: "Real Estate Development, Property Sales & Interior Design",
-    projectsCount: "+50 Property Brands",
+    projectsCount: "Property Brands",
     avgGrowth: "Investor Leads from Google",
     description: "Capturing apartment, villa, and commercial property buyers in Obhur, Al Shati, and North Jeddah.",
     keySeoFocus: ["Jeddah District Pages", "Project Catalogs", "Bilingual Investor SEO"],
@@ -654,7 +654,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-en-tourism",
     sectorName: "Beach Resorts, Hotels, Yacht Charter, Car Rental & Umrah",
-    projectsCount: "+45 Hospitality Brands",
+    projectsCount: "Hospitality Brands",
     avgGrowth: "Direct Bookings from Google",
     description: "Attracting domestic and international tourists and pilgrims across Jeddah Corniche, Obhur, and Makkah.",
     keySeoFocus: ["Multilingual SEO", "Corniche & Obhur Maps", "Direct Booking Funnels"],
@@ -663,7 +663,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
   {
     id: "jsec-en-logistics",
     sectorName: "Freight Forwarding, Customs Clearance & Port Logistics",
-    projectsCount: "+35 Logistics Firms",
+    projectsCount: "Logistics Firms",
     avgGrowth: "B2B Contracts from Google",
     description: "Reaching importers and corporations searching for customs clearance and warehousing at Jeddah Islamic Port.",
     keySeoFocus: ["B2B Industrial Keywords", "RFQ Lead Forms", "High Domain Authority"],
@@ -1578,7 +1578,7 @@ export default function JeddahSeoEnglishPage() {
           {/* 6 Jeddah Economic Sectors Grid */}
           <div id="jeddah-sectors" className="mt-20 scroll-mt-24">
             <h3 className="text-center text-2xl font-black text-white sm:text-3xl mb-10">
-              High-Growth Economic Sectors We Dominate in Jeddah
+              Economic Sectors We Work With in Jeddah
             </h3>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {JEDDAH_12_SECTORS.map((sec) => (
@@ -1849,7 +1849,7 @@ export default function JeddahSeoEnglishPage() {
           {/* Jeddah Semantic Keywords Cloud */}
           <div className="mt-14 rounded-3xl border border-white/10 bg-black/50 p-7 text-center">
             <h3 className="text-base font-black text-white">
-              Core Search Queries & Semantic Entities We Dominate in Jeddah & Makkah
+              Core Search Queries & Semantic Entities in Jeddah & Makkah
             </h3>
             <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
               {JEDDAH_SEMANTIC_KEYWORDS_EN.map((kw) => (
