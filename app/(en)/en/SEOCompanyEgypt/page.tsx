@@ -1248,7 +1248,6 @@ export default function EgyptSeoEnglishPage() {
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1] mb-6">
-                Top{" "}
                 <span className="bg-gradient-to-r from-blue-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
                   SEO Company in Egypt
                 </span>{" "}
