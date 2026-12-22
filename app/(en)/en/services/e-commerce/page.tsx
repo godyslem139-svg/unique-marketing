@@ -706,7 +706,7 @@ export default function EcommerceServiceEnPage() {
           language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="Page sections"
-        className="border-b border-neutral-900/90 bg-[#000000]"
+        className="border-b border-neutral-900/90"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
           <a href="#pillars" className="hover:text-cyan-300 transition">Store Pillars</a>
