@@ -935,7 +935,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/en/seocompanyjeddah",
     telephone: "+201270506511",
     description:
-      "Leading SEO Company in Jeddah specializing in Technical SEO, Google Maps Local Pack domination, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Jeddah and Makkah.",
+      "SEO Company in Jeddah specializing in Technical SEO, Google Maps Local Pack domination, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Jeddah and Makkah.",
     geo: {
       "@type": "GeoCoordinates",
       latitude: 21.5433,

@@ -137,7 +137,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Egypt | Google & AI Search Visibility — UNIQUE",
   description:
-    "Top SEO company in Egypt delivering Search Console-verified growth, Google Maps Local 3-Pack rankings, WooCommerce/Shopify e-commerce SEO, and AI Search (GEO) across Cairo & Alexandria. Transparent USD packages starting at $250/month.",
+    "SEO company in Egypt delivering Search Console-verified growth, Google Maps Local 3-Pack rankings, WooCommerce/Shopify e-commerce SEO, and AI Search (GEO) across Cairo & Alexandria. Transparent USD packages starting at $250/month.",
   keywords: [
     "SEO Company in Egypt",
     "SEO Agency Egypt",

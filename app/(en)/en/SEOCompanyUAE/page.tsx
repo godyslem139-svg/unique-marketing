@@ -143,7 +143,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company UAE | SEO Agency for Google.ae Visibility | Unique",
   description:
-    "Leading SEO Company in the UAE (Dubai, Abu Dhabi, Sharjah). We improve Google.ae visibility and organic revenue for Next.js, WordPress, Shopify, Salla & EasyOrder websites with Technical SEO, Multilingual SEO, AI Search (GEO), and verified Google Search Console results.",
+    "SEO Company in the UAE (Dubai, Abu Dhabi, Sharjah). We improve Google.ae visibility and organic revenue for Next.js, WordPress, Shopify, Salla & EasyOrder websites with Technical SEO, Multilingual SEO, AI Search (GEO), and verified Google Search Console results.",
   keywords: [
     "SEO Company in UAE",
     "SEO Agency Dubai",
@@ -854,7 +854,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/en/SEOCompanyUAE",
     telephone: "+201270506511",
     description:
-      "Leading SEO Company in the UAE specializing in Technical SEO, Multilingual SEO (up to 7 languages), E-Commerce SEO (Shopify, WooCommerce, Salla), Local SEO, and AI Search Optimization (GEO) across Dubai, Abu Dhabi, and Sharjah.",
+      "SEO Company in the UAE specializing in Technical SEO, Multilingual SEO (up to 7 languages), E-Commerce SEO (Shopify, WooCommerce, Salla), Local SEO, and AI Search Optimization (GEO) across Dubai, Abu Dhabi, and Sharjah.",
     areaServed: [
       { "@type": "City", name: "Dubai" },
       { "@type": "City", name: "Abu Dhabi" },

@@ -144,7 +144,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Saudi Arabia | Riyadh & Jeddah | Unique",
   description:
-    "Leading SEO Company in Saudi Arabia (Riyadh, Jeddah, Dammam). We scale organic traffic and sales for Salla, Zid, Shopify, WordPress & Next.js websites with technical SEO, AI search optimization (GEO), and verified Google Search Console results.",
+    "SEO Company in Saudi Arabia (Riyadh, Jeddah, Dammam). We scale organic traffic and sales for Salla, Zid, Shopify, WordPress & Next.js websites with technical SEO, AI search optimization (GEO), and verified Google Search Console results.",
   keywords: [
     "SEO Company in Saudi Arabia",
     "SEO Agency Saudi Arabia",
@@ -862,7 +862,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/en/SEOCompanySaudiArabia",
     telephone: "+201270506511",
     description:
-      "Leading SEO Company in Saudi Arabia specializing in Technical SEO, E-Commerce SEO (Salla, Zid, Shopify), Local SEO, and AI Search Optimization (GEO) across Riyadh, Jeddah, and Dammam.",
+      "SEO Company in Saudi Arabia specializing in Technical SEO, E-Commerce SEO (Salla, Zid, Shopify), Local SEO, and AI Search Optimization (GEO) across Riyadh, Jeddah, and Dammam.",
     areaServed: [
       { "@type": "City", name: "Riyadh" },
       { "@type": "City", name: "Jeddah" },

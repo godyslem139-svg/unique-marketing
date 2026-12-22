@@ -133,7 +133,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Riyadh | SEO & AI Search Experts | Unique",
   description:
-    "Leading SEO Company in Riyadh, Saudi Arabia. We improve your visibility on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). SEO for enterprises, factories, clinics, real estate & Salla, Zid, and Shopify stores in Riyadh.",
+    "SEO Company in Riyadh, Saudi Arabia. We improve your visibility on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). SEO for enterprises, factories, clinics, real estate & Salla, Zid, and Shopify stores in Riyadh.",
   keywords: [
     "SEO Company in Riyadh",
     "SEO Agency Riyadh",
@@ -1011,7 +1011,7 @@ const jsonLdSchemas = [
     url: "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh",
     telephone: "+201270506511",
     description:
-      "Leading SEO Company in Riyadh specializing in Technical SEO, Google Maps Local Pack domination, B2B & Industrial SEO, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Riyadh.",
+      "SEO Company in Riyadh specializing in Technical SEO, Google Maps Local Pack domination, B2B & Industrial SEO, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Riyadh.",
     geo: {
       "@type": "GeoCoordinates",
       latitude: 24.7136,
