@@ -811,7 +811,7 @@ const NINETY_DAY_ROADMAP_RIYADH: NinetyDayPhase[] = [
     description:
       "نفحص موقعك بالكامل عبر Screaming Frog، نصلح أخطاء الأرشفة والـ Canonical، ونرفع سرعة الموقع على الجوال إلى 99/100.",
     tasks: ["فحص تقني شامل", "ضبط Canonical & Sitemap", "تحسين Core Web Vitals", "تركيب Schema الرياض"],
-    milestoneOutput: "موقع سليم برمجياً 100% وجاهز للأرشفة الفورية في قوقل الرياض",
+    milestoneOutput: "موقع سليم برمجياً وجاهز للأرشفة في قوقل الرياض",
   },
   {
     phaseNum: "02",
@@ -890,7 +890,7 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "تهيئة شاملة لسيو المتاجر والمواقع (الأقسام، الفلاتر، Product Schema، وتحسين 30+ صفحة/منتج شهرياً)",
       "خطة بناء سلطة موضوعية مع كتابة 12 مقالاً أو صفحة بيعية متخصصة شهرياً",
       "استهداف شامل لمحاور الرياض (شمال الرياض، العليا، الدرعية، الصناعية) وتصدر الخرائط (Local 3-Pack)",
-      "حملة بناء باك لينك وجيست بوست قوية وآمنة 100% من مواقع سعودية وعربية موثوقة",
+      "حملة بناء باك لينك وجيست بوست من مواقع سعودية وعربية موثوقة",
       "تهيئة الموقع للظهور في إجابات الذكاء الاصطناعي (Google AI Overviews & ChatGPT Search)",
     ],
     technicalAndContentFeatures: [
@@ -940,7 +940,7 @@ const RIYADH_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "الميزة الهندسية لوكالة Unique",
     q: "ما الذي يميز وكالة Unique عن باقي شركات ومؤسسات السيو في الرياض؟",
-    a: "نحن لا نرسل لك مجرد ملف PDF بملاحظات تقنية ونتركك تبحث عن مبرمج لتنفيذها؛ بل نمتلك فريق تطوير برمجيات متكامل (Next.js, WordPress, Shopify, Salla, Zid) ينفذ كافة التعديلات التقنية والسرعة والـ Schema بأيديه، ويربط كل ذلك بتقارير شفافة 100% من Google Search Console.",
+    a: "نحن لا نرسل لك مجرد ملف PDF بملاحظات تقنية ونتركك تبحث عن مبرمج لتنفيذها؛ بل نمتلك فريق تطوير برمجيات متكامل (Next.js, WordPress, Shopify, Salla, Zid) ينفذ كافة التعديلات التقنية والسرعة والـ Schema بأيديه، ويربط كل ذلك بتقارير شفافة من Google Search Console.",
   },
   {
     tag: "سيو الشركات والمصانع B2B في الرياض",
@@ -1824,38 +1824,8 @@ export default function RiyadhSeoPage() {
 
           {/* Live SEO Engineering Terminal & Portfolio Showcase */}
           <div className="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-6 rounded-3xl border border-cyan-500/30 bg-black/80 p-6 font-mono text-xs">
-              <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                <span className="font-bold text-cyan-400">
-                  Live SEO Tools / Next.js & WordPress Sync
-                </span>
-                <span className="rounded bg-emerald-500/15 px-2.5 py-0.5 text-[10px] text-emerald-300">
-                  ONLINE • uniquee-ws.com
-                </span>
-              </div>
-              <div dir="ltr" className="mt-4 space-y-2 text-left text-[11px]">
-                <p className="text-emerald-400">
-                  [SUCCESS] Google Search Console API verified for Riyadh property.
-                </p>
-                <p className="text-cyan-300">
-                  [API] Screaming Frog crawler connected: 0 Broken Links, 100% Indexable.
-                </p>
-                <p className="text-slate-300">
-                  [INFO] Checking Dynamic Canonical URLs... 100% self-referencing matched.
-                </p>
-                <p className="text-emerald-400">
-                  [PERF] Core Web Vitals passed: LCP 0.7s | CLS 0.00 | Mobile Score 99/100.
-                </p>
-                <p className="text-amber-300">
-                  [SCHEMA] LocalBusiness (Riyadh 24.7136, 46.6753) & Product SAR JSON-LD active.
-                </p>
-                <p className="text-cyan-300">
-                  [AI-SEO] Generative Engine Optimization (GEO) entities synced for ChatGPT.
-                </p>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6 rounded-3xl border border-white/15 bg-[#070f20] p-6">
+            
+            <div className="lg:col-span-12 rounded-3xl border border-white/15 bg-[#070f20] p-6">
               <h3 className="text-lg font-black text-white">
                 من سجل إنجازات ومشاريع وكالة Unique الرقمية
               </h3>
@@ -2122,7 +2092,7 @@ export default function RiyadhSeoPage() {
             <div className="mx-auto max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Sparkles className="h-4 w-4" />
-                <span>احصل على تقرير فحص سيو شامل ومجاني 100% لنشاطك في الرياض</span>
+                <span>احصل على تقرير فحص سيو شامل ومجاني لنشاطك في الرياض</span>
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
