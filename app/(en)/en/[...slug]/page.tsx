@@ -42,6 +42,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: override?.title ?? fitTitle(title, [' | Unique']),
     description: override?.description ?? description,
     alternates: pageAlternates(`/${fullSlug}`, `/en/${fullSlug}`, "en"),
+    // Each page names itself; the layout's url is the homepage.
+    openGraph: { url: `${SITE_URL}/en/${fullSlug}` },
   };
 }
 

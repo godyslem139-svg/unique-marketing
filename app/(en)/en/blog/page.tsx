@@ -11,6 +11,8 @@ import { pageAlternates } from "@/lib/seo";
 export const revalidate = 600
 
 export const metadata: Metadata = {
+  // Without this the root layout's homepage url leaks into og:url
+  openGraph: { url: "https://www.uniquee-ws.com/en/blog" },
   title: "SEO Blog & Expert Articles | Unique",
   description: "Browse the latest articles and expert tips on SEO, web design, and digital marketing to grow your business.",
   alternates: pageAlternates("/blog", "/en/blog", "en"),

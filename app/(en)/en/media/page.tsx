@@ -7,6 +7,8 @@ import { STATIC_VIDEOS } from "@/lib/media-videos";
 export const revalidate = 3600;
 
 export const metadata = {
+  // Without this the root layout's homepage url leaks into og:url
+  openGraph: { url: "https://www.uniquee-ws.com/en/media" },
   title: "Media & Video Hub | Unique Agency",
   description:
     "Watch exclusive YouTube Shorts, SEO strategies, and web development tutorials from Unique Agency.",

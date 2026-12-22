@@ -425,6 +425,37 @@ export default function AboutPageAr() {
         </div>
       </section>
 
+      <section className="py-24 px-4 sm:px-6 lg:px-8 bg-neutral-950 border-t border-neutral-900">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="inline-block px-4 py-1.5 mb-3 rounded-full bg-blue-600/20 border border-blue-500/40 text-blue-400 text-xs font-bold uppercase">
+              القيادة
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-black text-white mb-4">
+              من يقود UNIQUE
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <div className="rounded-2xl border border-neutral-800 bg-neutral-900/60 p-8">
+              <h3 className="text-2xl font-extrabold text-white">
+                بشمهندسة غادة سالم
+              </h3>
+              <p className="mt-2 text-sm font-bold text-blue-400">
+                صاحبة الشركة
+              </p>
+            </div>
+            <div className="rounded-2xl border border-neutral-800 bg-neutral-900/60 p-8">
+              <h3 className="text-2xl font-extrabold text-white">
+                بشمهندسة بسنت سالم
+              </h3>
+              <p className="mt-2 text-sm font-bold text-blue-400">
+                مديرة الشركة
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-neutral-950 border-y border-neutral-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-12">

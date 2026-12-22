@@ -3,6 +3,8 @@ import Image from 'next/image';
 import { pageAlternates } from '@/lib/seo';
 
 export const metadata: Metadata = {
+  // Without this the root layout's homepage url leaks into og:url
+  openGraph: { url: "https://www.uniquee-ws.com/portfolio" },
   title: 'أعمالنا | معرض مشاريع تصميم المواقع والسيو | Unique',
   description: 'تصفح أعمال وكالة Unique في تصميم المواقع وتحسين محركات البحث والتسويق الرقمي لعملاء في مصر والسعودية والإمارات.',
   alternates: pageAlternates('/portfolio', '/en/portfolio', 'ar'),

@@ -21,12 +21,13 @@ const cairo = Cairo({
 
 const DOMAIN = SITE_URL;
 
+// Alexandria is the only address the company has. Do not add a street or a
+// postal code we cannot stand behind; locality, region and country are enough
+// for PostalAddress and they match the contact page.
 const sharedAddress = {
   "@type": "PostalAddress",
-  streetAddress: "Nasr City",
-  addressLocality: "Cairo",
-  addressRegion: "Cairo",
-  postalCode: "11765",
+  addressLocality: "Alexandria",
+  addressRegion: "Alexandria",
   addressCountry: "EG",
 };
 
@@ -50,6 +51,18 @@ const globalSchema = {
       email: "info@uniquee-ws.com",
       telephone: "+201270506511",
       address: sharedAddress,
+      founder: {
+        "@type": "Person",
+        name: "بشمهندسة غادة سالم",
+        jobTitle: "صاحبة الشركة",
+      },
+      employee: [
+        {
+          "@type": "Person",
+          name: "بشمهندسة بسنت سالم",
+          jobTitle: "مديرة الشركة",
+        },
+      ],
       contactPoint: {
         "@type": "ContactPoint",
         telephone: "+201270506511",
