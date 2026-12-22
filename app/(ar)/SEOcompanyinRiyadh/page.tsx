@@ -565,7 +565,7 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
       "تخصيص تصميم متجر سلة بأكواد CSS لرفع سرعة التصفح ومعدل الإضافة للسلة على الجوال",
       "بناء مدونة متجر شرائية تجلب الباحثين عن المنتجات والهدايا وتحولهم مباشرة لإتمام الطلب",
     ],
-    expectedGrowth: "زيادة تدريجية في الزيارات والمبيعات غير الإعلانية تُقاس كل شهر",
+    expectedGrowth: "هيكلة أقسام سلة، وأوصاف منتجات، وبيانات Product بالريال، وربط الفئات ببحث المشتري",
     whatsappMsg: "مرحباً Unique، أمتلك متجر سلة في الرياض وأرغب في تحسين السيو ومضاعفة المبيعات من قوقل.",
   },
   {
@@ -581,7 +581,7 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
       "إضافة أوصاف دلالية غنية بالكلمات المفتاحية في صفحات التصنيفات لرفع سلطتها لدى جوجل",
       "تفعيل Product Schema بالريال السعودي وبناء روابط خلفية قوية للأقسام الأعلى ربحية",
     ],
-    expectedGrowth: "تحسن مستدام في الظهور وخفض تدريجي في تكلفة الاستحواذ على العميل",
+    expectedGrowth: "هيكلة متجر زد، وصفحات أقسام وصفية، ومعالجة روابط الفلاتر، وقياس شهري",
     whatsappMsg: "مرحباً Unique، أمتلك متجر زد في الرياض وأرغب في خطة سيو متكاملة.",
   },
   {
@@ -597,7 +597,7 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
       "تهيئة المتجر باللغتين العربية والإنجليزية لمخاطبة كافة الشرائح والمقيمين في الرياض",
       "تحسين تجربة الدفع والشراء عبر تابي وتمارا و Apple Pay لرفع معدل التحويل (CRO)",
     ],
-    expectedGrowth: "سيطرة كاملة على كلمات البراند والمنتجات في قوقل الرياض والسعودية",
+    expectedGrowth: "هيكلة كتالوج شوبيفاي أو ووكومرس، وبيانات Offer بالريال، وأدلة شراء، وتحسين سرعة القوالب",
     whatsappMsg: "مرحباً Unique، أمتلك متجر شوبيفاي / ووكومرس في الرياض وأريد تطوير السيو والمبيعات.",
   },
 ];
@@ -1286,7 +1286,7 @@ export default function RiyadhSeoPage() {
 
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             {/* Right Column: Primary Commercial Riyadh SEO Pitch */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-12">
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Award className="h-4 w-4 text-amber-400" />
                 <span>
@@ -1364,115 +1364,7 @@ export default function RiyadhSeoPage() {
               </div>
             </div>
 
-            {/* Left Column: Creative Live Riyadh GSC & Google Maps Local Pack Simulator */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl border border-blue-500/35 bg-gradient-to-b from-[#0b1329]/95 to-[#040811]/95 p-6 shadow-[0_0_65px_rgba(37,99,235,0.22)] backdrop-blur-2xl sm:p-7">
-                <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                  <div className="flex items-center gap-2">
-                    <span className="h-3 w-3 rounded-full bg-emerald-400" />
-                    <span className="h-3 w-3 rounded-full bg-amber-400" />
-                    <span className="h-3 w-3 rounded-full bg-cyan-400" />
-                  </div>
-                  <div className="flex items-center gap-2 rounded-lg bg-black/60 px-3 py-1 text-[11px] font-mono text-cyan-300 border border-blue-500/25">
-                    <MapPin className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Riyadh SEO & Local Pack Telemetry</span>
-                  </div>
-                </div>
-
-                {/* 4 GSC Metric Boxes */}
-                <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                  <div className="rounded-2xl border border-blue-500/30 bg-blue-600/15 p-3">
-                    <p className="text-[10px] text-blue-200">نقرات الرياض</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      46.5K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +375% نمو
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-emerald-500/30 bg-emerald-600/15 p-3">
-                    <p className="text-[10px] text-emerald-200">مرات الظهور</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      560K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +430% نمو
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-600/15 p-3">
-                    <p className="text-[10px] text-cyan-200">نسبة النقر CTR</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      9.2%
-                    </p>
-                    <span className="text-[10px] font-bold text-cyan-300">
-                      Rich Schema
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">ترتيب الرياض</p>
-                    <p className="mt-1 font-mono text-lg font-black text-amber-300">
-                      #1.0
-                    </p>
-                    <span className="text-[10px] font-bold text-amber-300">
-                      مثال توضيحي
-                    </span>
-                  </div>
-                </div>
-
-                {/* Simulated Google Maps Riyadh Local 3-Pack */}
-                <div className="mt-5 rounded-2xl border border-white/10 bg-black/60 p-4">
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-bold text-cyan-300">
-                      📍 نتائج خرائط قوقل الرياض (Google Maps Local Pack)
-                    </span>
-                    <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
-                      مثال توضيحي
-                    </span>
-                  </div>
-
-                  <div className="rounded-xl border border-emerald-500/30 bg-[#071520] p-3.5">
-                    <div className="flex items-center justify-between">
-                      <p className="text-xs font-black text-white">
-                        1. علامتك التجارية — الرياض (الملقا / طريق الملك فهد)
-                      </p>
-                      <span className="text-[11px] font-bold text-amber-400">
-                        ★★★★★ 4.9 (490)
-                      </span>
-                    </div>
-                    <p className="mt-1 text-[11px] text-slate-300">
-                      مفتوح الآن • يخدم كافة أحياء الرياض والمملكة • اتصال مباشر وواتساب
-                    </p>
-                  </div>
-
-                  <div className="mt-2 rounded-xl border border-white/5 bg-white/[0.02] p-2.5 opacity-60">
-                    <p className="text-[11px] text-slate-400">
-                      2. منافس محلي تقليدي في الرياض — ★★★★☆ 4.0
-                    </p>
-                  </div>
-                </div>
-
-                {/* Direct Audit Strip */}
-                <div className="mt-4 flex items-center justify-between rounded-2xl border border-blue-500/30 bg-blue-950/30 px-4 py-3">
-                  <div>
-                    <p className="text-[11px] text-slate-300">
-                      احصل على تحليل شامل لموقعك ومنافسيك في الرياض
-                    </p>
-                    <p dir="ltr" className="font-mono text-sm font-black text-emerald-400">
-                      +20 12 70506511
-                    </p>
-                  </div>
-                  <a
-                    href={mainWhatsAppLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="rounded-xl bg-emerald-500 px-4 py-2 text-xs font-black text-black transition-transform hover:scale-105"
-                  >
-                    ابدأ الآن
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
+                      </div>
 
           {/* 4 Hero KPI Cards */}
           <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -1812,7 +1704,7 @@ export default function RiyadhSeoPage() {
 
                 <div className="mt-6 border-t border-white/10 pt-4">
                   <p className="text-xs font-bold text-emerald-400 mb-4">
-                    النتيجة المتوقعة: {plat.expectedGrowth}
+                    ما يُنفَّذ في المتجر: {plat.expectedGrowth}
                   </p>
                   <a
                     href={getWhatsAppUrl(plat.whatsappMsg)}
