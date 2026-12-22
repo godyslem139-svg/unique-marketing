@@ -625,7 +625,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع جنان للسياحة والسفر", en: "The home page of Jinan Travels" },
     },
     websitePoints: [{ ar: "عروض وبكجات في أقسام منفصلة", en: "Offers and packages in separate sections" }, { ar: "نماذج لطلب البكج", en: "Forms to request a package" }, { ar: "واتساب للتواصل المباشر", en: "WhatsApp for direct contact" }],
-    video: "",
+    video: "case-studies/jinan-travels/jinan-travels-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -763,7 +763,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/riyadh-gateway/riyadh-gateway-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
