@@ -462,7 +462,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
   {
     id: "ryd-en-content-links",
     number: "06",
-    badge: "Safe White-Hat Domain Authority",
+    badge: "White-Hat Domain Authority",
     title: "Topical Authority Content & White-Hat Saudi Digital PR",
     arabicSubtitle: "بناء السلطة الموضوعية والباك لينك السعودي الآمن والموثوق",
     summary:
@@ -731,7 +731,7 @@ const UNIQUE_4_SEO_TABLES_RIYADH: SeoAuditTableGroup[] = [
   {
     id: "ryd-en-table-reporting",
     tableTitle: "4. Transparent Monthly Reporting & Scaling",
-    tableBadge: "100% Data Transparency",
+    tableBadge: "Data Transparency",
     items: [
       "Verified monthly performance report pulled directly from Google Search Console (GSC)",
       "Keyword ranking tracker monitoring Arabic & English terms across Riyadh and KSA",
@@ -761,7 +761,7 @@ const NINETY_DAY_ROADMAP_RIYADH: NinetyDayPhase[] = [
     description:
  "We crawl your domain with Screaming Frog, resolve canonical/indexing errors, and boost mobile PageSpeed to .",
     tasks: ["Full Technical Audit", "Canonical & Sitemap Fix", "Core Web Vitals Speed", "Riyadh Geo Schema"],
-    milestoneOutput: "100% technically healthy, ultra-fast website ready for rapid Google indexation",
+    milestoneOutput: "technically healthy, fast-loading website ready for rapid Google indexation",
   },
   {
     phaseNum: "02",
@@ -817,7 +817,7 @@ const RIYADH_SEO_PACKAGES_SAR: RiyadhSeoPackageSAR[] = [
       "Full On-Page SEO optimization for up to 10 core service pages",
       "Google Business Profile (Google Maps) setup and Riyadh Local Pack optimization",
       "6 expert human-written SEO articles or local landing pages per month (Arabic or English)",
-      "Safe White-Hat contextual backlinks to build foundational domain authority",
+      "White-Hat contextual backlinks to build foundational domain authority",
     ],
     technicalAndContentFeatures: [
       "Custom Meta Titles, Descriptions, Dynamic Canonicals & Riyadh Local Schema",
@@ -1128,7 +1128,7 @@ export default function RiyadhSeoEnglishPage() {
           <a href="#services" className="hover:text-cyan-300 transition">Services</a>
           <a href="#districts" className="hover:text-cyan-300 transition">Riyadh Districts</a>
           <a href="#ecommerce" className="hover:text-cyan-300 transition">Salla &amp; Zid</a>
-          <a href="#results" className="hover:text-cyan-300 transition">GSC Proof</a>
+          <a href="#results" className="hover:text-cyan-300 transition">Search Console Reporting</a>
           <a href="#audit-tables" className="hover:text-cyan-300 transition">SEO Checklist</a>
           <a href="#packages" className="hover:text-cyan-300 transition">USD Packages</a>
           <a href="#faq" className="hover:text-cyan-300 transition">FAQ</a>

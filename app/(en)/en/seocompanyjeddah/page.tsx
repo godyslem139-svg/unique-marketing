@@ -455,7 +455,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
   {
     id: "jed-en-content-links",
     number: "06",
-    badge: "Safe White-Hat Domain Authority",
+    badge: "White-Hat Domain Authority",
     title: "Topical Authority Content & White-Hat Saudi Link Building",
     arabicSubtitle: "المحتوى الاستراتيجي وبناء الباك لينك الآمن والموثوق",
     summary:
@@ -685,7 +685,7 @@ const NINETY_DAY_ROADMAP_JEDDAH: NinetyDayPhase[] = [
     description:
  "We crawl your domain with Screaming Frog, fix canonical and indexing errors, and boost mobile PageSpeed to .",
     tasks: ["Full Technical Audit", "Canonical & Sitemap Fix", "Core Web Vitals Speed", "Jeddah Geo Schema"],
-    milestoneOutput: "100% technically healthy, fast website ready for rapid Google indexation",
+    milestoneOutput: "A technically healthy, fast website ready for Google indexation",
   },
   {
     phaseNum: "02",
@@ -741,7 +741,7 @@ const JEDDAH_SEO_PACKAGES_SAR: JeddahSeoPackageSAR[] = [
       "Full On-Page SEO optimization for up to 10 core service pages",
       "Google Business Profile (Google Maps) setup and Jeddah Local Pack optimization",
       "6 expert human-written SEO articles or local landing pages per month (Arabic or English)",
-      "Safe White-Hat contextual backlinks to build foundational domain authority",
+      "White-Hat contextual backlinks to build foundational domain authority",
     ],
     technicalAndContentFeatures: [
       "Custom Meta Titles, Descriptions, Dynamic Canonicals & Jeddah Local Schema",
@@ -1083,7 +1083,7 @@ export default function JeddahSeoEnglishPage() {
           <a href="#jeddah-seo-services" className="hover:text-cyan-300 transition">Jeddah SEO Services</a>
           <a href="#jeddah-districts" className="hover:text-cyan-300 transition">Jeddah Districts</a>
           <a href="#jeddah-ecommerce-seo" className="hover:text-cyan-300 transition">Salla, Zid & Shopify SEO</a>
-          <a href="#jeddah-gsc-results" className="hover:text-cyan-300 transition">GSC Case Studies</a>
+          <a href="#jeddah-sectors" className="hover:text-cyan-300 transition">Jeddah Sectors</a>
           <a href="#jeddah-sectors" className="hover:text-cyan-300 transition">Sectors</a>
           <a href="#jeddah-pricing" className="hover:text-cyan-300 transition">Pricing (USD)</a>
           <a href="#jeddah-faq" className="hover:text-cyan-300 transition">FAQ</a>
@@ -1206,7 +1206,7 @@ export default function JeddahSeoEnglishPage() {
                   <ArrowUpRight className="h-5 w-5" />
                 </a>
                 <a
-                  href="#jeddah-gsc-results"
+                  href="#jeddah-sectors"
                   className="inline-flex items-center justify-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-base font-bold text-slate-200 backdrop-blur-md transition-all hover:border-cyan-400/50 hover:bg-white/10 hover:text-white"
                 >
                   <TrendingUp className="h-5 w-5 text-cyan-400" />
@@ -1576,7 +1576,7 @@ export default function JeddahSeoEnglishPage() {
           SECTION 7: JEDDAH SECTORS — PLANS PER INDUSTRY
       ===================================================================== */}
       <section
-        id="jeddah-gsc-results"
+        id="jeddah-sectors"
         className="relative z-10 border-b border-white/10 py-20 lg:py-28"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -1880,7 +1880,7 @@ export default function JeddahSeoEnglishPage() {
             <div className="mx-auto max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Sparkles className="h-4 w-4" />
-                <span>Claim Your 100% Free Jeddah Technical & Competitor SEO Audit</span>
+                <span>Claim Your Free Jeddah Technical & Competitor SEO Audit</span>
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">

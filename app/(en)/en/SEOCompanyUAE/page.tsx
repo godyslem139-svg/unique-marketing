@@ -472,7 +472,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
   {
     id: "uae-seo-authority-ai",
     number: "07",
-    badge: "Safe White-Hat Authority & AI Search Leadership",
+    badge: "White-Hat Authority & AI Search Leadership",
     title: "White-Hat Link Building, Digital PR & AI Search Optimization (GEO)",
     arabicSubtitle: "بناء الباك لينك الآمن وتصدر محركات الذكاء الاصطناعي ChatGPT & AI Overviews",
     summary:
@@ -689,7 +689,7 @@ const UAE_SEO_PACKAGES_AED: UaeSeoPackageAED[] = [
       "Full On-Page SEO optimization for up to 10 core service or landing pages",
       "Google Business Profile (Google Maps) setup and local pack optimization in your Emirate",
       "6 expert human-written SEO articles or landing pages per month (English or Arabic)",
-      "Safe White-Hat contextual backlinks to build foundational domain authority",
+      "White-Hat contextual backlinks to build foundational domain authority",
     ],
     technicalAndContentFeatures: [
       "Custom Meta Titles, Descriptions, Dynamic Canonicals & Schema.org JSON-LD",
@@ -1100,7 +1100,7 @@ export default function UaeSeoEnglishPage() {
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-amber-400" />
                   <span className="text-sm font-medium text-slate-200">
-                    Safe White-Hat SEO + AI Search (GEO) Optimization
+                    White-Hat SEO + AI Search (GEO) Optimization
                   </span>
                 </div>
               </div>

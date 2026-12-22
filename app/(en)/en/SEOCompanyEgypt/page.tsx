@@ -497,7 +497,7 @@ const CORE_SEO_SERVICES_EGYPT: SeoServicePillar[] = [
       "Transparent monthly link report detailing every placement and target URL",
     ],
     deliverables: [
-      "Safe White-Hat Links",
+      "White-Hat Links",
       "Toxic Link Cleanup",
       "Digital PR Outreach",
       "Monthly Backlink Report",
@@ -856,7 +856,7 @@ const EGYPT_SEO_PACKAGES_EGP: EgyptSeoPackageEGP[] = [
       "Google Business Profile optimization for Local 3-Pack rankings",
       "On-Page & JSON-LD Schema optimization for 5 core service pages",
       "4 E-E-A-T semantic SEO articles published monthly",
-      "Safe White-Hat backlinks & Egyptian local directory citations",
+      "White-Hat backlinks & Egyptian local directory citations",
     ],
     technicalAndContentFeatures: [
       "Core mobile speed & indexation tuning",
@@ -1149,7 +1149,7 @@ export default function EgyptSeoEnglishPage() {
           <a href="#services" className="hover:text-cyan-300 transition">Services</a>
           <a href="#zones" className="hover:text-cyan-300 transition">Egypt Hubs</a>
           <a href="#ecommerce" className="hover:text-cyan-300 transition">E-Commerce SEO</a>
-          <a href="#results" className="hover:text-cyan-300 transition">GSC Proof</a>
+          <a href="#results" className="hover:text-cyan-300 transition">Search Console Reporting</a>
           <a href="#audit-tables" className="hover:text-cyan-300 transition">SEO Checklist</a>
           <a href="#packages" className="hover:text-cyan-300 transition">USD Packages</a>
           <a href="#faq" className="hover:text-cyan-300 transition">FAQ</a>
