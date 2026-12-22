@@ -255,7 +255,7 @@ interface FaqItem {
 const HERO_KPIS: HeroKpi[] = [
   {
     id: "reach",
-    value: "+410%",
+    value: "Reach",
     title: "Avg. Organic Reach Lift",
     subtitle: "Consistent visibility powered by high-retention Reels and scroll-stopping visuals.",
     accent: "emerald",
@@ -888,7 +888,7 @@ export default function SocialMediaServiceEnPage() {
                     </span>
                   </div>
                   <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                    +410% Reach
+                    Organic Reach
                   </span>
                 </div>
 
