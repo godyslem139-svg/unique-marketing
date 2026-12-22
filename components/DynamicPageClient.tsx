@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import LazyBgVideo from '@/components/LazyBgVideo'
 import { stripPastedScripts } from '@/lib/page-payload'
 import { PortableText } from '@portabletext/react'
 import Link from 'next/link'
@@ -388,17 +389,10 @@ export default function DynamicPageClient({
                   className="relative w-full min-h-[450px] md:min-h-[550px] flex flex-col items-center justify-center px-4 md:px-10 py-16 text-center overflow-hidden bg-neutral-950 border border-neutral-800 rounded-3xl"
                 >
                   {bgVideoFileUrl ? (
-                    <div className="absolute inset-0 w-full h-full z-0 overflow-hidden">
-                      <video 
-                        src={bgVideoFileUrl} 
-                        autoPlay 
-                        loop 
-                        muted 
-                        playsInline
-                        className="w-full h-full object-cover opacity-60"
-                      />
-                      <div className="absolute inset-0 bg-black/60" />
-                    </div>
+                    <LazyBgVideo
+                      src={bgVideoFileUrl}
+                      className="w-full h-full object-cover opacity-60"
+                    />
                   ) : bgVideoUrl ? (
                     <div className="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
                       <iframe 
