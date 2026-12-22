@@ -868,12 +868,12 @@ export default function EcommerceServicePage() {
                 <div className="grid grid-cols-3 gap-3">
                   <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
                     <div className="text-[11px] text-neutral-400 mb-1">سرعة الجوال</div>
-                    <div className="text-xl font-black text-blue-400" dir="ltr">0.9s</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">LCP فائق</div>
+                    <div className="text-xl font-black text-blue-400" dir="ltr">سريع</div>
+                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">تحميل محسّن</div>
                   </div>
                   <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
                     <div className="text-[11px] text-neutral-400 mb-1">معدل التحويل</div>
-                    <div className="text-xl font-black text-cyan-300" dir="ltr">+48%</div>
+                    <div className="text-xl font-black text-cyan-300" dir="ltr">أعلى</div>
                     <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">دفع مختصر</div>
                   </div>
                   <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
