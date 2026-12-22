@@ -139,7 +139,15 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
         description: study.metaDescription[lang],
         inLanguage: lang,
         datePublished: study.datePublished,
-        image: [study.websiteImage, ...(study.evidence ?? [])].map((img) => `${SITE_URL}${img.src}`),
+        image: [
+          study.websiteImage,
+          ...(study.evidence ?? []),
+          // Older entries (amnkhaligi) keep their PageSpeed shots under pageSpeed
+          // rather than evidence; the schema should list them either way.
+          ...(study.pageSpeed ? [study.pageSpeed.mobile, study.pageSpeed.desktop] : []),
+        ]
+          .filter((img, i, all) => all.findIndex((x) => x.src === img.src) === i)
+          .map((img) => `${SITE_URL}${img.src}`),
         mainEntityOfPage: url,
         author: { "@id": `${SITE_URL}/#organization` },
         publisher: { "@id": `${SITE_URL}/#organization` },
