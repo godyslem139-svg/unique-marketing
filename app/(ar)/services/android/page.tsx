@@ -381,7 +381,7 @@ const TECH_STACK_CARDS: TechStackCard[] = [
     tag: "الأفضل سرعةً وتكلفةً",
     bestFor: "تطبيقات Android وiOS معاً بكود موحد وأداء 60 FPS.",
     points: [
-      "يوفر حتى 45% من تكلفة وزمن التطوير والصيانة",
+      "يوفر من تكلفة وزمن التطوير والصيانة",
       "واجهات مخصصة فائقة السلاسة بتصميم متطابق على النظامين",
       "مدعوم مباشرة من Google ومثالي للمتاجر والخدمات والـ MVP",
     ],
@@ -806,7 +806,7 @@ export default function MobileAppsServicePage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-9">
                 {[
-                  "كود موحد Flutter/React Native يوفّر حتى 45%",
+                  "كود موحد Flutter/React Native يوفّر في التكلفة والوقت",
                   "ربط مدى، Apple Pay، STC Pay، Paymob وفوري",
                   "ملكية 100% للسورس كود وحسابات المتاجر باسمك",
                   "رفع كامل على Play & App Store مع تحسين ASO",

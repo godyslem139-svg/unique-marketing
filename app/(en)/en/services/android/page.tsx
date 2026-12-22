@@ -249,7 +249,7 @@ const HERO_KPIS: HeroKpi[] = [
   },
   {
     id: "savings",
-    value: "45% Saved",
+    value: "Saved",
     title: "Unified Codebase (Flutter)",
     subtitle: "Launch simultaneously on Google Play & App Store faster and at nearly half the cost.",
     accent: "cyan",
@@ -381,7 +381,7 @@ const TECH_STACK_CARDS: TechStackCard[] = [
     tag: "Speed & ROI",
     bestFor: "Simultaneous Android & iOS apps from one codebase at 60 FPS.",
     points: [
-      "Cuts development & maintenance costs by up to 45%",
+      "Cuts development and maintenance costs",
       "Pixel-consistent custom UI across both iOS and Android",
       "Backed by Google—ideal for stores, booking, delivery & MVPs",
     ],
@@ -806,7 +806,7 @@ export default function MobileAppsServiceEnPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-9">
                 {[
-                  "Unified Flutter/React Native codebase saving up to 45%",
+                  "Unified Flutter/React Native codebase saving cost and time",
                   "Mada, Apple Pay, STC Pay, Paymob & Fawry ready",
                   "100% source code & official store account ownership",
                   "Full Google Play & App Store publishing with ASO",
