@@ -863,7 +863,7 @@ export default function WordPressNextjsEnglishPage() {
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">SEO</div>
-                      <div className="text-sm font-black text-cyan-300">100</div>
+                      <div className="text-sm font-black text-cyan-300">Higher</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">Security</div>
@@ -890,7 +890,7 @@ export default function WordPressNextjsEnglishPage() {
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">SEO</div>
-                      <div className="text-sm font-black text-cyan-300">98</div>
+                      <div className="text-sm font-black text-cyan-300">Lower</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">Launch</div>
