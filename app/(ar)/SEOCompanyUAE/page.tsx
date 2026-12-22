@@ -175,7 +175,7 @@ interface MonthlyReportKeywordRow {
 // ----------------------------------------------------------------------------
 
 const HERO_TRUST_BADGES = [
-  { label: "معمارية سيو متوافقة مع جوجل الإمارات (.ae)", value: "100% White-Hat" },
+  { label: "معمارية سيو متوافقة مع جوجل الإمارات (.ae)", value: "White-Hat" },
   { label: "تحسين محركات البحث التوليدية (ChatGPT & Gemini)", value: "GEO + AEO Ready" },
   { label: "استهداف ثنائي اللغة (عربي / إنجليزي)", value: "Hreflang Architecture" },
  { label: "سرعة فائقة ومؤشرات Core Web Vitals", value: "Performance" },
@@ -230,73 +230,6 @@ const MARQUEE_ITEMS_ROW_2 = [
   "Looker Studio & GA4 Revenue Tracking",
 ];
 
-const CASE_STUDIES_SLIDES: CaseStudySlide[] = [
-  {
-    id: "case-dubai-realestate",
-    clientCategory: "قطاع العقارات الفاخرة والاستثمار العقاري",
-    emirate: "دبي - الخليج التجاري (Business Bay)",
-    projectTitle: "مجموعة تطوير ووساطة عقارية للمشاريع على الخارطة (Off-Plan)",
-    challenge:
-      "اعتماد كامل على إعلانات جوجل المدفوعة بتكلفة نقرة تجاوزت 48 درهماً إماراتياً للكلمات العقارية التنافسية باللغتين العربية والإنجليزية، مع ضعف أرشفة صفحات المشاريع الجديدة وبطء شديد في تحميل صور المجمعات السكنية.",
-    solution:
-      "إعادة هيكلة شاملة لبنية الروابط حسب مناطق دبي (Downtown, Marina, Palm Jumeirah, Creek Harbour)، تطبيق Hreflang دقيق للعربية والإنجليزية، بناء صفحات مقارنة استثمارية تجيب عن عائد الإيجار (ROI)، وتحقيق سرعة 98% على الجوال.",
-    timeframe: "6 أشهر",
-    metrics: { trafficGrowth: "+340%", keywordsTop3: "84 كلمة", conversionLift: "+195%", roiMultiplier: "6.8x" },
-    beforeStats: { monthlyVisits: "2,150 زيارة/شهر", monthlyLeads: "18 طلب استشارة", pageSpeed: "46 / 100", domainAuthority: "DR 19" },
-    afterStats: { monthlyVisits: "9,460 زيارة/شهر", monthlyLeads: "112 طلب استشارة مؤهل", pageSpeed: "98 / 100", domainAuthority: "DR 48" },
-    tags: ["سيو عقاري دبي", "Bilingual SEO", "Next.js Speed", "GEO AI Citations"],
-    accentColor: "from-blue-600 to-cyan-500",
-  },
-  {
-    id: "case-abudhabi-clinic",
-    clientCategory: "قطاع الرعاية الصحية وعيادات الأسنان والتجميل",
-    emirate: "أبوظبي - جزيرة المارية والكورنيش",
-    projectTitle: "مجمع عيادات تخصصية لطب الأسنان والجلدية والليزر",
-    challenge:
-      "ظهور ضعيف في نتائج خرائط جوجل (Local Pack) عند البحث عن خدمات الأسنان والليزر في أبوظبي، وافتقار صفحات الخدمات لمعايير الموثوقية الطبية (E-E-A-T) وبيانات الأطباء المهيكلة.",
-    solution:
-      "تحسين شامل لملف Google Business Profile مع أتمتة جمع التقييمات الموثقة، إنشاء صفحات خدمات طبية مفصلة بإشراف الأطباء مع Physician & MedicalClinic Schema، وربط نظام الحجز المباشر والواتساب بأحداث Google Analytics 4.",
-    timeframe: "5 أشهر",
-    metrics: { trafficGrowth: "+275%", keywordsTop3: "62 كلمة", conversionLift: "+168%", roiMultiplier: "5.4x" },
-    beforeStats: { monthlyVisits: "1,400 زيارة/شهر", monthlyLeads: "35 حجز موعد", pageSpeed: "58 / 100", domainAuthority: "DR 14" },
-    afterStats: { monthlyVisits: "5,250 زيارة/شهر", monthlyLeads: "148 حجز موعد ومكالمة", pageSpeed: "96 / 100", domainAuthority: "DR 39" },
-    tags: ["السيو المحلي أبوظبي", "Medical E-E-A-T", "خرائط جوجل GMB", "تحويل الحجوزات"],
-    accentColor: "from-emerald-600 to-teal-500",
-  },
-  {
-    id: "case-uae-ecommerce",
-    clientCategory: "قطاع التجارة الإلكترونية والعطور الفاخرة",
-    emirate: "الإمارات بالكامل (دبي، الشارقة، أبوظبي)",
-    projectTitle: "متجر إلكتروني للعطور الشرقية والهدايا الفاخرة",
-    challenge:
-      "تضخم في الفهرسة (Index Bloat) بسبب روابط الفلاتر والتصنيفات المكررة (أكثر من 14,000 رابط غير مفيد)، وتراجع ترتيب صفحات الفئات الرئيسية أمام المنصات الكبرى في مواسم العروض.",
-    solution:
-      "ضبط Canonical Tags و Robots.txt لمنع هدر ميزانية الزحف (Crawl Budget)، كتابة محتوى بيعي غني لصفحات التصنيفات والمنتجات، تفعيل Product & Offer Schema بالدرهم الإماراتي (AED) مع حالة التوفر والتقييمات.",
-    timeframe: "4 أشهر",
-    metrics: { trafficGrowth: "+410%", keywordsTop3: "115 كلمة", conversionLift: "+230%", roiMultiplier: "8.2x" },
-    beforeStats: { monthlyVisits: "3,800 زيارة/شهر", monthlyLeads: "95 طلب شراء عضوي", pageSpeed: "51 / 100", domainAuthority: "DR 24" },
-    afterStats: { monthlyVisits: "19,380 زيارة/شهر", monthlyLeads: "410 طلب شراء عضوي", pageSpeed: "95 / 100", domainAuthority: "DR 51" },
-    tags: ["سيو المتاجر الإمارات", "Product Schema AED", "Crawl Budget", "نمو المبيعات"],
-    accentColor: "from-amber-500 to-blue-600",
-  },
-  {
-    id: "case-dubai-b2b-legal",
-    clientCategory: "قطاع تأسيس الشركات والاستشارات القانونية B2B",
-    emirate: "دبي - مركز دبي المالي العالمي (DIFC) وأبراج بحيرات جميرا (JLT)",
-    projectTitle: "مكتب استشارات قانونية وتأسيس شركات في المناطق الحرة والبر الرئيسي",
-    challenge:
-      "منافسة شرسة للغاية من شركات عالمية على كلمات تأسيس الأعمال والإقامة الذهبية والضرائب، مع وجود مقالات عامة في المدونة تجلب زيارات معلوماتية من خارج الإمارات دون تحويلات حقيقية.",
-    solution:
-      "إعادة بناء العنقود الموضوعي (Topical Authority) حول قوانين الشركات في الإمارات، الضريبة على الشركات، والمقارنة بين المناطق الحرة (Freezone vs Mainland)، مع إضافة حاسبات تفاعلية لتكلفة الرخصة التجارية.",
-    timeframe: "6 أشهر",
-    metrics: { trafficGrowth: "+290%", keywordsTop3: "49 كلمة", conversionLift: "+210%", roiMultiplier: "7.5x" },
-    beforeStats: { monthlyVisits: "950 زيارة/شهر", monthlyLeads: "9 طلبات شركات", pageSpeed: "62 / 100", domainAuthority: "DR 21" },
-    afterStats: { monthlyVisits: "3,705 زيارة/شهر", monthlyLeads: "64 طلب تأسيس واستشارة", pageSpeed: "99 / 100", domainAuthority: "DR 45" },
-    tags: ["سيو B2B الإمارات", "Topical Authority", "AI Overviews", "عائد استثمار مرتفع"],
-    accentColor: "from-indigo-600 to-blue-500",
-  },
-];
-
 const SERVICE_PILLARS: ServicePillar[] = [
   {
     id: "pillar-technical",
@@ -314,7 +247,7 @@ const SERVICE_PILLARS: ServicePillar[] = [
       "تأمين البنية التحتية عبر Cloudflare Edge وملفات Sitemap ديناميكية و Robots.txt محكم",
     ],
     toolsUsed: ["Google Search Console", "Screaming Frog", "Cloudflare Edge", "PageSpeed Insights", "Next.js Analytics"],
-    kpiTarget: "أرشفة 100% للصفحات الربحية وسرعة تحميل أقل من 1.2 ثانية",
+    kpiTarget: "أرشفة الصفحات الربحية وسرعة تحميل أقل من 1.2 ثانية",
     iconPath: "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4",
   },
   {
@@ -333,7 +266,7 @@ const SERVICE_PILLARS: ServicePillar[] = [
       "تحسين تجربة المستخدم ومسار التحويل (CRO) مع أزرار تواصل ذكية ونماذج سريعة الاستجابة",
     ],
     toolsUsed: ["Ahrefs", "Semrush", "Surfer SEO", "Google Keyword Planner UAE", "Microsoft Clarity"],
-    kpiTarget: "مضاعفة معدل النقر (CTR) ورفع معدل التحويل من الزيارات العضوية بنسبة +120%",
+    kpiTarget: "تحسين معدل النقر (CTR) ومعدل التحويل من الزيارات العضوية",
     iconPath: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",
   },
   {
@@ -409,7 +342,7 @@ const SERVICE_PILLARS: ServicePillar[] = [
       "تحديث المحتوى القديم (Content Refresh) للصفحات التي تحقق ظهوراً عالياً دون نقرات كافية في GSC",
     ],
     toolsUsed: ["Google Trends UAE", "AlsoAsked", "Clearscope / Surfer", "GSC Query Analyzer"],
-    kpiTarget: "تغطية 100% من استفسارات قرار الشراء في قطاعك وتحويل المدونة لقناة مبيعات",
+    kpiTarget: "تغطية استفسارات قرار الشراء في قطاعك وتحويل المدونة لقناة مبيعات",
     iconPath: "M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z",
   },
 ];
@@ -541,7 +474,7 @@ const COMPETITOR_GAP_MATRIX: CompetitorGapItem[] = [
     traditionalAgencies: "ترجمة آلية حرفية تضعف جودة الصفحة وتسبب تضارب Hreflang",
     freelancers: "العمل على لغة واحدة فقط وإهمال نصف السوق الإماراتي",
     uniqueAgency: "بحث كلمات مستقل وصياغة بيعية أصيلة لكل لغة مع ضبط Hreflang معماري سليم",
-    impactBadge: "تغطية 100% للسوق",
+    impactBadge: "تغطية سوق الإمارات",
   },
   {
     id: "gap-4",
@@ -696,7 +629,7 @@ const ROADMAP_MONTHS: RoadmapMonth[] = [
       "تدقيق ملف Google Business Profile وضبط التصنيفات والبيانات الجغرافية",
       "إعداد لوحة القياس المرجعية (Baseline Dashboard) في GA4 و Looker Studio",
     ],
-    expectedOutcome: "فهرسة نظيفة 100%، ارتفاع ملحوظ في سرعة الموقع، وتحرك أولي للكلمات القريبة من الصفحة الأولى.",
+    expectedOutcome: "فهرسة نظيفة، ارتفاع ملحوظ في سرعة الموقع، وتحرك أولي للكلمات القريبة من الصفحة الأولى.",
     completionDeliverable: "تقرير التدقيق التقني + مصفوفة الكلمات المفتاحية + لوحة القياس الحية",
   },
   {
@@ -991,7 +924,7 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "هل تضمنون الوصول إلى المركز الأول (#1) في جوجل خلال أيام؟",
     answer:
       "نحن نلتزم بالشفافية المهنية المطلقة وفق إرشادات جوجل الرسمية: أي جهة تعدك بضمان المركز الأول خلال أيام أو أسابيع إما تستخدم أساليب تحايل (Black-Hat) تعرض موقعك للحظر، أو تستهدف كلمات وهمية لا يبحث عنها أحد. ما نلتزم به في Unique هو تنفيذ منهجية هندسية موثقة، استهداف كلمات ذات نية شرائية حقيقية، وقياس التحسن كل شهر في الترتيب والزيارات العضوية والتحويلات.",
-    keyTakeaway: "عمل أبيض 100% (White-Hat) يحمي أصولك الرقمية ويدعم نمواً مستداماً.",
+    keyTakeaway: "عمل أبيض (White-Hat) يحمي أصولك الرقمية ويدعم نمواً مستداماً.",
   },
   {
     id: "faq-9",
@@ -1006,7 +939,7 @@ const FAQ_ITEMS: FaqItem[] = [
     category: "technical",
     question: "كيف أتابع نتائج الحملة وما الذي يتضمنه التقرير الشهري؟",
     answer:
-      "لا تنتظر لنهاية الشهر لتعرف ماذا حدث؛ نوفر لك لوحة تحكم تفاعلية مباشرة (Live Looker Studio Dashboard) متصلة بـ Google Search Console و Google Analytics 4 على مدار الساعة. وفي نهاية كل شهر تتسلم تقريراً تنفيذياً يوضح: المهام التقنية والمحتوى والروابط التي نُفذت، تطور ترتيب الكلمات المستهدفة، نمو الزيارات العضوية، عدد المكالمات وطلبات الواتساب والنماذج الناتجة عن السيو، وخطة عمل الشهر القادم.",
+      "لا تنتظر لنهاية الشهر لتعرف ماذا حدث؛ تصل بيانات موقعك إلى حسابك في Google Search Console و Google Analytics 4، وفي نهاية كل شهر تتسلم تقريراً تنفيذياً يوضح: المهام التقنية والمحتوى والروابط التي نُفذت، تطور ترتيب الكلمات المستهدفة، نمو الزيارات العضوية، عدد المكالمات وطلبات الواتساب والنماذج الناتجة عن السيو، وخطة عمل الشهر القادم.",
     keyTakeaway: "لوحة بيانات حية 24/7 + تقرير شهري يربط السيو بالمكالمات والمبيعات.",
   },
 ];
@@ -1119,9 +1052,7 @@ export default function SEOCompanyUAEClient() {
   const [isLogoVideoMuted, setIsLogoVideoMuted] = useState<boolean>(true);
   const [isLogoVideoPlaying, setIsLogoVideoPlaying] = useState<boolean>(true);
 
-  // حالات السلايدر الأول: سلايدر دراسات الحالة المتحرك (Case Studies Carousel Slider)
-  const [activeCaseIndex, setActiveCaseIndex] = useState<number>(0);
-  const [isCaseSliderPaused, setIsCaseSliderPaused] = useState<boolean>(false);
+  
 
   // حالات السلايدر الثاني: سلايدر آراء العملاء (Testimonials Slider)
 
@@ -1134,7 +1065,6 @@ export default function SEOCompanyUAEClient() {
   // حالات التبويبات التفاعلية (Emirates Local SEO, Industry Playbooks, Report Preview, FAQs)
   const [selectedEmirateId, setSelectedEmirateId] = useState<string>("dubai");
   const [selectedIndustryId, setSelectedIndustryId] = useState<string>("ind-realestate");
-  const [activeReportTab, setActiveReportTab] = useState<"keywords" | "traffic" | "technical">("keywords");
   const [selectedFaqCategory, setSelectedFaqCategory] = useState<string>("all");
   const [openFaqId, setOpenFaqId] = useState<string>("faq-1");
 
@@ -1159,15 +1089,6 @@ export default function SEOCompanyUAEClient() {
   const whatsappNumber = "201270506511";
   const getWhatsappLink = (text = "مرحباً، أود الاستفسار عن خدمات السيو وتصدر نتائج جوجل في الإمارات.") =>
     `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
-
-  // تشغيل تلقائي لسلايدر دراسات الحالة
-  useEffect(() => {
-    if (isCaseSliderPaused) return;
-    const timer = setInterval(() => {
-      setActiveCaseIndex((prev) => (prev + 1) % CASE_STUDIES_SLIDES.length);
-    }, 6500);
-    return () => clearInterval(timer);
-  }, [isCaseSliderPaused]);
 
   // تشغيل تلقائي لسلايدر آراء العملاء
 
@@ -1247,7 +1168,6 @@ export default function SEOCompanyUAEClient() {
     INDUSTRY_PLAYBOOKS.find((item) => item.id === selectedIndustryId) ||
     INDUSTRY_PLAYBOOKS[0];
 
-  const activeCaseStudy = CASE_STUDIES_SLIDES[activeCaseIndex];
   const activeRoadmapMonth = ROADMAP_MONTHS[activeRoadmapIndex];
 
   const filteredFaqs = useMemo(() => {
@@ -1293,7 +1213,6 @@ export default function SEOCompanyUAEClient() {
           <a href="#competitor-gap" className="hover:text-cyan-300 transition">لماذا نتفوق؟</a>
           <a href="#brand-showcase" className="hover:text-cyan-300 transition">هويتنا الرقمية</a>
           <a href="#services-pillars" className="hover:text-cyan-300 transition">منظومة السيو 360°</a>
-          <a href="#case-studies-slider" className="hover:text-cyan-300 transition">دراسات الحالة</a>
           <a href="#emirates-local-seo" className="hover:text-cyan-300 transition">سيو الإمارات السبع</a>
           <a href="#roi-calculator" className="hover:text-cyan-300 transition">حاسبة العائد (AED)</a>
           <a href="#pricing-packages" className="hover:text-cyan-300 transition">الباقات والأسعار</a>
@@ -1372,23 +1291,16 @@ export default function SEOCompanyUAEClient() {
                     <path strokeLinecap="round" strokeLinejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                   </svg>
                 </a>
-
-                <a
-                  href="#case-studies-slider"
-                  className="inline-flex items-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-6 py-4 text-base font-bold text-white backdrop-blur-md transition hover:border-blue-400 hover:bg-white/10"
-                >
-                  <span>شاهد نتائجنا الموثقة في الإمارات</span>
-                </a>
               </div>
 
               <div className="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-blue-400">+340%</div>
-                  <div className="text-xs text-zinc-400 mt-1">متوسط نمو الزيارات المؤهلة خلال 6 أشهر</div>
+                  <div className="text-2xl sm:text-3xl font-black text-blue-400">جوجل و AI</div>
+                  <div className="text-xs text-zinc-400 mt-1">نعمل على الظهور في البحث ونتائج الذكاء الاصطناعي</div>
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-emerald-400">98/100</div>
-                  <div className="text-xs text-zinc-400 mt-1">مؤشر سرعة Core Web Vitals على الجوال</div>
+                  <div className="text-2xl sm:text-3xl font-black text-emerald-400">Core Web Vitals</div>
+                  <div className="text-xs text-zinc-400 mt-1">تحسين سرعة الموقع على الجوال ضمن مؤشرات جوجل</div>
                 </div>
                 <div>
                   <div className="text-2xl sm:text-3xl font-black text-cyan-400">7 إمارات</div>
@@ -1472,7 +1384,7 @@ export default function SEOCompanyUAEClient() {
                   <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3">
                     <div className="flex items-center justify-between">
                       <span className="text-xs text-zinc-400">معدل النقر العضوي (CTR)</span>
-                      <span className="text-xs font-bold text-emerald-400">+184% ↑</span>
+                      <span className="text-xs font-bold text-emerald-400">CTR</span>
                     </div>
                     <div className="mt-1 text-lg font-black text-white">
                       نتائج الصفحة الأولى (.ae)
@@ -1873,7 +1785,7 @@ export default function SEOCompanyUAEClient() {
 
           <div className="mx-auto mt-8 max-w-xl">
             <div className="flex items-center justify-between text-xs font-bold mb-2">
-              <span className="text-emerald-400">بعد هندسة Unique SEO (100%)</span>
+              <span className="text-emerald-400">بعد هندسة Unique SEO</span>
               <span className="rounded-full bg-blue-600/20 border border-blue-500/30 px-3 py-0.5 text-blue-300">
                 نسبة التحول المعروضة: {beforeAfterSliderPos}%
               </span>
@@ -1976,7 +1888,7 @@ export default function SEOCompanyUAEClient() {
                   <span className="text-emerald-400 font-black">✓</span>
                   <span>
                     <strong className="text-white">هيكلة Silo وأرشفة ذكية:</strong>{" "}
-                    توجيه 100% من قوة النطاق والروابط نحو صفحات الربح والخدمات الأساسية.
+                    توجيه قوة النطاق والروابط نحو صفحات الربح والخدمات الأساسية.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -1999,205 +1911,6 @@ export default function SEOCompanyUAEClient() {
         </div>
       </section>
 
-      {/* =====================================================================
-          7. سلايدر دراسات الحالة المتحرك (Animated Case Studies Carousel Slider)
-      ===================================================================== */}
-      <section
-        id="case-studies-slider"
-        className="relative z-10 py-20 lg:py-28 border-b border-white/10"
-        onMouseEnter={() => setIsCaseSliderPaused(true)}
-        onMouseLeave={() => setIsCaseSliderPaused(false)}
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-            <div>
-              <span className="inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1.5 text-xs font-bold text-blue-400">
-                سلايدر قصص النجاح ودراسات الحالة الموثقة
-              </span>
-              <h2 className="mt-4 text-2xl sm:text-4xl font-black text-white">
-                نتائج حقيقية وأرقام قابلة للقياس في{" "}
-                <span className="text-blue-500">سوق الإمارات</span>
-              </h2>
-              <p className="mt-2 text-sm sm:text-base text-zinc-400 max-w-2xl">
-                تصفح عبر السلايدر المتحرك نماذج من نتائج مشاريعنا في قطاعات العقارات، الطب، التجارة الإلكترونية، وخدمات B2B في دبي وأبوظبي والشارقة.
-              </p>
-            </div>
-
-            <div className="flex items-center gap-3 self-start lg:self-auto">
-              <button
-                type="button"
-                onClick={() =>
-                  setActiveCaseIndex(
-                    (prev) => (prev - 1 + CASE_STUDIES_SLIDES.length) % CASE_STUDIES_SLIDES.length
-                  )
-                }
-                className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/15 bg-zinc-900 text-white transition hover:border-blue-500 hover:bg-blue-600"
-                aria-label="دراسة الحالة السابقة"
-              >
-                →
-              </button>
-              <button
-                type="button"
-                onClick={() =>
-                  setActiveCaseIndex((prev) => (prev + 1) % CASE_STUDIES_SLIDES.length)
-                }
-                className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/15 bg-zinc-900 text-white transition hover:border-blue-500 hover:bg-blue-600"
-                aria-label="دراسة الحالة التالية"
-              >
-                ←
-              </button>
-            </div>
-          </div>
-
-          <div className="mt-8 flex flex-wrap items-center gap-2">
-            {CASE_STUDIES_SLIDES.map((slide, index) => (
-              <button
-                key={slide.id}
-                type="button"
-                onClick={() => setActiveCaseIndex(index)}
-                className={`rounded-xl px-4 py-2.5 text-xs font-bold transition ${
-                  activeCaseIndex === index
-                    ? "bg-blue-600 text-white shadow-[0_0_20px_rgba(37,99,235,0.5)]"
-                    : "border border-white/10 bg-zinc-900/80 text-zinc-400 hover:text-white"
-                }`}
-              >
-                0{index + 1}. {slide.clientCategory}
-              </button>
-            ))}
-          </div>
-
-          <div className="mt-8 rounded-3xl border border-blue-500/30 bg-gradient-to-b from-zinc-900/90 to-black p-6 sm:p-10 shadow-[0_0_50px_rgba(37,99,235,0.12)]">
-            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
-              <div className="lg:col-span-7 space-y-6">
-                <div className="flex flex-wrap items-center gap-3">
-                  <span className="rounded-full bg-blue-600/20 border border-blue-500/30 px-3.5 py-1 text-xs font-bold text-blue-300">
-                    📍 {activeCaseStudy.emirate}
-                  </span>
-                  <span className="rounded-full bg-emerald-500/15 border border-emerald-500/30 px-3.5 py-1 text-xs font-bold text-emerald-300">
-                    ⏱ المدة: {activeCaseStudy.timeframe}
-                  </span>
-                </div>
-
-                <h3 className="text-2xl sm:text-3xl font-black text-white leading-snug">
-                  {activeCaseStudy.projectTitle}
-                </h3>
-
-                <div className="space-y-4">
-                  <div className="rounded-2xl border border-white/10 bg-black/60 p-5">
-                    <div className="text-xs font-black text-red-400 uppercase">
-                      التحدي قبل العمل مع Unique:
-                    </div>
-                    <p className="mt-2 text-sm leading-relaxed text-zinc-300">
-                      {activeCaseStudy.challenge}
-                    </p>
-                  </div>
-
-                  <div className="rounded-2xl border border-blue-500/25 bg-blue-950/15 p-5">
-                    <div className="text-xs font-black text-blue-400 uppercase">
-                      الحل الهندسي والاستراتيجي المنفذ:
-                    </div>
-                    <p className="mt-2 text-sm leading-relaxed text-zinc-200">
-                      {activeCaseStudy.solution}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex flex-wrap items-center gap-2 pt-2">
-                  {activeCaseStudy.tags.map((tag, idx) => (
-                    <span
-                      key={idx}
-                      className="rounded-lg border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-cyan-300"
-                    >
-                      #{tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="rounded-2xl border border-white/10 bg-zinc-950 p-4 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-emerald-400">
-                      {activeCaseStudy.metrics.trafficGrowth}
-                    </div>
-                    <div className="mt-1 text-xs text-zinc-400">نمو الزيارات العضوية</div>
-                  </div>
-                  <div className="rounded-2xl border border-white/10 bg-zinc-950 p-4 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-blue-400">
-                      {activeCaseStudy.metrics.keywordsTop3}
-                    </div>
-                    <div className="mt-1 text-xs text-zinc-400">كلمة في Top 3 بجوجل</div>
-                  </div>
-                  <div className="rounded-2xl border border-white/10 bg-zinc-950 p-4 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-cyan-400">
-                      {activeCaseStudy.metrics.conversionLift}
-                    </div>
-                    <div className="mt-1 text-xs text-zinc-400">نمو الاستفسارات والـ Leads</div>
-                  </div>
-                  <div className="rounded-2xl border border-white/10 bg-zinc-950 p-4 text-center">
-                    <div className="text-2xl sm:text-3xl font-black text-amber-400">
-                      {activeCaseStudy.metrics.roiMultiplier}
-                    </div>
-                    <div className="mt-1 text-xs text-zinc-400">مضاعف العائد (ROI)</div>
-                  </div>
-                </div>
-
-                <div className="rounded-2xl border border-white/10 bg-black/80 p-5">
-                  <div className="text-xs font-black text-zinc-300 mb-4 border-b border-white/10 pb-2">
-                    مقارنة الأداء الموثق (قبل الحملة vs بعد الحملة)
-                  </div>
-                  <div className="space-y-3 text-xs sm:text-sm">
-                    <div className="flex items-center justify-between">
-                      <span className="text-zinc-400">الزيارات الشهرية:</span>
-                      <div>
-                        <span className="text-zinc-500 line-through ml-2">
-                          {activeCaseStudy.beforeStats.monthlyVisits}
-                        </span>
-                        <span className="font-black text-emerald-400">
-                          {activeCaseStudy.afterStats.monthlyVisits}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-zinc-400">العملاء المحتملون / الطلبات:</span>
-                      <div>
-                        <span className="text-zinc-500 line-through ml-2">
-                          {activeCaseStudy.beforeStats.monthlyLeads}
-                        </span>
-                        <span className="font-black text-blue-400">
-                          {activeCaseStudy.afterStats.monthlyLeads}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-zinc-400">سرعة PageSpeed:</span>
-                      <div>
-                        <span className="text-zinc-500 line-through ml-2">
-                          {activeCaseStudy.beforeStats.pageSpeed}
-                        </span>
-                        <span className="font-black text-cyan-400">
-                          {activeCaseStudy.afterStats.pageSpeed}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-zinc-400">قوة النطاق (Authority):</span>
-                      <div>
-                        <span className="text-zinc-500 line-through ml-2">
-                          {activeCaseStudy.beforeStats.domainAuthority}
-                        </span>
-                        <span className="font-black text-amber-400">
-                          {activeCaseStudy.afterStats.domainAuthority}
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* =====================================================================
           8. مستكشف السيو المحلي لإمارات الدولة السبع (UAE 7 Emirates Local SEO)
@@ -2760,134 +2473,6 @@ export default function SEOCompanyUAEClient() {
             </div>
           </div>
 
-          <div className="mt-16 rounded-3xl border border-white/15 bg-black p-6 sm:p-10 shadow-2xl">
-            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-white/10 pb-6">
-              <div>
-                <span className="text-xs font-bold text-emerald-400">
-                  ● LIVE LOOKER STUDIO & GSC REPORT PREVIEW
-                </span>
-                <h3 className="mt-1 text-xl sm:text-2xl font-black text-white">
-                  نموذج تفاعلي للتقرير الشهري الذي تتسلمه مع Unique
-                </h3>
-              </div>
-
-              <div className="flex flex-wrap gap-2">
-                <button
-                  type="button"
-                  onClick={() => setActiveReportTab("keywords")}
-                  className={`rounded-xl px-4 py-2 text-xs font-bold transition ${
-                    activeReportTab === "keywords"
-                      ? "bg-blue-600 text-white"
-                      : "bg-zinc-900 text-zinc-400 hover:text-white"
-                  }`}
-                >
-                  قفزات ترتيب الكلمات (.ae)
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setActiveReportTab("traffic")}
-                  className={`rounded-xl px-4 py-2 text-xs font-bold transition ${
-                    activeReportTab === "traffic"
-                      ? "bg-blue-600 text-white"
-                      : "bg-zinc-900 text-zinc-400 hover:text-white"
-                  }`}
-                >
-                  نمو الزيارات والمكالمات (GA4)
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setActiveReportTab("technical")}
-                  className={`rounded-xl px-4 py-2 text-xs font-bold transition ${
-                    activeReportTab === "technical"
-                      ? "bg-blue-600 text-white"
-                      : "bg-zinc-900 text-zinc-400 hover:text-white"
-                  }`}
-                >
-                  صحة الموقع Core Web Vitals
-                </button>
-              </div>
-            </div>
-
-            {activeReportTab === "keywords" && (
-              <div className="mt-6 overflow-x-auto">
-                <table className="w-full min-w-[700px] text-right text-xs sm:text-sm">
-                  <thead>
-                    <tr className="border-b border-white/10 text-zinc-400">
-                      <th className="py-3 px-4">الكلمة المفتاحية المستهدفة</th>
-                      <th className="py-3 px-4">اللغة</th>
-                      <th className="py-3 px-4">نية البحث</th>
-                      <th className="py-3 px-4">المدينة</th>
-                      <th className="py-3 px-4">الترتيب السابق</th>
-                      <th className="py-3 px-4">الترتيب الحالي</th>
-                      <th className="py-3 px-4">الزيارات الشهرية</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-white/10">
-                    {MONTHLY_REPORT_KEYWORDS.map((row, idx) => (
-                      <tr key={idx} className="hover:bg-white/[0.02]">
-                        <td className="py-3.5 px-4 font-bold text-white">{row.keyword}</td>
-                        <td className="py-3.5 px-4">
-                          <span className="rounded bg-blue-500/20 px-2 py-0.5 text-[11px] font-bold text-blue-300">
-                            {row.language}
-                          </span>
-                        </td>
-                        <td className="py-3.5 px-4 text-zinc-300">{row.intent}</td>
-                        <td className="py-3.5 px-4 text-zinc-300">{row.targetCity}</td>
-                        <td className="py-3.5 px-4 text-zinc-500">#{row.previousRank}</td>
-                        <td className="py-3.5 px-4 font-black text-emerald-400">
-                          #{row.currentRank} ↑
-                        </td>
-                        <td className="py-3.5 px-4 font-bold text-cyan-300">
-                          +{row.estClicks} زيارة/شهر
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-
-            {activeReportTab === "traffic" && (
-              <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
-                <div className="rounded-2xl border border-white/10 bg-zinc-900 p-5">
-                  <div className="text-xs text-zinc-400">إجمالي النقرات العضوية (GSC)</div>
-                  <div className="mt-2 text-3xl font-black text-emerald-400">14,820</div>
-                  <div className="mt-1 text-xs text-emerald-300">+218% مقارنة بالربع السابق</div>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-zinc-900 p-5">
-                  <div className="text-xs text-zinc-400">مكالمات الهاتف + محادثات واتساب</div>
-                  <div className="mt-2 text-3xl font-black text-blue-400">342</div>
-                  <div className="mt-1 text-xs text-blue-300">تتبع مباشر عبر Google Tag Manager</div>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-zinc-900 p-5">
-                  <div className="text-xs text-zinc-400">الظهور في Google AI Overviews</div>
-                  <div className="mt-2 text-3xl font-black text-cyan-400">41 كلمة</div>
-                  <div className="mt-1 text-xs text-cyan-300">اقتباس مباشر كمصدر موثوق في الإمارات</div>
-                </div>
-              </div>
-            )}
-
-            {activeReportTab === "technical" && (
-              <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-4">
-                <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-4 text-center">
-                  <div className="text-2xl font-black text-emerald-400">0.9s</div>
-                  <div className="mt-1 text-xs text-zinc-300">سرعة LCP (أخضر ممتاز)</div>
-                </div>
-                <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-4 text-center">
-                  <div className="text-2xl font-black text-emerald-400">0.00</div>
-                  <div className="mt-1 text-xs text-zinc-300">استقرار CLS البصري</div>
-                </div>
-                <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-4 text-center">
-                  <div className="text-2xl font-black text-emerald-400">100%</div>
-                  <div className="mt-1 text-xs text-zinc-300">أرشفة الصفحات الربحية</div>
-                </div>
-                <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-4 text-center">
-                  <div className="text-2xl font-black text-emerald-400">Valid</div>
-                  <div className="mt-1 text-xs text-zinc-300">JSON-LD Schema & Hreflang</div>
-                </div>
-              </div>
-            )}
-          </div>
         </div>
       </section>
 

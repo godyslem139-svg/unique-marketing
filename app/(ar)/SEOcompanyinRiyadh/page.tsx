@@ -1283,7 +1283,7 @@ export default function RiyadhSeoPage() {
               <h1 className="mt-6 text-3xl font-black leading-[1.22] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 شركة سيو في الرياض{" "}
                 <span className="bg-gradient-to-l from-blue-400 via-cyan-300 to-amber-300 bg-clip-text text-transparent">
-                  تحسين الظهور في قوقل وخرائط جوجل داخل الرياض
+                  لتحسين ظهورك في قوقل وخرائط جوجل وزيادة العملاء
                 </span>
               </h1>
 

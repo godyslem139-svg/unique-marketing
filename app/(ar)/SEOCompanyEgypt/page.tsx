@@ -137,7 +137,7 @@ export const metadata: Metadata = {
   title:
     "شركة سيو في مصر | تصدر جوجل والذكاء الاصطناعي — UNIQUE",
   description:
-    "شركة سيو في مصر لتحسين محركات البحث (SEO & GEO) للشركات والمتاجر الإلكترونية في القاهرة والإسكندرية. نتائج موثقة من Search Console، تصدر خرائط جوجل، وباقات شفافة تبدأ من $250 شهرياً.",
+    "شركة سيو في مصر لتحسين محركات البحث (SEO & GEO) للشركات والمتاجر الإلكترونية في القاهرة والإسكندرية. عمل تقني على الموقع ومحتوى يجاوب على أسئلة عملائك، وتحسين الظهور في بحث جوجل وخرائط جوجل، وباقات واضحة السعر.",
   keywords: [
     "شركة سيو في مصر",
     "افضل شركة سيو في مصر",
@@ -155,7 +155,7 @@ export const metadata: Metadata = {
     images: [{ url: "https://www.uniquee-ws.com/og-image.png", width: 1200, height: 630, alt: "UNIQUE Digital Agency" }],
     title: "شركة سيو في مصر — UNIQUE Digital Agency",
     description:
-      "استراتيجيات سيو تقني ومحتوى دلالي وسيو محلي لمضاعفة زياراتك ومبيعاتك من جوجل في مصر بنتائج موثقة وتقارير Search Console شهرية.",
+      "استراتيجيات سيو تقني ومحتوى دلالي وسيو محلي لتحسين ظهورك في جوجل وزيادة زياراتك ومبيعاتك في مصر، مع تقارير Search Console شهرية.",
     url: "https://www.uniquee-ws.com/SEOCompanyEgypt",
     siteName: "UNIQUE Digital Agency",
     locale: "ar_EG",
@@ -292,9 +292,9 @@ interface EgyptSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "growth",
-    value: "+310%",
-    title: "متوسط نمو الزيارات العضوية",
-    subtitle: "نمو حقيقي وموثّق عبر Google Search Console على الكلمات البيعية في السوق المصري.",
+    value: "بحث جوجل",
+    title: "نمو الزيارات العضوية",
+    subtitle: "نعمل على الكلمات البيعية في السوق المصري، ونقيس التقدم من حسابك في Google Search Console.",
     accent: "emerald",
   },
   {
@@ -614,7 +614,7 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
       "منع أرشفة صفحات الفلاتر والسلة وتوجيه قوة الزحف لصفحات التصنيفات المربحة",
       "ضبط Product + Offer (EGP) + AggregateRating Schema لإظهار السعر والنجوم في جوجل",
     ],
-    expectedGrowth: "+180% إلى +340% نمو في زيارات ومبيعات جوجل العضوية خلال 4-6 أشهر",
+    expectedGrowth: "خطة عمل من 4 إلى 6 أشهر لتحسين ظهور المتجر في بحث جوجل وزيادة الطلبات العضوية",
     whatsappMsg: "مرحباً UNIQUE، لدي متجر WooCommerce في مصر وأريد تحسينه لتصدر جوجل.",
   },
   {
@@ -629,7 +629,7 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
       "إصلاح مشاكل تكرار روابط المنتجات داخل المجموعات (Canonical URLs)",
       "تحسين سرعة القالب وربط مدونة إرشادية تدفع الزوار مباشرة لصفحات الشراء",
     ],
-    expectedGrowth: "خفض الاعتماد على الإعلانات بنسبة 35% وبناء مبيعات عضوية يومية مستمرة",
+    expectedGrowth: "بناء مبيعات عضوية يومية تقلل الاعتماد على الإعلانات المدفوعة",
     whatsappMsg: "مرحباً UNIQUE، لدي متجر Shopify أو EasyOrder في مصر وأريد خطة سيو لزيادة المبيعات.",
   },
   {
@@ -649,72 +649,12 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS_EGYPT: GscCaseStudy[] = [
-  {
-    id: "cs-real-estate-eg",
-    sector: "التطوير والتسويق العقاري",
-    cityInEgypt: "القاهرة الجديدة والتجمع الخامس",
-    platform: "Next.js + Sanity CMS",
-    projectTitle: "منصة تسويق ومشروعات عقارية — شرق القاهرة",
-    timeframe: "خلال 5 أشهر",
-    clicksBefore: "1,150 / شهر",
-    clicksAfter: "14,800 / شهر",
-    impressionsAfter: "490K ظهور",
-    revenueGrowth: "+380% استفسارات واتساب مؤهلة",
-    topKeywordsRanked: [
-      "شقق للبيع في التجمع الخامس",
-      "كمبوندات القاهرة الجديدة",
-      "أسعار شقق العاصمة الإدارية",
-    ],
-    summary:
-      "أعدنا بناء هيكل صفحات الكمبوندات مع جداول أسعار محدثة وSchema عقاري، مما قفز بالموقع للمراكز الثلاثة الأولى وخفّض تكلفة العميل مقارنة بإعلانات ميتا.",
-  },
-  {
-    id: "cs-ecom-eg",
-    sector: "التجارة الإلكترونية (براند محلي)",
-    cityInEgypt: "القاهرة والإسكندرية",
-    platform: "WooCommerce",
-    projectTitle: "متجر إلكتروني لمنتجات العناية والأزياء — مصر",
-    timeframe: "خلال 4 أشهر",
-    clicksBefore: "2,400 / شهر",
-    clicksAfter: "19,200 / شهر",
-    impressionsAfter: "620K ظهور",
-    revenueGrowth: "+265% مبيعات عضوية من جوجل",
-    topKeywordsRanked: [
-      "أفضل منتجات عناية في مصر",
-      "شراء أونلاين مصر",
-      "عروض متاجر مصر",
-    ],
-    summary:
-      "حللنا مشاكل تكرار الفلاتر وأنشأنا صفحات تصنيفات بيعية مع Product Schema بالأسعار بالجنيه، ما أدى لمضاعفة الطلبات اليومية المجانية من جوجل.",
-  },
-  {
-    id: "cs-medical-eg",
-    sector: "العيادات والمراكز الطبية",
-    cityInEgypt: "الشيخ زايد والمعادي والإسكندرية",
-    platform: "WordPress + Local SEO",
-    projectTitle: "مجموعة عيادات متخصصة في الأسنان والتجميل",
-    timeframe: "خلال 90 يوماً",
-    clicksBefore: "680 / شهر",
-    clicksAfter: "7,450 / شهر",
-    impressionsAfter: "215K ظهور",
-    revenueGrowth: "+210% مكالمات وحجوزات خرائط جوجل",
-    topKeywordsRanked: [
-      "أفضل دكتور أسنان في الشيخ زايد",
-      "مركز تجميل في المعادي",
-      "أسعار زراعة الأسنان في مصر",
-    ],
-    summary:
-      "جمعنا بين تصدر Local 3-Pack على خرائط جوجل ومقالات طبية موثّقة وفق E-E-A-T، ما ضاعف الحجوزات المباشرة دون زيادة ميزانية الإعلانات.",
-  },
-];
-
 const EGYPT_6_SECTORS: EgyptSectorItem[] = [
   {
     id: "sec-real-estate",
     sectorName: "شركات العقارات والمطورين",
     projectsCount: "خبرة عالية في شرق وغرب القاهرة",
-    avgGrowth: "+340% زيارات بيعية",
+    avgGrowth: "زيارات بيعية من بحث جوجل",
     description:
       "استهداف أدق كلمات الكمبوندات والوحدات السكنية والإدارية في القاهرة الجديدة والشيخ زايد والساحل الشمالي.",
     keySeoFocus: [
@@ -728,7 +668,7 @@ const EGYPT_6_SECTORS: EgyptSectorItem[] = [
     id: "sec-medical",
     sectorName: "العيادات والمستشفيات والمراكز الطبية",
     projectsCount: "تطبيق صارم لمعايير YMYL / E-E-A-T",
-    avgGrowth: "+220% حجوزات ومكالمات",
+    avgGrowth: "حجوزات ومكالمات من خرائط جوجل",
     description:
       "رفع ثقة جوجل والمرضى بموقعك الطبي وتصدر خرائط جوجل والكلمات العلاجية في نطاق عيادتك.",
     keySeoFocus: [
@@ -742,7 +682,7 @@ const EGYPT_6_SECTORS: EgyptSectorItem[] = [
     id: "sec-ecom",
     sectorName: "المتاجر الإلكترونية والبراندات",
     projectsCount: "WooCommerce • Shopify • EasyOrder",
-    avgGrowth: "+260% مبيعات عضوية",
+    avgGrowth: "مبيعات عضوية من بحث جوجل",
     description:
       "تحويل البحث اليومي عن المنتجات والأسعار في مصر إلى طلبات مباشرة تقلل اعتمادك على الإعلانات الممولة.",
     keySeoFocus: [
@@ -756,7 +696,7 @@ const EGYPT_6_SECTORS: EgyptSectorItem[] = [
     id: "sec-factories",
     sectorName: "المصانع وشركات الاستيراد والتصدير",
     projectsCount: "سيو B2B محلي ودولي",
-    avgGrowth: "+190% طلبات تسعير RFQ",
+    avgGrowth: "طلبات تسعير RFQ من بحث جوجل",
     description:
       "جذب تجار الجملة والمستوردين من مصر والخليج وأوروبا عبر تصدر كلمات التصنيع والتوريد بالعربي والإنجليزي.",
     keySeoFocus: [
@@ -770,7 +710,7 @@ const EGYPT_6_SECTORS: EgyptSectorItem[] = [
     id: "sec-tourism",
     sectorName: "السياحة والفنادق والغوص والرحلات",
     projectsCount: "سيو متعدد اللغات (حتى 7 لغات)",
-    avgGrowth: "+290% حجوزات مباشرة",
+    avgGrowth: "حجوزات مباشرة من خرائط جوجل",
     description:
       "زيادة الحجوزات المباشرة بدون عمولات المنصات الوسيطة عبر تصدر جوجل باللغات الإنجليزية والألمانية والعربية.",
     keySeoFocus: [
@@ -784,7 +724,7 @@ const EGYPT_6_SECTORS: EgyptSectorItem[] = [
     id: "sec-services",
     sectorName: "شركات الخدمات، الديكور، المحاماة والتعليم",
     projectsCount: "استهداف نية شراء عالية",
-    avgGrowth: "+240% عملاء واتساب",
+    avgGrowth: "عملاء واتساب من خرائط جوجل",
     description:
       "تصدر الكلمات التي يبحث بها العميل الجاهز للتعاقد فوراً مثل «أفضل شركة...» و«أسعار... في مصر».",
     keySeoFocus: [
@@ -836,7 +776,7 @@ const UNIQUE_4_SEO_TABLES_EGYPT: SeoAuditTableGroup[] = [
   {
     id: "reporting-table",
     tableTitle: "4. القياس والتقارير الشهرية (Reporting)",
-    tableBadge: "شفافية 100%",
+    tableBadge: "شفافية في التقارير",
     items: [
       "تقرير شهري مباشر من Google Search Console (النقرات والظهور والترتيب)",
       "تقرير تتبع ترتيب الكلمات المفتاحية المستهدفة أسبوعاً بأسبوع",
@@ -1314,106 +1254,6 @@ export default function EgyptSeoPage() {
               </div>
             </div>
 
-            {/* Hero Left Visual: Live Egypt GSC & Google Maps Local 3-Pack Simulator */}
-            <div className="lg:col-span-5">
-              <div className="rounded-3xl bg-[#070B14] border border-blue-500/25 p-5 sm:p-6 shadow-2xl shadow-blue-950/40 space-y-5">
-                <div className="flex items-center justify-between border-b border-neutral-800 pb-4">
-                  <div className="flex items-center gap-2.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="text-xs font-bold text-cyan-300">
-                      لوحة متابعة الأداء — Google Search Console (مصر)
-                    </span>
-                  </div>
-                  <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                    +310% نمو عضوي
-                  </span>
-                </div>
-
-                {/* GSC Metrics Strip */}
-                <div className="grid grid-cols-3 gap-3">
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">إجمالي النقرات</div>
-                    <div className="text-xl font-black text-blue-400" dir="ltr">41.4K</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ 295% سنوياً</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">مرات الظهور</div>
-                    <div className="text-xl font-black text-cyan-300" dir="ltr">1.32M</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ بحث مصر</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">متوسط الترتيب</div>
-                    <div className="text-xl font-black text-amber-300" dir="ltr">#2.1</div>
-                    <div className="text-[10px] text-cyan-300 font-semibold mt-0.5">كلمات بيعية</div>
-                  </div>
-                </div>
-
-                {/* Visual Growth Bars */}
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4">
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-semibold text-neutral-300 flex items-center gap-1.5">
-                      <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
-                      مسار نمو الزيارات العضوية (90 – 180 يوم)
-                    </span>
-                    <span className="text-[11px] text-neutral-500">موثّق GSC</span>
-                  </div>
-                  <div className="flex items-end justify-between gap-2 h-24 pt-2" dir="ltr">
-                    {[16, 23, 33, 45, 58, 71, 86, 100].map((h, i) => (
-                      <div key={i} className="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
-                        <div
-                          style={{ height: `${h}%` }}
-                          className={`w-full rounded-t-md ${
-                            i >= 6
-                              ? "bg-gradient-to-t from-blue-600 via-cyan-400 to-emerald-400"
-                              : "bg-gradient-to-t from-blue-950 to-blue-500/80"
-                          }`}
-                        />
-                        <span className="text-[10px] text-neutral-500">M{i + 1}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Egypt Google Maps Local 3-Pack Preview */}
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4 space-y-2.5">
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="font-bold text-white flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                      خرائط جوجل في مصر (مثال توضيحي)
-                    </span>
-                    <span className="text-[11px] text-amber-300 font-semibold">التجمع • زايد • الإسكندرية</span>
-                  </div>
-                  {[
-                    { rank: "#1", name: "علامتك التجارية (بإشراف UNIQUE SEO)", stat: "+185 مكالمة/شهر" },
-                    { rank: "#2", name: "منافس محلي أ", stat: "بدون Schema" },
-                    { rank: "#3", name: "منافس محلي ب", stat: "سرعة ضعيفة" },
-                  ].map((row, idx) => (
-                    <div
-                      key={idx}
-                      className={`flex items-center justify-between px-3 py-2 rounded-xl text-xs border ${
-                        idx === 0
-                          ? "bg-blue-500/12 border-blue-500/40 text-white"
-                          : "bg-black/60 border-neutral-800/80 text-neutral-400"
-                      }`}
-                    >
-                      <div className="flex items-center gap-2 min-w-0">
-                        <span
-                          className={`px-1.5 py-0.5 rounded font-black text-[10px] ${
-                            idx === 0 ? "bg-emerald-500/20 text-emerald-300" : "bg-neutral-800 text-neutral-400"
-                          }`}
-                        >
-                          {row.rank}
-                        </span>
-                        <span className="truncate font-semibold">{row.name}</span>
-                      </div>
-                      <span className={`shrink-0 mr-2 text-[11px] font-bold ${idx === 0 ? "text-amber-300" : "text-neutral-500"}`}>
-                        {row.stat}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* 4 Hero KPI Cards */}
@@ -1716,73 +1556,10 @@ export default function EgyptSeoPage() {
       </section>
 
       {/* ====================================================================
-          7. DOCUMENTED GSC RESULTS + 6 EGYPTIAN SECTORS
+          7. 6 EGYPTIAN SECTORS — PLANS PER INDUSTRY
       ==================================================================== */}
       <section id="results" className="py-20 lg:py-24 border-b border-neutral-900 bg-[#03050A]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="نتائج موثّقة بالأرقام"
-            title="نمو حقيقي وملموس في"
-            highlight="Google Search Console بالسوق المصري"
-            subtitle="نقيس نجاح كل حملة سيو بعدد النقرات البيعية، المكالمات، والطلبات الفعلية لا بالكلام الإنشائي."
-          />
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 mb-20">
-            {GSC_DOCUMENTED_RESULTS_EGYPT.map((cs) => (
-              <div
-                key={cs.id}
-                className="rounded-3xl bg-[#070B14] border border-neutral-800 hover:border-emerald-500/40 p-7 flex flex-col justify-between transition"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                      {cs.sector}
-                    </span>
-                    <span className="text-[11px] font-semibold text-neutral-400">{cs.timeframe}</span>
-                  </div>
-
-                  <h3 className="text-xl font-extrabold text-white mb-2">{cs.projectTitle}</h3>
-                  <div className="text-xs text-cyan-300 font-medium mb-4">
-                    {cs.cityInEgypt} • {cs.platform}
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-3 mb-5">
-                    <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3">
-                      <div className="text-[10px] text-neutral-500">النقرات (قبل ← بعد)</div>
-                      <div className="text-xs sm:text-sm font-black text-white mt-1">
-                        {cs.clicksBefore} ← <span className="text-emerald-400">{cs.clicksAfter}</span>
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3">
-                      <div className="text-[10px] text-neutral-500">أثر المبيعات والعملاء</div>
-                      <div className="text-xs sm:text-sm font-black text-amber-300 mt-1">{cs.revenueGrowth}</div>
-                    </div>
-                  </div>
-
-                  <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed mb-5">
-                    {cs.summary}
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-neutral-800/80">
-                  <div className="text-[11px] text-neutral-500 font-bold mb-2">
-                    أبرز الكلمات المتصدرة ({cs.impressionsAfter}):
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {cs.topKeywordsRanked.map((kw, i) => (
-                      <span
-                        key={i}
-                        className="px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-[11px] text-blue-200"
-                      >
-                        {kw}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
           <SectionHeader
             badge="استراتيجيات حسب القطاع"
             title="خطط سيو متخصصة لـ"

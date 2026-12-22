@@ -144,9 +144,8 @@ export const metadata: Metadata = {
   title:
     "شركة سيو في السعودية | تحسين محركات البحث SEO | Unique",
   description:
-    "شركة سيو في السعودية (الرياض، جدة، الدمام). نضاعف زيارات ومبيعات موقعك ومتجرك على سلة وزد وشوبيفاي وووردبريس و Next.js عبر استراتيجيات SEO تقنية، محتوى بيعي، وباك لينك آمن بنتائج موثقة في Google Search Console.",
+    "شركة سيو في السعودية (الرياض، جدة، الدمام). نحسّن ظهور موقعك أو متجرك على سلة وزد وشوبيفاي وووردبريس و Next.js في بحث جوجل وخرائط جوجل ونتائج الذكاء الاصطناعي، عبر عمل تقني على الموقع ومحتوى يجاوب على أسئلة عملائك.",
   keywords: [
-    "شركة سيو في السعودية",
     "شركة سيو في السعودية",
     "شركة تحسين محركات البحث في السعودية",
     "شركة سيو في الرياض",
@@ -196,7 +195,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "شركة سيو في السعودية | شركة تحسين محركات البحث SEO | Unique",
     description:
-      "نتائج موثقة من Google Search Console لمضاعفة الزيارات والمبيعات العضوية للشركات والمتاجر الإلكترونية في المملكة العربية السعودية.",
+      "شركة سيو في السعودية للشركات والمتاجر الإلكترونية: عمل تقني على الموقع ومحتوى يجاوب على أسئلة عملائك لتحسين ظهورك في بحث جوجل وخرائط جوجل.",
   },
 };
 
@@ -305,9 +304,9 @@ interface SaudiSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-gsc-clicks",
-    value: "+380%",
-    title: "متوسط نمو الزيارات العضوية من جوجل",
-    subtitle: "نتائج موثقة بالأرقام الفعلية من داخل حسابات Google Search Console لعملائنا في المملكة",
+    value: "بحث جوجل",
+    title: "نمو الزيارات العضوية من جوجل",
+    subtitle: "نعمل على الظهور في نتائج البحث لخدماتك ومنتجاتك داخل المملكة، ونقيس التقدم من حسابك في Google Search Console",
     accent: "emerald",
   },
   {
@@ -381,7 +380,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
       "تحسين صفحات المنتجات والتصنيفات الرئيسية",
       "تفعيل النتائج الغنية للمنتجات (Rich Product Snippets)",
     ],
-    whatsappText: "مرحباً شركة Unique، أمتلك متجراً إلكترونياً في السعودية وأرغب في خدمة سيو المتاجر لمضاعفة المبيعات العضوية.",
+    whatsappText: "مرحباً شركة Unique، أمتلك متجراً إلكترونياً في السعودية وأرغب في خدمة سيو المتاجر لتحسين ظهور متجري وزيادة المبيعات العضوية.",
   },
   {
     id: "ksa-seo-keywords",
@@ -415,7 +414,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     summary:
       "نطور كل صفحة داخل موقعك لتكون مثالية في عيون خوارزميات جوجل ومقنعة تماماً للزائر السعودي. نضبط العناوين، الترويسات، الروابط الداخلية، وعناصر الثقة لضمان ارتفاع نسبة النقر (CTR) ومعدل التحويل البيعي.",
     businessImpactInKSA:
-      "رفع ترتيب الصفحات الحالية في جوجل مع مضاعفة نسبة تحول الزوار إلى اتصالات وطلبات عبر واتساب.",
+      "رفع ترتيب الصفحات الحالية في جوجل وتحسين نسبة تحول الزوار إلى اتصالات وطلبات عبر واتساب.",
     executionChecklist: [
       "صياغة Meta Title و Meta Description جذابة ترفع نسبة النقر إلى الظهور (CTR) في صفحة نتائج جوجل السعودية",
       "تنظيم التسلسل الهرمي للترويسات (H1, H2, H3) وتضمين المرادفات الدلالية (NLP & LSI Entities) بشكل طبيعي",
@@ -442,7 +441,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
       "زيادة الاتصالات الهاتفية المباشرة وطلبات الاتجاهات على خرائط جوجل بنسبة تتجاوز 280% في المدن المستهدفة.",
     executionChecklist: [
       "إنشاء وتوثيق وتحسين ملف نشاطك التجاري على Google Business Profile (خرائط جوجل) بالكلمات المفتاحية المحلية",
-      "بناء صفحات هبوط محلية مخصصة لمدن المملكة (الرياض، جدة، الدمام، الخبر، مكة، المدينة...) بمحتوى فريد 100%",
+      "بناء صفحات هبوط محلية مخصصة لمدن المملكة (الرياض، جدة، الدمام، الخبر، مكة، المدينة...) بمحتوى مكتوب لمدينتك وخدمتك، لا نسخ من صفحات أخرى",
       "توحيد بيانات النشاط (NAP: الاسم، العنوان، رقم الهاتف) في الأدلة التجارية السعودية الموثوقة",
       "استراتيجية احترافية لزيادة التقييمات الإيجابية الحقيقية والرد عليها بطرق تعزز الثقة والترتيب المحلي",
     ],
@@ -471,7 +470,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     ],
     deliverables: [
       "خطة محتوى شهرية مبنية على العناقيد الموضوعية",
-      "مقالات وصفحات بيعية حصرية متوافقة 100% مع السيو",
+      "مقالات وصفحات بيعية مكتوبة لخدمتك ومتوافقة مع إرشادات جوجل",
       "تحديث وتطوير المحتوى القديم لرفع ترتيبه (Content Refresh)",
     ],
     whatsappText: "مرحباً شركة Unique، أرغب في خطة محتوى سيو وبناء سلطة موضوعية لموقعي في السعودية.",
@@ -479,7 +478,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
   {
     id: "ksa-seo-linkbuilding",
     number: "07",
-    badge: "قوة الدومين بطرق آمنة 100%",
+    badge: "قوة الدومين بطرق آمنة",
     title: "بناء الروابط الخلفية الآمنة والجيست بوست الموثوق (White-Hat Link Building)",
     englishName: "High-Authority White-Hat Backlinks & Saudi Digital PR",
     summary:
@@ -493,7 +492,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
       "فحص وتنظيف ملف الروابط القديم والتنصل من أي روابط ضارة أو سبام (Toxic Backlink Disavow)",
     ],
     deliverables: [
-      "روابط خلفية سياقية عالية الجودة (White-Hat 100%)",
+      "روابط خلفية سياقية عالية الجودة (White-Hat)",
       "تنظيف وحماية ملف الباك لينك من الروابط الضارة",
       "تقرير شهري شفاف بكافة الروابط المنشأة ومقاييسها",
     ],
@@ -552,54 +551,6 @@ const ECOMMERCE_SEO_PLATFORMS_KSA: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS: GscCaseStudy[] = [
-  {
-    id: "gsc-case-1",
-    sector: "متجر عطور وبخور وعود فاخر",
-    city: "الرياض وكافة مناطق المملكة",
-    platform: "متجر سلة (Salla)",
-    projectTitle: "الانتقال من الاعتماد الكامل على إعلانات سناب إلى 42,000+ نقرة عضوية شهرياً",
-    timeframe: "خلال 4 أشهر",
-    clicksBefore: "1,450 نقرة/شهر",
-    clicksAfter: "42,800 نقرة/شهر",
-    impressionsAfter: "510,000+ ظهور في جوجل السعودية",
-    revenueGrowth: "+340% نمو في المبيعات العضوية بدون إعلانات",
-    topKeywordsRanked: ["أفضل متجر عود في السعودية", "بخور ملكي فاخر", "عطور النيش الرياض"],
-    summary:
-      "أعدنا هيكلة 18 قسماً رئيسياً و 240 منتجاً على متجر سلة، مع كتابة أوصاف حسية بيعية وبناء عنقود مقالات عن العود والعطور وروابط خلفية آمنة.",
-  },
-  {
-    id: "gsc-case-2",
-    sector: "شركة مقاولات عامة ومظلات وساندوتش بانل وهناجر",
-    city: "جدة والرياض والدمام",
-    platform: "Next.js 16 + Sanity CMS",
-    projectTitle: "تصدر المراكز الثلاثة الأولى لأكثر من 65 كلمة خدمية عالية القيمة",
-    timeframe: "خلال 75 يوماً",
-    clicksBefore: "620 نقرة/شهر",
-    clicksAfter: "28,900 نقرة/شهر",
-    impressionsAfter: "340,000+ ظهور لعملاء يبحثون عن مقاولات",
-    revenueGrowth: "+410% زيادة في اتصالات وطلبات التسعير عبر واتساب",
-    topKeywordsRanked: ["تركيب ساندوتش بانل", "مظلات وسواتر جدة", "مقاول هناجر ومستودعات الرياض"],
-    summary:
- "بناء صفحات خدمات متخصصة فائقة السرعة (PageSpeed) مع معارض أعمال وفيديوهات مضغوطة وتطبيق LocalBusiness & Service Schema.",
-  },
-  {
-    id: "gsc-case-3",
-    sector: "مجمع عيادات أسنان وجلدية وتجميل",
-    city: "جدة والرياض",
-    platform: "WordPress & Elementor Pro",
-    projectTitle: "مضاعفة حجوزات المواعيد الطبية وتصدر البحث المحلي وخرائط جوجل",
-    timeframe: "خلال 3 أشهر",
-    clicksBefore: "2,100 نقرة/شهر",
-    clicksAfter: "34,500 نقرة/شهر",
-    impressionsAfter: "460,000+ ظهور في البحث المحلي والطبي",
-    revenueGrowth: "+275% نمو في حجوزات العيادة الشهرية",
-    topKeywordsRanked: ["أفضل عيادة أسنان في جدة", "ابتسامة هوليوود الرياض", "عيادة ليزر وتجميل"],
-    summary:
-      "تطوير صفحات مستقلة لكل خدمة طبية وطبيب وفق معايير جوجل الطبية E-E-A-T مع تحسين ملف Google Business Profile للظهور في قمة الخرائط.",
-  },
-];
-
 const SEO_VS_ADS_COMPARISON: SeoVsAdsRow[] = [
   {
     criterion: "استمرارية الزيارات والمبيعات",
@@ -621,7 +572,7 @@ const SEO_VS_ADS_COMPARISON: SeoVsAdsRow[] = [
   },
   {
     criterion: "المنهجية التقنية وجودة الروابط",
-    uniqueSeo: "فحص هندسي شامل + محتوى بيعي متخصص + روابط White-Hat آمنة 100%",
+    uniqueSeo: "فحص هندسي شامل + محتوى بيعي متخصص + روابط White-Hat آمنة",
     paidAds: "لا تحسن من جودة موقعك التقنية أو سلطته في محركات البحث",
     randomCheapSeo: "وعود وهمية بـ 300 باك لينك سبام و 80 مقال منسوخ بالذكاء الاصطناعي الرخيص",
   },
@@ -699,8 +650,8 @@ const NINETY_DAY_ROADMAP: NinetyDayPhase[] = [
     title: "الفحص الهندسي الشامل وإصلاح السيو التقني (Technical Foundation)",
     description:
       "نفحص موقعك بالكامل عبر Screaming Frog و GSC، نصلح أخطاء الأرشفة والـ Canonical وروابط 404، ونرفع سرعة الموقع على الهواتف الذكية.",
-    tasks: ["فحص تقني شامل 100%", "ضبط Canonical & Sitemap", "تحسين سرعة Core Web Vitals", "تركيب أكواد Schema.org"],
-    milestoneOutput: "موقع سليم برمجياً 100% وجاهز للزحف والأرشفة الفورية في جوجل",
+    tasks: ["فحص تقني شامل", "ضبط Canonical & Sitemap", "تحسين سرعة Core Web Vitals", "تركيب أكواد Schema.org"],
+    milestoneOutput: "موقع سليم برمجياً وجاهز للزحف والأرشفة الفورية في جوجل",
   },
   {
     phaseNum: "02",
@@ -779,11 +730,11 @@ const SAUDI_SEO_PACKAGES_SAR: SaudiSeoPackageSAR[] = [
       "تهيئة شاملة لسيو المتاجر (الأقسام، الفلاتر، Product Schema، وتحسين حتى 30 صفحة/منتج شهرياً)",
       "خطة بناء سلطة موضوعية (Topical Authority) مع كتابة 12 مقالاً أو صفحة بيعية متخصصة شهرياً",
       "استهداف متعدد المدن في السعودية (الرياض، جدة، الدمام...) وتصدر نتائج الخرائط والبحث المحلي",
-      "حملة بناء باك لينك وجيست بوست قوية وآمنة 100% من مواقع عربية وخليجية موثوقة ذات DR عالٍ",
+      "حملة بناء باك لينك وجيست بوست قوية وآمنة من مواقع عربية وخليجية موثوقة ذات DR عالٍ",
       "تهيئة الموقع للظهور في إجابات الذكاء الاصطناعي (Google AI Overviews & ChatGPT Search)",
     ],
     technicalAndContentFeatures: [
-      "تحسين معدل التحويل (CRO) ومسارات الشراء والتواصل عبر واتساب لمضاعفة المبيعات الفعلية",
+      "تحسين معدل التحويل (CRO) ومسارات الشراء والتواصل عبر واتساب لزيادة المبيعات الفعلية",
       "تحليل شهري لتحركات المنافسين واقتناص الفرص والكلمات الجديدة في السوق السعودي",
     ],
     reportingAndSupport: "تقارير أداء نصف شهرية وشهرية موثقة من GSC & GA4 + مدير مشروع مخصص على واتساب",
@@ -826,7 +777,7 @@ const SAUDI_SEO_FAQS: SaudiSeoFaq[] = [
   {
     id: "sfaq-2",
     category: "سيو المتاجر الإلكترونية",
-    question: "أمتلك متجراً على منصة سلة (أو زد / شوبيفاي)، هل يمكنكم مضاعفة مبيعاته من جوجل بدون إعلانات؟",
+    question: "أمتلك متجراً على منصة سلة (أو زد / شوبيفاي)، كيف تزيدون مبيعاته من جوجل بدون الاعتماد على الإعلانات؟",
     answer:
       "بكل تأكيد! نحن متخصصون بعمق في سيو متاجر سلة وزد وشوبيفاي في السوق السعودي. نقوم بإعادة هيكلة التصنيفات، كتابة أوصاف منتجات شرائية متوافقة مع السيو، تفعيل بيانات Product Schema لعرض السعر بالريال والتقييمات في جوجل، وبناء مدونة تجلب المشترين الباحثين عن منتجاتك مباشرة لمتجرك 24/7.",
   },
@@ -835,7 +786,7 @@ const SAUDI_SEO_FAQS: SaudiSeoFaq[] = [
     category: "الأمان ومنهجية العمل",
     question: "ما الفرق بين طريقة عمل Unique وبين الشركات التي تعد بـ 300 باك لينك و 80 مقالاً شهرياً؟",
     answer:
- "الشركات التي تعد بمئات الروابط الخلفية وعشرات المقالات الرخيصة شهرياً تستخدم برامج آلية ومزارع روابط مشبوهة (Black-Hat Spam) تؤدي في النهاية إلى معاقبة موقعك وحذفه من نتائج جوجل. في وكالة Unique، نحن مهندسو برمجيات وخبراء سيو نطبق استراتيجيات White-Hat آمنة 100%: نهتم بجودة الكود البرمجي، سرعة الموقع ، المحتوى البيعي المتقن، والروابط الخلفية القوية والطبيعية التي تبني لموقعك سلطة حقيقية وتقلل مخاطر العقوبات عند تحديثات جوجل.",
+ "الشركات التي تعد بمئات الروابط الخلفية وعشرات المقالات الرخيصة شهرياً تستخدم برامج آلية ومزارع روابط مشبوهة (Black-Hat Spam) تؤدي في النهاية إلى معاقبة موقعك وحذفه من نتائج جوجل. في وكالة Unique، نحن مهندسو برمجيات وخبراء سيو نطبق استراتيجيات White-Hat آمنة: نهتم بجودة الكود البرمجي، سرعة الموقع ، المحتوى البيعي المتقن، والروابط الخلفية القوية والطبيعية التي تبني لموقعك سلطة حقيقية وتقلل مخاطر العقوبات عند تحديثات جوجل.",
   },
   {
     id: "sfaq-4",
@@ -1073,7 +1024,6 @@ export default function SaudiSeoPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
           <a href="#seo-services-ksa" className="hover:text-cyan-300 transition">خدمات السيو الشاملة</a>
           <a href="#ecommerce-seo-ksa" className="hover:text-cyan-300 transition">سيو متاجر سلة وزد وشوبيفاي</a>
-          <a href="#gsc-results" className="hover:text-cyan-300 transition">نتائج Search Console</a>
           <a href="#ai-geo-seo" className="hover:text-cyan-300 transition">سيو الذكاء الاصطناعي (GEO)</a>
           <a href="#saudi-cities" className="hover:text-cyan-300 transition">الرياض وجدة والمدن</a>
           <a href="#pricing-sar" className="hover:text-cyan-300 transition">الباقات بالدولار (USD)</a>
@@ -1119,7 +1069,7 @@ export default function SaudiSeoPage() {
 
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             {/* Right Column: Primary Commercial SEO Pitch */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-12">
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-bold text-emerald-300">
                 <Award className="h-4 w-4 text-amber-400" />
                 <span>
@@ -1136,9 +1086,7 @@ export default function SaudiSeoPage() {
 
               <p className="mt-6 text-base leading-relaxed text-slate-300 sm:text-lg lg:text-xl">
                 في السوق السعودي اليوم، الظهور في الصفحة الأولى من جوجل عندما يبحث
-                عميلك عن خدماتك أو منتجاتك ليس رفاهية؛ بل هو الفارق الحقيقي بين
-                شركة تضاعف أرباحها مجاناً كل شهر، وشركة تستنزف ميزانيتها يومياً في
-                الإعلانات الممولة. في وكالة{" "}
+                عميلك عن خدماتك أو منتجاتك يحدد من يصل إليه أولاً. في وكالة{" "}
                 <strong className="font-bold text-white">UNIQUE Digital Agency</strong>،
                 نجمع بين{" "}
                 <strong className="text-emerald-300">
@@ -1148,7 +1096,7 @@ export default function SaudiSeoPage() {
                 <strong className="text-cyan-300">
                   (سلة، زد، شوبيفاي، ووردبريس، أو Next.js)
                 </strong>{" "}
-                إلى ماكينة مبيعات عضوية مستدامة.
+                قناة عملاء تعمل إلى جانب إعلاناتك المدفوعة.
               </p>
 
               {/* 4 Trust Badges Grid */}
@@ -1174,7 +1122,7 @@ export default function SaudiSeoPage() {
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-amber-400" />
                   <span className="text-sm font-medium text-slate-200">
-                    استراتيجيات White-Hat آمنة 100% + تصدر بحث الذكاء الاصطناعي
+                    استراتيجيات White-Hat آمنة + تحسين الظهور في بحث الذكاء الاصطناعي
                   </span>
                 </div>
               </div>
@@ -1191,132 +1139,9 @@ export default function SaudiSeoPage() {
                   <span>اطلب فحص سيو مجاني لموقعك الآن</span>
                   <ArrowUpLeft className="h-5 w-5" />
                 </a>
-                <a
-                  href="#gsc-results"
-                  className="inline-flex items-center justify-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-base font-bold text-slate-200 backdrop-blur-md transition-all hover:border-emerald-400/50 hover:bg-white/10 hover:text-white"
-                >
-                  <TrendingUp className="h-5 w-5 text-emerald-400" />
-                  <span>شاهد نتائج عملائنا في السعودية</span>
-                </a>
               </div>
             </div>
 
-            {/* Left Column: Creative Live Google Search Console & SERP #1 Simulator */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl border border-emerald-500/35 bg-gradient-to-b from-[#07191e]/95 to-[#040811]/95 p-6 shadow-[0_0_65px_rgba(16,185,129,0.2)] backdrop-blur-2xl sm:p-7">
-                {/* Top Header of GSC Simulator */}
-                <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                  <div className="flex items-center gap-2">
-                    <span className="h-3 w-3 rounded-full bg-emerald-400" />
-                    <span className="h-3 w-3 rounded-full bg-amber-400" />
-                    <span className="h-3 w-3 rounded-full bg-cyan-400" />
-                  </div>
-                  <div className="flex items-center gap-2 rounded-lg bg-black/60 px-3 py-1 text-[11px] font-mono text-emerald-300 border border-emerald-500/25">
-                    <TrendingUp className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Google Search Console • KSA Property</span>
-                  </div>
-                </div>
-
-                {/* 4 GSC Metric Boxes */}
-                <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                  <div className="rounded-2xl border border-blue-500/30 bg-blue-600/15 p-3">
-                    <p className="text-[10px] text-blue-200">إجمالي النقرات</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      42.8K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +340% نمو
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-600/15 p-3">
-                    <p className="text-[10px] text-cyan-200">مرات الظهور</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      510K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +415% نمو
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-emerald-500/30 bg-emerald-600/15 p-3">
-                    <p className="text-[10px] text-emerald-200">نسبة النقر CTR</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      8.4%
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      أعلى من المعدل
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">متوسط الترتيب (مثال)</p>
-                    <p className="mt-1 font-mono text-lg font-black text-amber-300">
-                      #1.4
-                    </p>
-                    <span className="text-[10px] font-bold text-amber-300">
-                      جوجل السعودية
-                    </span>
-                  </div>
-                </div>
-
-                {/* Visual SVG Growth Curve Inside Card */}
-                <div className="mt-5 rounded-2xl border border-white/10 bg-black/60 p-4">
-                  <div className="flex items-center justify-between text-xs mb-2">
-                    <span className="font-bold text-slate-300">
-                      منحنى تصاعد الزيارات العضوية (90 يوماً)
-                    </span>
-                    <span className="font-mono text-[11px] text-emerald-400">
-                      Google.com.sa Organic Traffic
-                    </span>
-                  </div>
-                  <svg
-                    viewBox="0 0 400 100"
-                    className="h-24 w-full overflow-visible"
-                    aria-label="منحنى صعود الزيارات"
-                  >
-                    <defs>
-                      <linearGradient id="gscGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#10b981" stopOpacity="0.45" />
-                        <stop offset="100%" stopColor="#10b981" stopOpacity="0.0" />
-                      </linearGradient>
-                    </defs>
-                    <path
-                      d="M 0 90 Q 80 85, 140 68 T 260 35 T 400 8 L 400 100 L 0 100 Z"
-                      fill="url(#gscGrad)"
-                    />
-                    <path
-                      d="M 0 90 Q 80 85, 140 68 T 260 35 T 400 8"
-                      fill="none"
-                      stroke="#10b981"
-                      strokeWidth="3.5"
-                      strokeLinecap="round"
-                    />
-                    <circle cx="140" cy="68" r="4" fill="#38bdf8" />
-                    <circle cx="260" cy="35" r="4" fill="#38bdf8" />
-                    <circle cx="395" cy="9" r="5.5" fill="#fbbf24" />
-                  </svg>
-                </div>
-
-                {/* Simulated #1 Google Saudi Search Result Preview */}
-                <div className="mt-4 rounded-2xl border border-emerald-500/30 bg-[#07111e] p-4">
-                  <div className="flex items-center justify-between text-[11px] text-slate-400">
-                    <span className="font-bold text-emerald-400">
-                      مثال توضيحي لشكل نتيجة البحث في جوجل السعودية (أرقام افتراضية)
-                    </span>
-                    <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
-                      Rich Snippet مفعل
-                    </span>
-                  </div>
-                  <p className="mt-2 text-sm font-bold text-cyan-300">
-                    موقعك أو متجرك | الرياض وجدة والمملكة
-                  </p>
-                  <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
-                    <span>★★★★★</span>
-                    <span className="text-[11px] text-slate-300">
-                      تقييم 4.9 (أرقام افتراضية للتوضيح، وليست تقييمات حقيقية) • متوفر بالريال السعودي SAR
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* 4 Hero KPI Cards */}
@@ -1490,7 +1315,7 @@ export default function SaudiSeoPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="تخصص استثنائي في مضاعفة مبيعات المتاجر السعودية"
+            badge="تخصص عميق في سيو المتاجر السعودية"
             title="سيو المتاجر الإلكترونية في السعودية:"
             highlightedWord="سلة (Salla)، زد (Zid)، وشوبيفاي (Shopify)"
             subtitle="إذا كان متجرك يعتمد 100% على الإعلانات الممولة، فأنت تدفع إيجاراً يومياً مقابل كل طلب. نحن نبني لمتجرك أصولاً رقمية تستهدف البحث الشرائي في السعودية وتجلب لك طلبات عضوية."
@@ -1550,95 +1375,6 @@ export default function SaudiSeoPage() {
         </div>
       </section>
 
-      {/* =====================================================================
-          SECTION 5: DOCUMENTED GOOGLE SEARCH CONSOLE (GSC) RESULTS IN KSA
-      ===================================================================== */}
-      <section
-        id="gsc-results"
-        className="relative z-10 border-b border-white/10 py-20 lg:py-28"
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="لا نبيع وعوداً نظرية — بل نتحدث بلغة الأرقام الموثقة"
-            title="نتائج حقيقية من حسابات Google Search Console"
-            highlightedWord="لعملائنا في المملكة العربية السعودية"
-            subtitle="شاهد كيف تحولت المتاجر والشركات التي وثقت في وكالة Unique من مئات النقرات المحدودة إلى عشرات الآلاف من الزيارات الشرائية المستهدفة شهرياً في الرياض وجدة والدمام."
-          />
-
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {GSC_DOCUMENTED_RESULTS.map((item) => (
-              <div
-                key={item.id}
-                className="flex flex-col justify-between rounded-3xl border border-emerald-500/30 bg-gradient-to-b from-[#071922] to-[#030710] p-7 shadow-2xl"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="rounded-lg bg-emerald-500/15 px-3 py-1 font-bold text-emerald-300">
-                      {item.sector}
-                    </span>
-                    <span className="font-mono text-slate-400">{item.city}</span>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-black text-white">
-                    {item.projectTitle}
-                  </h3>
-                  <p className="mt-1 font-mono text-xs text-cyan-400">
-                    المنصة: {item.platform} • المدة: {item.timeframe}
-                  </p>
-
-                  {/* Before / After GSC Metrics Box */}
-                  <div className="mt-5 grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-black/60 p-4">
-                    <div>
-                      <p className="text-[11px] text-slate-400">النقرات قبل العمل</p>
-                      <p className="mt-1 text-sm font-bold text-slate-300 line-through">
-                        {item.clicksBefore}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-[11px] text-emerald-300">
-                        النقرات بعد السيو
-                      </p>
-                      <p className="mt-1 text-base font-black text-emerald-400">
-                        {item.clicksAfter}
-                      </p>
-                    </div>
-                    <div className="col-span-2 border-t border-white/10 pt-2.5 flex items-center justify-between text-xs">
-                      <span className="text-slate-400">إجمالي الظهور الشهري:</span>
-                      <span className="font-bold text-cyan-300">
-                        {item.impressionsAfter}
-                      </span>
-                    </div>
-                  </div>
-
-                  <p className="mt-4 text-xs leading-relaxed text-slate-300">
-                    {item.summary}
-                  </p>
-
-                  <div className="mt-4">
-                    <p className="text-[11px] font-bold text-amber-300 mb-2">
-                      أبرز الكلمات التي تصدرت النتيجة #1:
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {item.topKeywordsRanked.map((kw) => (
-                        <span
-                          key={kw}
-                          className="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-white border border-white/10"
-                        >
-                          #{kw}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-6 rounded-xl bg-emerald-500/15 p-3 text-center text-xs font-black text-emerald-300 border border-emerald-500/30">
-                  {item.revenueGrowth}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <CaseStudiesSection lang="ar" />
 
@@ -1860,7 +1596,7 @@ export default function SaudiSeoPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="استثمار شفاف وعائد مضاعف بدون رسوم خفية"
+            badge="استثمار شفاف بدون رسوم خفية"
             title="باقات وأسعار السيو في السعودية"
             highlightedWord="بالدولار الأمريكي (USD)"
             subtitle="اختر الباقة المناسبة لحجم موقعك أو متجرك الإلكتروني وتواصل معنا عبر واتساب لبدء العمل فوراً."
@@ -2007,7 +1743,7 @@ export default function SaudiSeoPage() {
             <div className="mx-auto max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Sparkles className="h-4 w-4" />
-                <span>احصل على تقرير فحص سيو شامل ومجاني 100%</span>
+                <span>احصل على تقرير فحص سيو شامل ومجاني</span>
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
