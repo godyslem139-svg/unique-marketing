@@ -451,7 +451,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع فاست موف الكويت", en: "The home page of Fast Move Kuwait" },
     },
     websitePoints: [{ ar: "شرح أنواع خدمات النقل والتغليف والتخزين", en: "The packing, moving and storage services set out" }, { ar: "أرقام هاتف قابلة للاتصال من الموبايل", en: "Tap-to-call phone numbers" }, { ar: "واتساب ونموذج تواصل", en: "WhatsApp and a contact form" }],
-    video: "",
+    video: "case-studies/fastmove-kuwait/fastmove-kuwait-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -603,7 +603,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/elsubaie/elsubaie-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
