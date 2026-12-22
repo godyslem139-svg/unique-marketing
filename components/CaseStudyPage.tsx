@@ -138,7 +138,11 @@ export default function CaseStudyPage({ study, lang }: { study: CaseStudy; lang:
         headline: study.title[lang],
         description: study.metaDescription[lang],
         inLanguage: lang,
-        datePublished: study.datePublished,
+        // Google wants a full ISO 8601 timestamp with an offset, not a bare date.
+        // The entries store YYYY-MM-DD; the business runs on Cairo time.
+        datePublished: /^\d{4}-\d{2}-\d{2}$/.test(study.datePublished)
+          ? `${study.datePublished}T00:00:00+02:00`
+          : study.datePublished,
         image: [
           study.websiteImage,
           ...(study.evidence ?? []),
