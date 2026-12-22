@@ -32,7 +32,7 @@ export default function EnPortfolioPage() {
     },
     {
       title: 'Elbadr Real Estate',
-      image: '/elbadrrealestate.com.webp',
+      image: '/elbadrrealestate.com.jpg',
       link: 'https://www.elbadrrealestate.com/',
       category: 'Real Estate'
     },

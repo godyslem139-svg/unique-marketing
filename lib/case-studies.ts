@@ -385,7 +385,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     summary: { ar: "موقع لشركة عقارات يعرض الوحدات والخدمات العقارية في صفحات منظمة للزائر الباحث عن عقار.", en: "A real estate company site that presents listings and property services in pages built for someone searching for a property." },
     services: [{ ar: "تصميم وتطوير الموقع", en: "Website design and build" }, { ar: "صفحات الوحدات", en: "Listing pages" }],
     websiteImage: {
-      src: "/elbadrrealestate.com.webp",
+      src: "/elbadrrealestate.com.jpg",
       width: 1600,
       height: 2143,
       alt: { ar: "الصفحة الرئيسية لموقع البدر للعقارات", en: "The home page of Al Badr Real Estate" },
@@ -429,7 +429,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/elmamlaka/elmamlaka-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -687,7 +687,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/quraany/quraany-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {

@@ -32,7 +32,7 @@ export default function PortfolioPage() {
     },
     {
       title: 'البدر للعقارات',
-      image: '/elbadrrealestate.com.webp',
+      image: '/elbadrrealestate.com.jpg',
       link: 'https://www.elbadrrealestate.com/',
       category: 'عقارات'
     },
