@@ -576,7 +576,7 @@ const FAQS: FaqItem[] = [
     category: "Tech & Budget",
     question: "Should I choose Flutter or separate Native Android & iOS apps?",
     answer:
-      "For over 85% of commercial apps—including e-commerce, booking, clinics, and delivery—Flutter is the smartest choice because it delivers smooth 60 FPS performance on both Android and iOS from one codebase while cutting cost and time by up to 45%. We recommend Native Swift/Kotlin only for apps with heavy hardware or specialized real-time processing needs.",
+      "For most commercial apps — including e-commerce, booking, clinics, and delivery — Flutter is the smartest choice because it delivers smooth 60 FPS performance on both Android and iOS from one codebase while cutting cost and time by up to 45%. We recommend Native Swift/Kotlin only for apps with heavy hardware or specialized real-time processing needs.",
   },
   {
     id: "faq-2",

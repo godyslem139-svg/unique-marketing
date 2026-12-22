@@ -256,7 +256,7 @@ const SIX_STORE_PILLARS: StorePillar[] = [
     title: "Mobile-First Storefront Built to Convert",
     subLabel: "One-Page Checkout • Upsells • High-Trust Product Pages",
     summary:
-      "Over 85% of shoppers in Egypt and the GCC buy from their phones. We design clean, branded storefronts with instant search, persuasive product pages, and frictionless mobile checkout.",
+      "Most shoppers in Egypt and the GCC buy from their phones. We design clean, branded storefronts with instant search, persuasive product pages, and frictionless mobile checkout.",
     impact: "Lifts visitor-to-buyer conversion rates and reduces bounce from paid social traffic.",
     features: [
       "100% responsive Mobile-First UI tailored for Arabic (RTL) & English (LTR)",

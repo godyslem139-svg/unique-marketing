@@ -460,7 +460,7 @@ const CORE_WEB_SERVICES_EGYPT: WebServicePillar[] = [
       "Sub-second load time to eliminate ad-click bounce on mobile networks",
       "Pre-filled WhatsApp CTAs and frictionless lead capture forms",
       "Full conversion tracking via Google Tag Manager, GA4, and Meta CAPI",
-      "Designed Mobile-First for Egypt's 85%+ smartphone ad audience",
+      "Designed mobile-first for Egypt's phone-first shoppers",
     ],
     deliverables: [
       "Full CRO Landing Page",
