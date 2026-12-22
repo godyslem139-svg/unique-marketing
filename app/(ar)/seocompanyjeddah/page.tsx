@@ -338,7 +338,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     englishName: "Technical SEO & Indexation Engineering",
     summary:
       "قبل أي محتوى جديد، نتأكد أن جوجل يستطيع قراءة الموقع أصلاً: صفحات لا تُؤرشف، ووسوم Canonical خاطئة، وسلاسل تحويلات، وخريطة موقع لا تعكس المنشور، وأخطاء Search Console مفتوحة. ننفذ الإصلاحات بأيدينا على Next.js وووردبريس وسلة وزد وشوبيفاي.",
-    businessImpactInRiyadh:
+    businessImpactInJeddah:
       "النتيجة التي تُقاس: صفحات أكثر مؤرشفة، وزحف منتظم، وسرعة تحميل على شبكة الجوال لا تُفقد الزائر قبل أن يقرأ العرض.",
     executionChecklist: [
       "إصلاح صفحات Non-Indexable ووسوم Canonical الخاطئة وصفحات 404 وسلاسل 301",
@@ -362,7 +362,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     englishName: "Jeddah Local SEO & Google Business Profile",
     summary:
       "جدة مدينة طويلة على ساحل، والمسافة بين أبحر والبلد ليست تفصيلاً: عميل أبحر لا يذهب إلى عيادة في الشرفية. لذلك تُبنى الصفحات على محاور الخدمة الفعلية: التحلية والروضة، الكورنيش والشاطئ، السلامة والحمراء، البلد، وأبحر. ولكل محور صفحة بمحتوى يخصه، وملف نشاط موثّق يطابقه.",
-    businessImpactInRiyadh:
+    businessImpactInJeddah:
       "النتيجة التي تُقاس: ظهور في نتائج الخريطة عند البحث باسم المحور، ومكالمات ونقرات واتساب منشؤها الملف نفسه.",
     executionChecklist: [
       "توثيق الملف وتصحيح الاسم والعنوان والهاتف وتوحيدها في الأدلة السعودية",
@@ -386,7 +386,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     englishName: "Bilingual Search for Visitors and Residents",
     summary:
       "جدة تستقبل زواراً طوال العام، وكثير من الخدمات فيها يُبحث عنها بالإنجليزية قبل العربية: سكن، نقل، مطاعم، جولات، خدمات للزوار. الصفحة التي تخاطب المقيم فقط تخسر نصف الطلب. نبني نسخة إنجليزية مكتوبة لا مترجمة، وصفحات تخدم سؤال الزائر، وربطاً صحيحاً بين النسختين.",
-    businessImpactInRiyadh:
+    businessImpactInJeddah:
       "النتيجة التي تُقاس: ظهور في البحث الإنجليزي إلى جانب العربي، وزائر يصل إلى صفحة تفهم ما يبحث عنه.",
     executionChecklist: [
       "نسخة إنجليزية مكتوبة لسؤال الزائر لا ترجمة حرفية للعربية",
@@ -410,7 +410,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     englishName: "B2B SEO for Trade, Import and Logistics",
     summary:
       "ميناء جدة الإسلامي والمنطقة الصناعية يجعلان جزءاً كبيراً من اقتصاد المدينة تجارة واستيراداً ولوجستيات. هذا البحث مؤسسي: مواصفة، وطاقة، ومدة تسليم، ووثائق. يحتاج صفحات خدمات وخطوط إنتاج بنطاق واضح، ونسخة إنجليزية بمستوى العربية، ومسار استفسار ينتهي برد.",
-    businessImpactInRiyadh:
+    businessImpactInJeddah:
       "النتيجة التي تُقاس: استفسارات مؤسسية من جهات تبحث عن مورّد لا عن معلومة.",
     executionChecklist: [
       "صفحة لكل خدمة أو خط إنتاج بمواصفات ونطاق تغطية",
