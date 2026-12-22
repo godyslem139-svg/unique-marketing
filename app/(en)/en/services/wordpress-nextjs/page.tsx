@@ -718,66 +718,21 @@ export default function WordPressNextjsEnglishPage() {
       {/* ====================================================================
           1. STICKY NAVIGATION BAR
       ==================================================================== */}
-      <header className="sticky top-0 z-50 border-b border-neutral-900/90 bg-[#000000]/90 backdrop-blur-xl">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-          <Link href="/en" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 via-cyan-500 to-emerald-500 p-[1px] shadow-lg shadow-blue-500/20">
-              <div className="w-full h-full rounded-[11px] bg-[#000000] flex items-center justify-center">
-                <span className="font-black text-lg bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">
-                  U
-                </span>
-              </div>
-            </div>
-            <div>
-              <div className="font-black text-base tracking-tight text-white group-hover:text-cyan-300 transition">
-                UNIQUE <span className="text-blue-400">DEV</span>
-              </div>
-              <div className="text-[11px] text-neutral-400 font-medium">
-                WordPress &amp; Next.js Engineering
-              </div>
-            </div>
-          </Link>
-
-          <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-neutral-300">
-            <a href="#comparison" className="hover:text-cyan-300 transition">
-              WP vs Next.js
-            </a>
-            <a href="#tracks" className="hover:text-cyan-300 transition">
-              Dev Tracks
-            </a>
-            <a href="#packages" className="hover:text-cyan-300 transition">
-              USD Packages
-            </a>
-            <a href="#quality" className="hover:text-cyan-300 transition">
-              QA Standards
-            </a>
-            <a href="#phases" className="hover:text-cyan-300 transition">
-              Timeline
-            </a>
-            <a href="#faq" className="hover:text-cyan-300 transition">
-              FAQ
-            </a>
-          </nav>
-
-          <div className="flex items-center gap-3">
-            <Link
-              href="/services/wordpress-nextjs"
-              className="px-3.5 py-2 rounded-xl border border-neutral-800 bg-neutral-950 hover:border-cyan-500/50 text-xs font-bold text-neutral-200 hover:text-cyan-300 transition"
-            >
-              العربية
-            </Link>
-            <a
-              href={heroWhatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white text-xs sm:text-sm font-bold shadow-lg shadow-blue-600/25 transition"
-            >
-              <MessageSquare className="w-4 h-4" />
-              <span>Free Consultation</span>
-            </a>
-          </div>
+            {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
+      <nav
+        aria-label="Page sections"
+        className="border-b border-neutral-900/90 bg-[#000000]"
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#comparison" className="hover:text-cyan-300 transition">WP vs Next.js</a>
+          <a href="#tracks" className="hover:text-cyan-300 transition">Dev Tracks</a>
+          <a href="#packages" className="hover:text-cyan-300 transition">USD Packages</a>
+          <a href="#quality" className="hover:text-cyan-300 transition">QA Standards</a>
+          <a href="#phases" className="hover:text-cyan-300 transition">Timeline</a>
+          <a href="#faq" className="hover:text-cyan-300 transition">FAQ</a>
         </div>
-      </header>
+      </nav>
 
       {/* ====================================================================
           2. HERO SECTION + LIVE SPEED BENCHMARK DUEL (WP VS NEXT.JS)

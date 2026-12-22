@@ -774,7 +774,7 @@ export default function SeoServicePage() {
               <p className="text-lg sm:text-xl text-neutral-300 leading-relaxed mb-8 max-w-2xl">
                 في <strong className="text-white">UNIQUE Digital Agency</strong> نعمل على تحسين ظهور
                 علامتك التجارية في جوجل وخرائط جوجل وإجابات{" "}
-                <strong className="text-cyan-300">ChatGPT وGoogle AI Overviews</strong> — عبر
+                <strong className="text-cyan-300">ChatGPT و Google AI Overviews</strong> — عبر
                 منظومة سيو شاملة (تقني + محتوى دلالي + باك لينكس آمن) بنتائج موثّقة من Search Console.
               </p>
 
@@ -894,7 +894,7 @@ export default function SeoServicePage() {
                   {[
                     { ch: "نتائج بحث جوجل (SERP)", status: "نشط ✓" },
                     { ch: "خرائط جوجل المحلية (Local 3-Pack)", status: "نشط ✓" },
-                    { ch: "ChatGPT وPerplexity وAI Overviews (GEO)", status: "نشط ✓" },
+                    { ch: "ChatGPT و Perplexity و AI Overviews (GEO)", status: "نشط ✓" },
                   ].map((row, idx) => (
                     <div
                       key={idx}
