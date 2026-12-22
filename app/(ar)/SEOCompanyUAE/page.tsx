@@ -13,7 +13,7 @@ import Link from "next/link";
 export const UAE_PAGE_META = {
   title: "شركة سيو في الإمارات ودبي | خدمات تحسين محركات البحث SEO | Unique",
   description:
-    "أقوى شركة سيو في الإمارات ودبي وأبوظبي لتصدر نتائج جوجل و ChatGPT. نقدم السيو التقني، السيو المحلي GMB، سيو المتاجر والعقارات والعيادات بعائد استثمار مضاعف.",
+    "شركة سيو في الإمارات ودبي وأبوظبي لتصدر نتائج جوجل و ChatGPT. نقدم السيو التقني، السيو المحلي GMB، سيو المتاجر والعقارات والعيادات بعائد استثمار مضاعف.",
   canonicalUrl: "https://www.uniquee-ws.com/SEOCompanyUAE",
   canonicalPath: "/SEOCompanyUAE",
   siteName: "Unique Agency",
@@ -1324,7 +1324,7 @@ export default function SEOCompanyUAEClient() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7 space-y-6">
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.2] tracking-tight text-white">
-                أقوى <span className="bg-gradient-to-l from-blue-400 via-cyan-300 to-blue-600 bg-clip-text text-transparent">شركة سيو في الإمارات</span> تحوّل بحث جوجل و ChatGPT إلى{" "}
+                <span className="bg-gradient-to-l from-blue-400 via-cyan-300 to-blue-600 bg-clip-text text-transparent">شركة سيو في الإمارات</span> تحوّل بحث جوجل و ChatGPT إلى{" "}
                 <span className="underline decoration-blue-600 decoration-4 underline-offset-8">
                   عملاء ومبيعات حقيقية
                 </span>
