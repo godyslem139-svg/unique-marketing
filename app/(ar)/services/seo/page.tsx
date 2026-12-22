@@ -242,9 +242,9 @@ interface FaqItem {
 const HERO_KPIS: HeroKpi[] = [
   {
     id: "traffic",
-    value: "+320%",
-    title: "متوسط نمو الزيارات البيعية",
-    subtitle: "نمو حقيقي موثّق بالأرقام مباشرة من Google Search Console على الكلمات الشرائية.",
+    value: "بحث جوجل",
+    title: "نمو الزيارات البيعية",
+    subtitle: "نقيس التقدم من حسابك في Google Search Console على الكلمات الشرائية.",
     accent: "emerald",
   },
   {

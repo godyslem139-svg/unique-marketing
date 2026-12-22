@@ -321,8 +321,8 @@ const HERO_STATS: HeroStatItem[] = [
   },
   {
     id: "stat-conversion",
-    number: "+320%",
-    title: "مضاعفة معدلات التحويل والمبيعات",
+    number: "تحويل",
+    title: "تحسين معدلات التحويل والمبيعات",
     description: "تصاميم مبنية على سيكولوجية المشتري في دبي وأبوظبي مع ربط مباشر للدفع والشحن والواتساب.",
     accent: "amber",
   },
@@ -603,7 +603,7 @@ const LANDING_PAGE_PILLARS: LandingPagePillar[] = [
     description:
       "بدلاً من النماذج المعقدة الطويلة، نصمم نموذج طلب سريع أو زر واتساب ذكي يرسل رسالة جاهزة باسم العرض المطلوب، مع تتبع التحويل بالبيكسل و CAPI.",
     adPlatformsSupported: ["WhatsApp Click-to-Chat", "Conversion API (CAPI)"],
-    conversionResult: "رفع معدل التحويل (Conversion Rate) من 1.5% إلى أكثر من 6.8%",
+    conversionResult: "رفع معدل التحويل عبر مسار طلب أقصر وأوضح",
   },
 ];
 
@@ -788,7 +788,7 @@ const EXECUTION_STEPS: ExecutionStep[] = [
   },
   {
     step: "05",
-    title: "تحسين السرعة (PageSpeed 99%) والسيو التقني",
+    title: "تحسين السرعة والسيو التقني",
     timeframe: "قبل التسليم",
     details:
       "نضغط كافة الصور والفيديوهات، نفعل أكواد Schema.org، نضبط الميتا تايتل والـ Canonical، ونختبر سرعة الموقع على Google PageSpeed Insights.",
@@ -883,9 +883,9 @@ const CLIENT_CASE_STUDIES: ClientCaseStudy[] = [
     summary:
       "بناء موقع سياحي متكامل يستهدف السياح القادمين من أوروبا وآسيا والخليج بـ 7 لغات مع نظام عرض باقات وحجز فوري عبر واتساب وأداء قياسي في محركات البحث.",
     results: [
- { metricName: "سرعة Google PageSpeed", value: "", detail: "تحميل في 0.7 ثانية على الجوال" },
-      { metricName: "الزيارات العضوية من جوجل", value: "+310%", detail: "نمو مستمر بفضل السيو متعدد اللغات" },
-      { metricName: "معدل طلبات الحجز", value: "+245%", detail: "عبر مسار الحجز السريع والواتساب" },
+ { metricName: "سرعة Google PageSpeed", value: "", detail: "تحميل سريع على الجوال" },
+      { metricName: "الزيارات العضوية من جوجل", value: "نمو", detail: "بفضل السيو متعدد اللغات" },
+      { metricName: "معدل طلبات الحجز", value: "زيادة", detail: "عبر مسار الحجز السريع والواتساب" },
     ],
   },
   {
@@ -896,9 +896,9 @@ const CLIENT_CASE_STUDIES: ClientCaseStudy[] = [
     summary:
       "تصميم واجهة متجر فاخرة باللون الأسود والذهبي، مع تفعيل الدفع عبر تابي وتمارا و Apple Pay، وإضافة عروض الباقات وتهيئة سيو المنتجات لتصدر البحث التجاري.",
     results: [
-      { metricName: "متوسط قيمة السلة (AOV)", value: "+65%", detail: "بعد تفعيل عروض الباقات وتابي وتمارا" },
-      { metricName: "معدل التحويل (Conversion Rate)", value: "4.8%", detail: "مقارنة بـ 1.6% في المتجر القديم" },
-      { metricName: "سرعة تصفح المنتجات", value: "96/100", detail: "تصفح سلس بدون أي بطء" },
+      { metricName: "متوسط قيمة السلة (AOV)", value: "أعلى", detail: "بعد تفعيل عروض الباقات وتابي وتمارا" },
+      { metricName: "معدل التحويل (Conversion Rate)", value: "أعلى", detail: "مقارنة بالمتجر القديم" },
+      { metricName: "سرعة تصفح المنتجات", value: "سريع", detail: "تصفح سلس بدون بطء" },
     ],
   },
   {
@@ -909,9 +909,9 @@ const CLIENT_CASE_STUDIES: ClientCaseStudy[] = [
     summary:
       "إعادة تصميم موقع الشركة بووردبريس سريع متوافق مع السيو، مع بناء صفحات هبوط ومتجر إيزي أوردر لحملات تيك توك وسناب شات وجوجل في الإمارات.",
     results: [
-      { metricName: "تكلفة الطلب الإعلاني (CPA)", value: "-48%", detail: "انخفاض تكلفة الحملة بفضل سرعة الصفحة" },
-      { metricName: "درجة السيو التقني", value: "100/100", detail: "أرشفة كاملة وتصدر في الكلمات الخدمية" },
-      { metricName: "طلبات الواتساب والـ COD", value: "3.5X", detail: "مضاعفة الطلبات اليومية الفعلية" },
+      { metricName: "تكلفة الطلب الإعلاني (CPA)", value: "أقل", detail: "بفضل سرعة الصفحة" },
+      { metricName: "السيو التقني", value: "نظيف", detail: "أرشفة سليمة للصفحات الخدمية" },
+      { metricName: "طلبات الواتساب والـ COD", value: "أكثر", detail: "طلبات يومية أعلى" },
     ],
   },
 ];
@@ -1329,7 +1329,7 @@ export default function UaeWebDesignPage() {
                       معايير الأداء والسيو التي نقيسها في مشاريعنا:
                     </p>
                     <span className="rounded-full bg-emerald-500/15 px-3 py-0.5 text-[11px] font-bold text-emerald-400 border border-emerald-500/30">
-                      Core Web Vitals: 99%
+                      Core Web Vitals
                     </span>
                   </div>
 

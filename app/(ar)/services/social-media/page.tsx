@@ -255,8 +255,8 @@ interface FaqItem {
 const HERO_KPIS: HeroKpi[] = [
   {
     id: "reach",
-    value: "+410%",
-    title: "متوسط نمو الوصول العضوي",
+    value: "وصول",
+    title: "نمو الوصول العضوي",
     subtitle: "انتشار حقيقي عبر الريلز والتصميمات الإبداعية الموجهة لجمهورك الشرائي.",
     accent: "emerald",
   },

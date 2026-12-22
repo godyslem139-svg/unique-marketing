@@ -302,9 +302,9 @@ interface EgyptWebFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "speed",
-    value: "98+",
-    title: "تقييم سرعة Google Lighthouse",
-    subtitle: "تحميل فائق السرعة أقل من 1.2 ثانية على شبكات الموبايل المصرية 4G لضمان عدم هروب العميل.",
+    value: "سرعة",
+    title: "تحسين سرعة الموقع",
+    subtitle: "نعمل على سرعة التحميل على شبكات الموبايل المصرية حتى لا يهرب العميل قبل أن يقرأ.",
     accent: "emerald",
   },
   {

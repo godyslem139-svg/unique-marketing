@@ -249,7 +249,7 @@ const HERO_KPIS: HeroKpi[] = [
   },
   {
     id: "savings",
-    value: "45% توفير",
+    value: "توفير",
     title: "كود موحد للنظامين (Flutter)",
     subtitle: "إطلاق متزامن على Google Play وApp Store بتكلفة ووقت أقل مع جودة عالية.",
     accent: "cyan",
