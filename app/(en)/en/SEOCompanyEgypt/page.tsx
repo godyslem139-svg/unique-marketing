@@ -292,7 +292,7 @@ interface EgyptSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "growth",
-    value: "+310%",
+    value: "Google Search",
     title: "Average Organic Traffic Lift",
     subtitle: "Verified in Google Search Console on high-intent commercial keywords across Egypt.",
     accent: "emerald",
@@ -614,7 +614,7 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
       "Block filter/cart index bloat so Google focuses crawl budget on money categories",
       "Implement Product + Offer (EGP) + AggregateRating Schema for rich Google snippets",
     ],
-    expectedGrowth: "+180% to +340% organic Google traffic & sales lift in 4–6 months",
+    expectedGrowth: "A 4 to 6 month plan for organic visibility and orders",
     whatsappMsg: "Hello UNIQUE! I have a WooCommerce store in Egypt and want to grow organic sales.",
   },
   {
@@ -649,150 +649,90 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS_EGYPT: GscCaseStudy[] = [
-  {
-    id: "cs-real-estate-eg",
-    sector: "Real Estate & Developers",
-    cityInEgypt: "New Cairo & Fifth Settlement",
-    platform: "Next.js + Sanity CMS",
-    projectTitle: "East Cairo Property & Compound Portal",
-    timeframe: "Within 5 Months",
-    clicksBefore: "1,150 / mo",
-    clicksAfter: "14,800 / mo",
-    impressionsAfter: "490K Imp.",
-    revenueGrowth: "+380% Qualified WhatsApp Leads",
-    topKeywordsRanked: [
-      "Apartments for Sale New Cairo",
-      "Fifth Settlement Compounds",
-      "New Capital Property Prices",
-    ],
-    summary:
-      "Re-architected compound landing pages with live payment-plan tables and Real Estate Schema, capturing Top-3 rankings and slashing CPL vs Meta ads.",
-  },
-  {
-    id: "cs-ecom-eg",
-    sector: "E-Commerce (Local Brand)",
-    cityInEgypt: "Cairo & Alexandria",
-    platform: "WooCommerce",
-    projectTitle: "Egyptian Skincare & Apparel Online Store",
-    timeframe: "Within 4 Months",
-    clicksBefore: "2,400 / mo",
-    clicksAfter: "19,200 / mo",
-    impressionsAfter: "620K Imp.",
-    revenueGrowth: "+265% Organic Google Revenue",
-    topKeywordsRanked: [
-      "Best Skincare Egypt",
-      "Buy Online Egypt",
-      "Local Brand Offers Egypt",
-    ],
-    summary:
-      "Eliminated filter crawl bloat and launched optimized category hubs with EGP Product Schema, multiplying daily organic orders.",
-  },
-  {
-    id: "cs-medical-eg",
-    sector: "Medical Clinics",
-    cityInEgypt: "Sheikh Zayed, Maadi & Alexandria",
-    platform: "WordPress + Local SEO",
-    projectTitle: "Multi-Branch Dental & Aesthetic Clinic Group",
-    timeframe: "Within 90 Days",
-    clicksBefore: "680 / mo",
-    clicksAfter: "7,450 / mo",
-    impressionsAfter: "215K Imp.",
-    revenueGrowth: "+210% Google Maps Calls & Bookings",
-    topKeywordsRanked: [
-      "Best Dentist Sheikh Zayed",
-      "Aesthetic Clinic Maadi",
-      "Dental Implant Cost Egypt",
-    ],
-    summary:
-      "Combined Google Maps Local 3-Pack dominance with E-E-A-T verified doctor content to double direct patient bookings.",
-  },
-];
-
 const EGYPT_6_SECTORS: EgyptSectorItem[] = [
   {
     id: "sec-real-estate",
     sectorName: "Real Estate & Developers",
-    projectsCount: "East & West Cairo Specialists",
-    avgGrowth: "+340% Buyer Traffic",
+    projectsCount: "New Cairo, Sheikh Zayed, NAC, North Coast",
+    avgGrowth: "Buyer traffic from Google",
     description:
-      "Capture high-value compound, residential, and commercial property searches across New Cairo, Zayed, and North Coast.",
+      "Egyptian property is searched by compound and district before developer: \"compound in Fifth Settlement\", \"apartments for sale Zayed\", \"North Coast prices\". We build a page for each project and each district, plus price and payment-plan pages that answer the question a buyer types before they call.",
     keySeoFocus: [
-      "Dedicated SEO hubs per compound & developer",
-      "Pricing & installment plan intent capture",
-      "Local Maps & organic lead funnel sync",
+      "One page per compound and project, named and located, instead of one page listing every project",
+      "Price and installment pages, because that is what buyers search right after the project name",
+      "A Maps profile for each sales office, because buyers search \"sales office near me\"",
     ],
     whatsappMsg: "Hello UNIQUE! I want an SEO plan for my real estate company in Egypt.",
   },
   {
     id: "sec-medical",
-    sectorName: "Medical Clinics & Hospitals",
-    projectsCount: "Strict YMYL / E-E-A-T Compliance",
-    avgGrowth: "+220% Bookings & Calls",
+    sectorName: "Clinics, Hospitals & Medical Centres",
+    projectsCount: "YMYL and E-E-A-T standards on every page",
+    avgGrowth: "Bookings and calls from Google Maps",
     description:
-      "Build patient and Google trust while dominating Local 3-Pack Maps and treatment queries in your clinic's area.",
+      "Patients search by specialty, area and price: \"dentist in Maadi\", \"cost of braces\", \"best maternity hospital in Egypt\". Google holds medical sites to a stricter standard, so we build a page for each specialty, doctor and branch, with credentials and booking routes, and a separate Maps profile for each branch.",
     keySeoFocus: [
-      "Verified doctor credentials & specialty pages",
-      "Multi-branch Google Maps Local 3-Pack",
-      "Patient-first medical Q&A content",
+      "A page per specialty and doctor carrying credentials, services and consultation pricing",
+      "A separate Maps profile per branch, not one profile for clinics in different governorates",
+      "Content that answers practical patient questions: preparation, session length, insurance",
     ],
-    whatsappMsg: "Hello UNIQUE! I need SEO for my medical clinic or center in Egypt.",
+    whatsappMsg: "Hello UNIQUE! I want an SEO plan for my clinic or medical centre in Egypt.",
   },
   {
     id: "sec-ecom",
-    sectorName: "E-Commerce & Local Brands",
+    sectorName: "E-Commerce Stores",
     projectsCount: "WooCommerce • Shopify • EasyOrder",
-    avgGrowth: "+260% Organic Orders",
+    avgGrowth: "Organic orders from Google",
     description:
-      "Turn daily Egyptian product and price searches into direct checkout orders while lowering your paid ad dependency.",
+      "An Egyptian store competes on price, size, brand and cash-on-delivery terms, and its category pages compete with each other if the filters are not handled. We restructure categories, keep filter and cart URLs out of the index, and give every product a page with an EGP price and stock state, so a Google visitor lands on a product page ready to buy rather than a list.",
     keySeoFocus: [
-      "Commercial category & product optimization",
-      "Product + Offer (EGP) Rich Snippets",
-      "Buyer guides & product comparisons",
+      "Category and filter structure that stops duplicate pages and sends crawl budget to profitable categories",
+      "Product and Offer schema in EGP so price and availability show in search results",
+      "Comparison and buying-guide pages that answer \"which one is better\" before the decision",
     ],
-    whatsappMsg: "Hello UNIQUE! I want to grow my Egyptian e-commerce store with SEO.",
+    whatsappMsg: "Hello UNIQUE! I want an SEO plan for my online store in Egypt.",
   },
   {
     id: "sec-factories",
-    sectorName: "Factories & Export Trading",
-    projectsCount: "Domestic & Global B2B SEO",
-    avgGrowth: "+190% Export RFQs",
+    sectorName: "Factories, Importers & Exporters",
+    projectsCount: "B2B SEO, local and international",
+    avgGrowth: "RFQ requests from Google",
     description:
-      "Attract wholesale buyers and international importers from GCC, Europe, and Africa via bilingual Arabic/English SEO.",
+      "A factory does not sell to a passing visitor; it sells to a procurement officer searching by specification and standard: \"plastic bags supplier\", \"filling line\", \"PP granules supplier Egypt\". We build catalogue pages with specs and tables, plus an English version aimed at Gulf and European buyers, because a large share of supply enquiries arrive in English first.",
     keySeoFocus: [
-      "Manufacturer, wholesale & export keywords",
-      "Technical catalog & spec sheet SEO",
-      "International English Google targeting",
+      "One page per product or production line with specifications and tables search engines can read",
+      "An English version aimed at supply and export queries in the Gulf and Europe",
+      "An RFQ form on every product page, not one general contact form",
     ],
-    whatsappMsg: "Hello UNIQUE! I need B2B export SEO for my factory in Egypt.",
+    whatsappMsg: "Hello UNIQUE! I want an SEO plan for my factory or export business in Egypt.",
   },
   {
     id: "sec-tourism",
-    sectorName: "Tourism, Hotels & Diving",
-    projectsCount: "Multilingual SEO (Up to 7 Languages)",
-    avgGrowth: "+290% Direct Bookings",
+    sectorName: "Tourism, Hotels, Diving & Excursions",
+    projectsCount: "Multilingual SEO",
+    avgGrowth: "Direct bookings from Google",
     description:
-      "Grow commission-free direct bookings by ranking in English, German, French, and Arabic across European & regional search.",
+      "A visitor searches in their own language and by destination: \"Hurghada diving center\", \"day trip from Sharm El Sheikh\", \"Luxor hotels\". The real competitor is the global booking platforms, and the way past them is detailed excursion pages, clear prices and direct booking, in the languages of the market you want, not a machine translation of one Arabic page.",
     keySeoFocus: [
-      "International Hreflang & multilingual routes",
-      "Fast visual itinerary & tour pages",
-      "Global travel PR & authority links",
+      "One page per trip or package in the target market's language (English, German, Russian)",
+      "Hreflang configured so the language versions do not compete for the same query",
+      "Compressed images and video, because tourism pages are the heaviest on the site",
     ],
-    whatsappMsg: "Hello UNIQUE! I want multilingual SEO for my tourism or diving company in Egypt.",
+    whatsappMsg: "Hello UNIQUE! I want an SEO plan for my tourism or excursions business in Egypt.",
   },
   {
     id: "sec-services",
-    sectorName: "Services, Decor, Law & EdTech",
-    projectsCount: "High-Intent Commercial Focus",
-    avgGrowth: "+240% WhatsApp Leads",
+    sectorName: "Services, Interiors, Law & Education",
+    projectsCount: "High purchase-intent targeting",
+    avgGrowth: "WhatsApp enquiries from Maps",
     description:
-      "Target ready-to-hire Egyptian queries like 'Best Company' and 'Prices in Egypt'.",
+      "These services are requested by city, district and price: \"property lawyer Cairo\", \"fit-out company Zayed\", \"online accounting course\". We write a page per service that states the scope and the price or pricing method, and add real past work with photos, because this customer compares three quotes before sending one message.",
     keySeoFocus: [
-      "Conversion-focused Money Pages",
-      "SEO-structured case studies & portfolios",
-      "ChatGPT & Google AI Overviews visibility",
+      "A page per service with scope, price or pricing method stated plainly",
+      "A real portfolio with photos and details, not just client logos",
+      "A complete Maps profile, because \"near me\" is the most typed phrase in these services",
     ],
-    whatsappMsg: "Hello UNIQUE! I want an SEO strategy for my service firm or academy in Egypt.",
+    whatsappMsg: "Hello UNIQUE! I want an SEO plan for my services or consultancy firm in Egypt.",
   },
 ];
 
@@ -824,7 +764,7 @@ const UNIQUE_4_SEO_TABLES_EGYPT: SeoAuditTableGroup[] = [
   {
     id: "offpage-table",
     tableTitle: "3. Off-Page Authority & GEO",
-    tableBadge: "100% White-Hat",
+    tableBadge: "White-Hat",
     items: [
       "Relevant, high-authority backlinks from real Egyptian & regional sites",
       "Google Business Profile & Maps Local 3-Pack authority signals",
@@ -836,7 +776,7 @@ const UNIQUE_4_SEO_TABLES_EGYPT: SeoAuditTableGroup[] = [
   {
     id: "reporting-table",
     tableTitle: "4. Transparent Monthly Reporting",
-    tableBadge: "100% GSC Proof",
+    tableBadge: "GSC Reporting",
     items: [
       "Direct Google Search Console clicks, impressions & position reports",
       "Weekly rank tracking for all targeted commercial keywords",
@@ -1312,107 +1252,6 @@ export default function EgyptSeoEnglishPage() {
                 </span>
               </div>
             </div>
-
-            {/* Hero Right Visual: Live Egypt GSC & Google Maps Local 3-Pack Simulator */}
-            <div className="lg:col-span-5">
-              <div className="rounded-3xl bg-[#070B14] border border-blue-500/25 p-5 sm:p-6 shadow-2xl shadow-blue-950/40 space-y-5">
-                <div className="flex items-center justify-between border-b border-neutral-800 pb-4">
-                  <div className="flex items-center gap-2.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="text-xs font-bold uppercase tracking-wider text-cyan-300">
-                      Egypt Live Search Telemetry
-                    </span>
-                  </div>
-                  <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                    +310% Organic Growth
-                  </span>
-                </div>
-
-                {/* GSC Metrics Strip */}
-                <div className="grid grid-cols-3 gap-3">
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Total Clicks</div>
-                    <div className="text-xl font-black text-blue-400">41.4K</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ 295% YoY</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Impressions</div>
-                    <div className="text-xl font-black text-cyan-300">1.32M</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ Egypt SERP</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Avg. Position</div>
-                    <div className="text-xl font-black text-amber-300">#2.1</div>
-                    <div className="text-[10px] text-cyan-300 font-semibold mt-0.5">Money Terms</div>
-                  </div>
-                </div>
-
-                {/* Visual Growth Bars */}
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4">
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-semibold text-neutral-300 flex items-center gap-1.5">
-                      <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
-                      90–180 Day Organic Click Trajectory
-                    </span>
-                    <span className="text-[11px] text-neutral-500">GSC Verified</span>
-                  </div>
-                  <div className="flex items-end justify-between gap-2 h-24 pt-2">
-                    {[16, 23, 33, 45, 58, 71, 86, 100].map((h, i) => (
-                      <div key={i} className="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
-                        <div
-                          style={{ height: `${h}%` }}
-                          className={`w-full rounded-t-md ${
-                            i >= 6
-                              ? "bg-gradient-to-t from-blue-600 via-cyan-400 to-emerald-400"
-                              : "bg-gradient-to-t from-blue-950 to-blue-500/80"
-                          }`}
-                        />
-                        <span className="text-[10px] text-neutral-500">M{i + 1}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Egypt Google Maps Local 3-Pack Preview */}
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4 space-y-2.5">
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="font-bold text-white flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                      Egypt Local 3-Pack (Illustrative Example)
-                    </span>
-                    <span className="text-[11px] text-amber-300 font-semibold">New Cairo • Zayed • Alex</span>
-                  </div>
-                  {[
-                    { rank: "#1", name: "Your Egypt Brand (Optimized by UNIQUE)", stat: "+185 Calls/mo" },
-                    { rank: "#2", name: "Local Competitor A", stat: "No Schema" },
-                    { rank: "#3", name: "Local Competitor B", stat: "Slow Mobile" },
-                  ].map((row, idx) => (
-                    <div
-                      key={idx}
-                      className={`flex items-center justify-between px-3 py-2 rounded-xl text-xs border ${
-                        idx === 0
-                          ? "bg-blue-500/12 border-blue-500/40 text-white"
-                          : "bg-black/60 border-neutral-800/80 text-neutral-400"
-                      }`}
-                    >
-                      <div className="flex items-center gap-2 min-w-0">
-                        <span
-                          className={`px-1.5 py-0.5 rounded font-black text-[10px] ${
-                            idx === 0 ? "bg-emerald-500/20 text-emerald-300" : "bg-neutral-800 text-neutral-400"
-                          }`}
-                        >
-                          {row.rank}
-                        </span>
-                        <span className="truncate font-semibold">{row.name}</span>
-                      </div>
-                      <span className={`shrink-0 ml-2 text-[11px] font-bold ${idx === 0 ? "text-amber-300" : "text-neutral-500"}`}>
-                        {row.stat}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* 4 Hero KPI Cards */}
@@ -1717,68 +1556,6 @@ export default function EgyptSeoEnglishPage() {
       ==================================================================== */}
       <section id="results" className="py-20 lg:py-24 border-b border-neutral-900 bg-[#03050A]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="Verified Search Console Proof"
-            title="Real Organic Growth Across"
-            highlight="Egyptian Businesses & Stores"
-            subtitle="Measured strictly by Google Search Console clicks, Maps calls, and qualified revenue—not empty vanity metrics."
-          />
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 mb-20">
-            {GSC_DOCUMENTED_RESULTS_EGYPT.map((cs) => (
-              <div
-                key={cs.id}
-                className="rounded-3xl bg-[#070B14] border border-neutral-800 hover:border-emerald-500/40 p-7 flex flex-col justify-between transition"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                      {cs.sector}
-                    </span>
-                    <span className="text-[11px] font-semibold text-neutral-400">{cs.timeframe}</span>
-                  </div>
-
-                  <h3 className="text-xl font-extrabold text-white mb-2">{cs.projectTitle}</h3>
-                  <div className="text-xs text-cyan-300 font-medium mb-4">
-                    {cs.cityInEgypt} • {cs.platform}
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-3 mb-5">
-                    <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3">
-                      <div className="text-[10px] text-neutral-500 uppercase">Before → After Clicks</div>
-                      <div className="text-sm font-black text-white mt-1">
-                        {cs.clicksBefore} → <span className="text-emerald-400">{cs.clicksAfter}</span>
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3">
-                      <div className="text-[10px] text-neutral-500 uppercase">Revenue / Lead Lift</div>
-                      <div className="text-sm font-black text-amber-300 mt-1">{cs.revenueGrowth}</div>
-                    </div>
-                  </div>
-
-                  <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed mb-5">
-                    {cs.summary}
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-neutral-800/80">
-                  <div className="text-[11px] text-neutral-500 font-bold uppercase mb-2">
-                    Ranked Commercial Terms ({cs.impressionsAfter})
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {cs.topKeywordsRanked.map((kw, i) => (
-                      <span
-                        key={i}
-                        className="px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-[11px] text-blue-200"
-                      >
-                        {kw}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
 
           <SectionHeader
             badge="Sector Playbooks"
