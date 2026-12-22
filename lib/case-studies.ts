@@ -391,7 +391,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع البدر للعقارات", en: "The home page of Al Badr Real Estate" },
     },
     websitePoints: [{ ar: "صفحات منظمة للوحدات والخدمات", en: "Structured listing and service pages" }, { ar: "تصميم متجاوب للموبايل", en: "Responsive mobile layout" }],
-    video: "",
+    video: "case-studies/elbadr-real-estate/elbadr-real-estate-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -801,7 +801,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/taxi24-kuwait/taxi24-kuwait-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
