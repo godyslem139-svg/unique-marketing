@@ -242,7 +242,7 @@ interface FaqItem {
 const HERO_KPIS: HeroKpi[] = [
   {
     id: "traffic",
-    value: "+320%",
+    value: "Google Search",
     title: "Avg. Commercial Traffic Growth",
     subtitle: "Verified organic click growth directly inside Google Search Console on buyer-intent keywords.",
     accent: "emerald",
@@ -830,84 +830,6 @@ export default function SeoServiceEnPage() {
               </div>
             </div>
 
-            {/* Hero Visual: Live GSC + AI Search Telemetry */}
-            <div className="lg:col-span-5">
-              <div className="rounded-3xl bg-[#070B14] border border-blue-500/25 p-5 sm:p-6 shadow-2xl shadow-blue-950/40 space-y-5">
-                <div className="flex items-center justify-between border-b border-neutral-800 pb-4">
-                  <div className="flex items-center gap-2.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="text-xs font-bold text-cyan-300">
-                      Organic Performance — Search &amp; AI Console
-                    </span>
-                  </div>
-                  <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                    +320% Verified
-                  </span>
-                </div>
-
-                <div className="grid grid-cols-3 gap-3">
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Organic Clicks</div>
-                    <div className="text-xl font-black text-blue-400">54.2K</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ 315% Growth</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Impressions</div>
-                    <div className="text-xl font-black text-cyan-300">1.68M</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ MENA &amp; GCC</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Avg. Position</div>
-                    <div className="text-xl font-black text-amber-300">#1.9</div>
-                    <div className="text-[10px] text-cyan-300 font-semibold mt-0.5">Buyer Terms</div>
-                  </div>
-                </div>
-
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4">
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-semibold text-neutral-300 flex items-center gap-1.5">
-                      <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
-                      Compounding Commercial Traffic
-                    </span>
-                    <span className="text-[11px] text-neutral-500">GSC Verified</span>
-                  </div>
-                  <div className="flex items-end justify-between gap-2 h-24 pt-2">
-                    {[14, 21, 31, 44, 57, 72, 87, 100].map((h, i) => (
-                      <div key={i} className="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
-                        <div
-                          style={{ height: `${h}%` }}
-                          className={`w-full rounded-t-md ${
-                            i >= 6
-                              ? "bg-gradient-to-t from-blue-600 via-cyan-400 to-emerald-400"
-                              : "bg-gradient-to-t from-blue-950 to-blue-500/80"
-                          }`}
-                        />
-                        <span className="text-[10px] text-neutral-500">M{i + 1}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4 space-y-2">
-                  <div className="text-xs font-bold text-white mb-2">
-                    Visibility Channels Covered by UNIQUE:
-                  </div>
-                  {[
-                    { ch: "Google Organic Results (SERP)", status: "Active ✓" },
-                    { ch: "Google Maps Local Pack (Local 3-Pack)", status: "Active ✓" },
-                    { ch: "ChatGPT, Perplexity & AI Overviews (GEO)", status: "Active ✓" },
-                  ].map((row, idx) => (
-                    <div
-                      key={idx}
-                      className="flex items-center justify-between px-3 py-2 rounded-xl bg-blue-500/8 border border-blue-500/20 text-xs"
-                    >
-                      <span className="text-neutral-200 font-medium">{row.ch}</span>
-                      <span className="text-emerald-400 font-bold">{row.status}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
           </div>
 
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
