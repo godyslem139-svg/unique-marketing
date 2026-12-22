@@ -489,7 +489,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/goldshield-sa/goldshield-sa-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -565,7 +565,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/hala-salem/hala-salem-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
