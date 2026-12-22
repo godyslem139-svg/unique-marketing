@@ -1164,61 +1164,20 @@ export default function UaeWebDesignPage() {
       {/* =====================================================================
           SECTION 1: TOP STICKY QUICK-JUMP NAVIGATION BAR
       ===================================================================== */}
+      {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="التنقل السريع داخل الصفحة"
-        className="sticky top-0 z-40 border-b border-white/10 bg-[#000000]/85 backdrop-blur-xl"
+        className="border-b border-neutral-900/90"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-cyan-500 font-black text-white shadow-lg shadow-blue-600/25">
-              U
-            </span>
-            <div>
-              <p className="text-xs font-bold text-cyan-400">UNIQUE DIGITAL AGENCY</p>
-              <p className="text-[11px] text-slate-400">
-                شركة تصميم مواقع ومتاجر إلكترونية في الإمارات
-              </p>
-            </div>
-          </div>
-
-          <div className="hidden items-center gap-5 text-xs font-bold text-slate-300 lg:flex">
-            <a href="#core-services" className="transition-colors hover:text-cyan-400">
-              خدماتنا والمنصات
-            </a>
-            <a href="#ecommerce-platforms" className="transition-colors hover:text-cyan-400">
-              متاجر شوبيفاي وسلة وإيزي أوردر
-            </a>
-            <a href="#landing-pages-section" className="transition-colors hover:text-cyan-400">
-              صفحات الهبوط الإعلانية
-            </a>
-            <a href="#platform-comparison" className="transition-colors hover:text-cyan-400">
-              مقارنة المنصات
-            </a>
-            <a href="#emirates-zones" className="transition-colors hover:text-cyan-400">
-              تغطية مدن الإمارات
-            </a>
-            <a href="#pricing-section" className="transition-colors hover:text-amber-400">
-              الباقات والأسعار (USD)
-            </a>
-            <a href="#faq-section" className="transition-colors hover:text-cyan-400">
-              الأسئلة الشائعة
-            </a>
-          </div>
-
-          <div className="flex items-center gap-2.5">
-            <a
-              href={mainWhatsAppLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-l from-blue-600 to-cyan-500 px-4 py-2 text-xs font-bold text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] hover:shadow-cyan-500/30"
-            >
-              <MessageSquare className="h-3.5 w-3.5" />
-              <span>واتساب:</span>
-              <span dir="ltr" className="font-mono">
-                {WHATSAPP_NUMBER_DISPLAY}
-              </span>
-            </a>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#core-services" className="hover:text-cyan-300 transition">خدماتنا والمنصات</a>
+          <a href="#ecommerce-platforms" className="hover:text-cyan-300 transition">متاجر شوبيفاي وسلة وإيزي أوردر</a>
+          <a href="#landing-pages-section" className="hover:text-cyan-300 transition">صفحات الهبوط الإعلانية</a>
+          <a href="#platform-comparison" className="hover:text-cyan-300 transition">مقارنة المنصات</a>
+          <a href="#emirates-zones" className="hover:text-cyan-300 transition">تغطية مدن الإمارات</a>
+          <a href="#pricing-section" className="hover:text-cyan-300 transition">الباقات والأسعار (USD)</a>
+          <a href="#faq-section" className="hover:text-cyan-300 transition">الأسئلة الشائعة</a>
         </div>
       </nav>
 

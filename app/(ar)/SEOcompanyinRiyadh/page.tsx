@@ -1196,61 +1196,20 @@ export default function RiyadhSeoPage() {
       {/* =====================================================================
           SECTION 1: TOP STICKY NAVIGATION BAR
       ===================================================================== */}
+      {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="التنقل السريع داخل صفحة شركة سيو في الرياض"
-        className="sticky top-0 z-40 border-b border-white/10 bg-[#000000]/85 backdrop-blur-xl"
+        className="border-b border-neutral-900/90"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-cyan-500 font-black text-white shadow-lg shadow-blue-600/25">
-              U
-            </span>
-            <div>
-              <p className="text-xs font-bold text-cyan-400">UNIQUE SEO AGENCY RIYADH</p>
-              <p className="text-[11px] text-slate-400">
-                أفضل شركة سيو في الرياض (الملقا • العليا • KAFD • الصناعية)
-              </p>
-            </div>
-          </div>
-
-          <div className="hidden items-center gap-5 text-xs font-bold text-slate-300 lg:flex">
-            <a href="#riyadh-seo-services" className="transition-colors hover:text-cyan-400">
-              خدمات السيو بالرياض
-            </a>
-            <a href="#riyadh-districts" className="transition-colors hover:text-cyan-400">
-              أحياء ومحاور الرياض
-            </a>
-            <a href="#riyadh-ecommerce-seo" className="transition-colors hover:text-cyan-400">
-              سيو متاجر سلة وزد
-            </a>
-            <a href="#riyadh-gsc-results" className="transition-colors hover:text-emerald-400">
-              نتائج Search Console
-            </a>
-            <a href="#riyadh-audit-tables" className="transition-colors hover:text-cyan-400">
-              جداول الفحص والمهام
-            </a>
-            <a href="#riyadh-pricing" className="transition-colors hover:text-amber-400">
-              الباقات بالدولار (USD)
-            </a>
-            <a href="#riyadh-faq" className="transition-colors hover:text-cyan-400">
-              الأسئلة الشائعة
-            </a>
-          </div>
-
-          <div className="flex items-center gap-2.5">
-            <a
-              href={mainWhatsAppLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-l from-blue-600 to-cyan-500 px-4 py-2 text-xs font-black text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02]"
-            >
-              <MessageSquare className="h-3.5 w-3.5" />
-              <span>فحص مجاني:</span>
-              <span dir="ltr" className="font-mono">
-                {WHATSAPP_NUMBER_DISPLAY}
-              </span>
-            </a>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#riyadh-seo-services" className="hover:text-cyan-300 transition">خدمات السيو بالرياض</a>
+          <a href="#riyadh-districts" className="hover:text-cyan-300 transition">أحياء ومحاور الرياض</a>
+          <a href="#riyadh-ecommerce-seo" className="hover:text-cyan-300 transition">سيو متاجر سلة وزد</a>
+          <a href="#riyadh-gsc-results" className="hover:text-cyan-300 transition">نتائج Search Console</a>
+          <a href="#riyadh-audit-tables" className="hover:text-cyan-300 transition">جداول الفحص والمهام</a>
+          <a href="#riyadh-pricing" className="hover:text-cyan-300 transition">الباقات بالدولار (USD)</a>
+          <a href="#riyadh-faq" className="hover:text-cyan-300 transition">الأسئلة الشائعة</a>
         </div>
       </nav>
 

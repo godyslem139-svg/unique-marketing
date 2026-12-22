@@ -1341,55 +1341,21 @@ export default function SEOCompanyUAEClient() {
       {/* =====================================================================
           شريط التنقل السريع الداخلي (Sticky Section Jump Bar)
       ===================================================================== */}
+      {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="التنقل السريع داخل صفحة خدمات السيو في الإمارات"
-        className="sticky top-0 z-40 border-b border-white/10 bg-black/85 backdrop-blur-xl"
+        className="border-b border-neutral-900/90"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <span className="inline-flex h-3 w-3 rounded-full bg-blue-500 shadow-[0_0_12px_#3b82f6]" />
-            <span className="text-sm font-black tracking-wide text-white">
-              UNIQUE <span className="text-blue-500">UAE SEO</span>
-            </span>
-          </div>
-
-          <div className="hidden items-center gap-6 text-xs font-bold text-zinc-300 lg:flex">
-            <a href="#competitor-gap" className="transition hover:text-blue-400">
-              لماذا نتفوق؟
-            </a>
-            <a href="#brand-showcase" className="transition hover:text-blue-400">
-              هويتنا الرقمية
-            </a>
-            <a href="#services-pillars" className="transition hover:text-blue-400">
-              منظومة السيو 360°
-            </a>
-            <a href="#case-studies-slider" className="transition hover:text-blue-400">
-              دراسات الحالة
-            </a>
-            <a href="#emirates-local-seo" className="transition hover:text-blue-400">
-              سيو الإمارات السبع
-            </a>
-            <a href="#roi-calculator" className="transition hover:text-blue-400">
-              حاسبة العائد (AED)
-            </a>
-            <a href="#pricing-packages" className="transition hover:text-blue-400">
-              الباقات والأسعار
-            </a>
-            <a href="#faq-section" className="transition hover:text-blue-400">
-              الأسئلة الشائعة
-            </a>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <a
-              href={getWhatsappLink("مرحباً، أود التواصل معكم بخصوص خدمات السيو في الإمارات.")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white shadow-[0_0_20px_rgba(16,185,129,0.45)] transition hover:bg-emerald-500 flex items-center gap-1.5"
-            >
-              <span>💬 واتساب الشركة</span>
-            </a>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#competitor-gap" className="hover:text-cyan-300 transition">لماذا نتفوق؟</a>
+          <a href="#brand-showcase" className="hover:text-cyan-300 transition">هويتنا الرقمية</a>
+          <a href="#services-pillars" className="hover:text-cyan-300 transition">منظومة السيو 360°</a>
+          <a href="#case-studies-slider" className="hover:text-cyan-300 transition">دراسات الحالة</a>
+          <a href="#emirates-local-seo" className="hover:text-cyan-300 transition">سيو الإمارات السبع</a>
+          <a href="#roi-calculator" className="hover:text-cyan-300 transition">حاسبة العائد (AED)</a>
+          <a href="#pricing-packages" className="hover:text-cyan-300 transition">الباقات والأسعار</a>
+          <a href="#faq-section" className="hover:text-cyan-300 transition">الأسئلة الشائعة</a>
         </div>
       </nav>
 

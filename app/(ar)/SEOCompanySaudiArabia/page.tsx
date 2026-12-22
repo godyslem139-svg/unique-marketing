@@ -1064,61 +1064,20 @@ export default function SaudiSeoPage() {
       {/* =====================================================================
           SECTION 1: TOP STICKY NAVIGATION BAR
       ===================================================================== */}
+      {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="التنقل السريع داخل صفحة سيو السعودية"
-        className="sticky top-0 z-40 border-b border-white/10 bg-[#000000]/85 backdrop-blur-xl"
+        className="border-b border-neutral-900/90"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-500 font-black text-black shadow-lg shadow-emerald-500/25">
-              U
-            </span>
-            <div>
-              <p className="text-xs font-bold text-emerald-400">UNIQUE SEO AGENCY KSA</p>
-              <p className="text-[11px] text-slate-400">
-                أفضل شركة سيو في السعودية (الرياض • جدة • الدمام)
-              </p>
-            </div>
-          </div>
-
-          <div className="hidden items-center gap-5 text-xs font-bold text-slate-300 lg:flex">
-            <a href="#seo-services-ksa" className="transition-colors hover:text-emerald-400">
-              خدمات السيو الشاملة
-            </a>
-            <a href="#ecommerce-seo-ksa" className="transition-colors hover:text-emerald-400">
-              سيو متاجر سلة وزد وشوبيفاي
-            </a>
-            <a href="#gsc-results" className="transition-colors hover:text-emerald-400">
-              نتائج Search Console
-            </a>
-            <a href="#ai-geo-seo" className="transition-colors hover:text-cyan-400">
-              سيو الذكاء الاصطناعي (GEO)
-            </a>
-            <a href="#saudi-cities" className="transition-colors hover:text-emerald-400">
-              الرياض وجدة والمدن
-            </a>
-            <a href="#pricing-sar" className="transition-colors hover:text-amber-400">
-              الباقات بالدولار (USD)
-            </a>
-            <a href="#faq-ksa" className="transition-colors hover:text-emerald-400">
-              الأسئلة الشائعة
-            </a>
-          </div>
-
-          <div className="flex items-center gap-2.5">
-            <a
-              href={mainWhatsAppLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-l from-emerald-500 to-cyan-500 px-4 py-2 text-xs font-black text-black shadow-lg shadow-emerald-500/25 transition-all hover:scale-[1.02]"
-            >
-              <MessageSquare className="h-3.5 w-3.5" />
-              <span>فحص مجاني:</span>
-              <span dir="ltr" className="font-mono">
-                {WHATSAPP_NUMBER_DISPLAY}
-              </span>
-            </a>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#seo-services-ksa" className="hover:text-cyan-300 transition">خدمات السيو الشاملة</a>
+          <a href="#ecommerce-seo-ksa" className="hover:text-cyan-300 transition">سيو متاجر سلة وزد وشوبيفاي</a>
+          <a href="#gsc-results" className="hover:text-cyan-300 transition">نتائج Search Console</a>
+          <a href="#ai-geo-seo" className="hover:text-cyan-300 transition">سيو الذكاء الاصطناعي (GEO)</a>
+          <a href="#saudi-cities" className="hover:text-cyan-300 transition">الرياض وجدة والمدن</a>
+          <a href="#pricing-sar" className="hover:text-cyan-300 transition">الباقات بالدولار (USD)</a>
+          <a href="#faq-ksa" className="hover:text-cyan-300 transition">الأسئلة الشائعة</a>
         </div>
       </nav>
 

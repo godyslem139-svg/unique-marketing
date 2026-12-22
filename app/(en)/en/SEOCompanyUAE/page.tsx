@@ -1027,65 +1027,20 @@ export default function UaeSeoEnglishPage() {
       {/* =====================================================================
           SECTION 1: TOP STICKY NAVIGATION BAR
       ===================================================================== */}
+      {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="Quick Page Navigation"
-        className="sticky top-0 z-40 border-b border-white/10 bg-[#000000]/85 backdrop-blur-xl"
+        className="border-b border-neutral-900/90"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-cyan-500 font-black text-white shadow-lg shadow-blue-600/25">
-              U
-            </span>
-            <div>
-              <p className="text-xs font-bold text-cyan-400">UNIQUE SEO AGENCY UAE</p>
-              <p className="text-[11px] text-slate-400">
-                SEO Company in UAE (Dubai • Abu Dhabi • Sharjah)
-              </p>
-            </div>
-          </div>
-
-          <div className="hidden items-center gap-5 text-xs font-bold text-slate-300 lg:flex">
-            <a href="#seo-services-uae" className="transition-colors hover:text-cyan-400">
-              SEO Services
-            </a>
-            <a href="#ecommerce-seo-uae" className="transition-colors hover:text-cyan-400">
-              Shopify, Salla & Portal SEO
-            </a>
-            <a href="#gsc-results-uae" className="transition-colors hover:text-cyan-400">
-              GSC Case Studies
-            </a>
-            <a href="#ai-geo-seo-uae" className="transition-colors hover:text-emerald-400">
-              AI Search (GEO)
-            </a>
-            <a href="#uae-emirates" className="transition-colors hover:text-cyan-400">
-              7 Emirates
-            </a>
-            <a href="#pricing-aed" className="transition-colors hover:text-amber-400">
-              Pricing (USD)
-            </a>
-            <a href="#faq-uae" className="transition-colors hover:text-cyan-400">
-              FAQ
-            </a>
-          </div>
-
-          <div className="flex items-center gap-2.5">
-            <Link
-              href="/SEOCompanyUAE"
-              className="hidden rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-white/10 sm:inline-block"
-            >
-              العربية
-            </Link>
-            <a
-              href={mainWhatsAppLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-4 py-2 text-xs font-black text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02]"
-            >
-              <MessageSquare className="h-3.5 w-3.5" />
-              <span>Free Audit:</span>
-              <span className="font-mono">{WHATSAPP_NUMBER_DISPLAY}</span>
-            </a>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#seo-services-uae" className="hover:text-cyan-300 transition">SEO Services</a>
+          <a href="#ecommerce-seo-uae" className="hover:text-cyan-300 transition">Shopify, Salla & Portal SEO</a>
+          <a href="#gsc-results-uae" className="hover:text-cyan-300 transition">GSC Case Studies</a>
+          <a href="#ai-geo-seo-uae" className="hover:text-cyan-300 transition">AI Search (GEO)</a>
+          <a href="#uae-emirates" className="hover:text-cyan-300 transition">7 Emirates</a>
+          <a href="#pricing-aed" className="hover:text-cyan-300 transition">Pricing (USD)</a>
+          <a href="#faq-uae" className="hover:text-cyan-300 transition">FAQ</a>
         </div>
       </nav>
 

@@ -1115,65 +1115,20 @@ export default function JeddahSeoEnglishPage() {
       {/* =====================================================================
           SECTION 1: TOP STICKY NAVIGATION BAR
       ===================================================================== */}
+      {/* Section anchors only. The site header above already carries the logo, the
+          language toggle and the contact CTA, so this page no longer repeats them. */}
       <nav
         aria-label="Quick Page Navigation"
-        className="sticky top-0 z-40 border-b border-white/10 bg-[#000000]/85 backdrop-blur-xl"
+        className="border-b border-neutral-900/90"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500 font-black text-black shadow-lg shadow-cyan-500/25">
-              U
-            </span>
-            <div>
-              <p className="text-xs font-bold text-cyan-400">UNIQUE SEO AGENCY JEDDAH</p>
-              <p className="text-[11px] text-slate-400">
-                SEO Company in Jeddah (Tahlia • Al Rawdah • Obhur • Al Salamah)
-              </p>
-            </div>
-          </div>
-
-          <div className="hidden items-center gap-5 text-xs font-bold text-slate-300 lg:flex">
-            <a href="#jeddah-seo-services" className="transition-colors hover:text-cyan-400">
-              Jeddah SEO Services
-            </a>
-            <a href="#jeddah-districts" className="transition-colors hover:text-cyan-400">
-              Jeddah Districts
-            </a>
-            <a href="#jeddah-ecommerce-seo" className="transition-colors hover:text-cyan-400">
-              Salla, Zid & Shopify SEO
-            </a>
-            <a href="#jeddah-gsc-results" className="transition-colors hover:text-emerald-400">
-              GSC Case Studies
-            </a>
-            <a href="#jeddah-sectors" className="transition-colors hover:text-cyan-400">
-              Sectors
-            </a>
-            <a href="#jeddah-pricing" className="transition-colors hover:text-amber-400">
-              Pricing (USD)
-            </a>
-            <a href="#jeddah-faq" className="transition-colors hover:text-cyan-400">
-              FAQ
-            </a>
-          </div>
-
-          <div className="flex items-center gap-2.5">
-            <Link
-              href="/seocompanyjeddah"
-              className="hidden rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-white/10 sm:inline-block"
-            >
-              العربية
-            </Link>
-            <a
-              href={mainWhatsAppLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 px-4 py-2 text-xs font-black text-black shadow-lg shadow-cyan-500/25 transition-all hover:scale-[1.02]"
-            >
-              <MessageSquare className="h-3.5 w-3.5" />
-              <span>Free Audit:</span>
-              <span className="font-mono">{WHATSAPP_NUMBER_DISPLAY}</span>
-            </a>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
+          <a href="#jeddah-seo-services" className="hover:text-cyan-300 transition">Jeddah SEO Services</a>
+          <a href="#jeddah-districts" className="hover:text-cyan-300 transition">Jeddah Districts</a>
+          <a href="#jeddah-ecommerce-seo" className="hover:text-cyan-300 transition">Salla, Zid & Shopify SEO</a>
+          <a href="#jeddah-gsc-results" className="hover:text-cyan-300 transition">GSC Case Studies</a>
+          <a href="#jeddah-sectors" className="hover:text-cyan-300 transition">Sectors</a>
+          <a href="#jeddah-pricing" className="hover:text-cyan-300 transition">Pricing (USD)</a>
+          <a href="#jeddah-faq" className="hover:text-cyan-300 transition">FAQ</a>
         </div>
       </nav>
 
