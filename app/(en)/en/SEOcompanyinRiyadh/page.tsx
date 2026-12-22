@@ -351,7 +351,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     summary:
  "In Riyadh's fiercely competitive Vision 2030 digital market, silent technical bugs block your website from ranking regardless of your content budget. Our in-house developers audit your site via Screaming Frog & GSC to fix broken canonicals, eliminate network bloat, and hit mobile speed.",
     businessImpactInRiyadh:
-      "Boosts Googlebot crawl efficiency by 165% within weeks and cuts mobile bounce rates across Riyadh 5G/4G networks below 18%.",
+      "Improves Googlebot crawl efficiency within weeks and cuts mobile bounce rates across Riyadh 5G/4G networks.",
     executionChecklist: [
       "Fixing Non-Indexable Canonical errors, 404 dead links, 301 redirect chains, and crawl budget waste",
       "Optimizing Core Web Vitals (LCP < 0.8s, CLS = 0.00, fast INP) and resolving enormous network payloads",
@@ -398,7 +398,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     summary:
       "We free Riyadh online retailers from skyrocketing Snapchat, TikTok, and Google Ads CPCs. By restructuring your store collections, product copy, and SAR schema on Salla, Zid, or Shopify, we turn your store into a self-sustaining 24/7 organic sales engine.",
     businessImpactInRiyadh:
-      "Slashes Customer Acquisition Cost (CAC) by up to 65% while generating daily high-margin organic orders across Riyadh and KSA.",
+      "Slashes Customer Acquisition Cost (CAC) while generating daily high-margin organic orders across Riyadh and KSA.",
     executionChecklist: [
       "Restructuring category and sub-collection hierarchies on Salla, Zid, and Shopify around high-volume Saudi buyer searches",
       "Writing persuasive, conversion-engineered bilingual (Arabic & English) product titles and descriptions",

@@ -33,9 +33,9 @@ export default function AboutPageEn() {
       desc: 'A track record of digital success since 2011',
     },
     {
-      number: '+1,200',
-      label: 'Completed Web Projects',
-      desc: 'Corporate sites, e-commerce stores & custom platforms',
+      number: '2011',
+      label: 'Where it started',
+      desc: 'From a first corporate site to custom platforms and stores',
     },
   ];
 

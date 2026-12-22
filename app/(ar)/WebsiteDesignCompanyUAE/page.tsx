@@ -533,7 +533,7 @@ const WHY_UNIQUE_ADVANTAGES: WhyUniqueAdvantage[] = [
     subtitle: "Core Web Vitals & Zero Network Bloat",
     description:
       "ندرك أن العميل في الإمارات يتصفح من هاتفه المحمول ولا ينتظر المواقع البطيئة. لذلك نضغط كافة الصور والفيديوهات، ونقسم الكود البرمجي بحيث يفتح موقعك أو متجرك في أقل من 0.8 ثانية دون أي تحذيرات في PageSpeed.",
-    measurableBenefit: "حماية ميزانيتك الإعلانية وخفض معدل ارتداد الزوار لأقل من 18%.",
+    measurableBenefit: "حماية ميزانيتك الإعلانية وخفض معدل ارتداد الزوار.",
   },
   {
     id: "adv-seo-builtin",
@@ -557,7 +557,7 @@ const WHY_UNIQUE_ADVANTAGES: WhyUniqueAdvantage[] = [
     subtitle: "Tabby, Tamara, Stripe UAE, Paymob & Local Couriers",
     description:
       "نجهز موقعك أو متجرك ليعمل بسلاسة داخل السوق الإماراتي، بداية من تفعيل الدفع بالتقسيط عبر تابي وتمارا وبطاقات الدفع و Apple Pay، وصولاً للربط الآلي مع أرامكس و DHL وبريد الإمارات وشركات التوصيل السريع.",
-    measurableBenefit: "زيادة معدل إتمام الشراء بنسبة تصل إلى 45% بفضل خيارات الدفع المرنة.",
+    measurableBenefit: "زيادة معدل إتمام الشراء بخيارات الدفع المرنة.",
   },
   {
     id: "adv-cro-whatsapp",

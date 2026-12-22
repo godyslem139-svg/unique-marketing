@@ -338,7 +338,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     summary:
  "In a hyper-competitive market like Dubai and Abu Dhabi, technical flaws silently kill your rankings. Our in-house software engineers audit your domain with Screaming Frog, Lighthouse, and GSC to fix broken canonicals, eliminate enormous network payloads, and achieve a PageSpeed score.",
     businessImpactInUAE:
-      "Boosts Googlebot crawl efficiency by up to 160% and drastically reduces mobile bounce rates across UAE 5G/4G networks.",
+      "Improves Googlebot crawl efficiency and reduces mobile bounce rates across UAE 5G/4G networks.",
     executionChecklist: [
       "Fixing Non-Indexable Canonical errors, 404 dead links, redirect chains (301), and index bloat",
       "Optimizing Core Web Vitals (LCP < 0.8s, CLS = 0.00, fast INP) and resolving 'Avoid enormous network payloads'",
@@ -362,7 +362,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     summary:
       "Paid ad CPCs in the UAE are among the highest in the region. We turn your Shopify, WooCommerce, Salla, or headless Next.js storefront into a self-sustaining organic sales channel that targets high-intent buyer searches across Dubai, Abu Dhabi, and Sharjah.",
     businessImpactInUAE:
-      "Cuts Customer Acquisition Cost (CAC) by up to 65% while generating daily high-margin organic orders in AED.",
+      "Cuts Customer Acquisition Cost (CAC) while generating daily high-margin organic orders in AED.",
     executionChecklist: [
       "Architecting SEO-friendly collection hierarchies and sub-categories targeting UAE commercial search demand",
       "Writing persuasive, conversion-focused English & Arabic product descriptions that outrank generic competitor pages",
@@ -455,7 +455,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     summary:
       "When prospects in Business Bay, Dubai Marina, Downtown Dubai, Abu Dhabi, or Sharjah search for 'best [service] near me', we work to improve your visibility in the Google Maps Local Pack to drive phone calls and showroom visits.",
     businessImpactInUAE:
-      "Generates a 300%+ increase in direct phone calls, WhatsApp messages, and Google Maps direction requests.",
+      "Generates direct phone calls, WhatsApp messages, and Google Maps direction requests.",
     executionChecklist: [
       "Full optimization of your Google Business Profile (GBP) with UAE local categories, service areas, and geo-tagged media",
       "Building unique, high-converting local landing pages for Dubai, Abu Dhabi, Sharjah, Ajman, RAK, Fujairah, and UAQ",
@@ -561,7 +561,7 @@ const SEO_VS_ADS_COMPARISON_UAE: SeoVsAdsRow[] = [
   {
     criterion: "Technical Engineering & Speed Execution",
  uniqueSeo: "In-house Next.js/WP/Shopify engineers fix Core Web Vitals , Canonicals & Schema directly",
-    paidAds: "Does not fix slow mobile load times—causing you to lose 40%+ of paid clicks to bounce",
+    paidAds: "Does not fix slow mobile load times, so paid clicks bounce before the page opens",
     randomCheapSeo: "Zero technical engineering; relies on outdated plugins and toxic spam backlinks",
   },
 ];

@@ -404,7 +404,7 @@ const CORE_WEB_SERVICES_EGYPT: WebServicePillar[] = [
     summary:
       "We build high-converting Egyptian online stores engineered to handle Meta, Instagram, and TikTok ad bursts—featuring streamlined one-page checkout flows that slash cart abandonment and maximize order completion.",
     businessImpactInEgypt:
-      "Boosts checkout conversion rates by up to 40% by seamlessly supporting Cash on Delivery (COD) alongside Paymob, Fawry, and ValU installments.",
+      "Boosts checkout conversion by supporting Cash on Delivery (COD) alongside Paymob, Fawry, and ValU installments.",
     executionChecklist: [
       "Conversion-focused product pages with size/color variants and social proof",
       "Full Egyptian payment integration (Paymob, Fawry, ValU, InstaPay, Vodafone Cash)",

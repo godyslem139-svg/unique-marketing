@@ -363,7 +363,7 @@ const CORE_SEO_SERVICES_EGYPT: SeoServicePillar[] = [
     summary:
       "We start with a 120+ point engineering audit across your Next.js, WordPress, or Shopify site to remove crawl blockers, accelerate mobile speed on Egyptian 4G networks, and maximize crawl budget.",
     businessImpactInEgypt:
-      "Resolving technical bottlenecks alone frequently lifts existing page rankings by 30% to 60% within the first 45 days.",
+      "Resolving technical bottlenecks alone brings pages that were close to page one back into contention, and the movement usually shows in the first weeks.",
     executionChecklist: [
       "Full crawl & indexation repair (404s, redirect chains, canonical conflicts)",
       "Core Web Vitals optimization (LCP, INP, CLS) for peak mobile performance",
@@ -463,7 +463,7 @@ const CORE_SEO_SERVICES_EGYPT: SeoServicePillar[] = [
     summary:
       "Thousands of Egyptian founders and consumers now ask ChatGPT, Perplexity, and Google AI Overviews for brand recommendations before buying. We position your business to be the cited, trusted answer.",
     businessImpactInEgypt:
-      "Gives you a decisive head start over 95% of Egyptian competitors still relying on outdated legacy SEO tactics.",
+      "Gives you a head start over Egyptian competitors still relying on outdated legacy SEO tactics.",
     executionChecklist: [
       "Entity SEO & structured Organization Schema connecting your brand signals",
       "Data-backed, citation-ready answer blocks structured for AI extraction",
@@ -629,7 +629,7 @@ const ECOMMERCE_SEO_PLATFORMS_EGYPT: EcommerceSeoPlatform[] = [
       "Fix Shopify duplicate product-in-collection canonical URL issues",
       "Speed up themes and connect buying guides that funnel traffic into checkout",
     ],
-    expectedGrowth: "Reduce ad reliance by 35% with compounding daily organic orders",
+    expectedGrowth: "Reduce ad reliance with compounding daily organic orders",
     whatsappMsg: "Hello UNIQUE! I run a Shopify or EasyOrder store in Egypt and need an SEO growth plan.",
   },
   {

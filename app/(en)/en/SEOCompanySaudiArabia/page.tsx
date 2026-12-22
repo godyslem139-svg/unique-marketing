@@ -339,7 +339,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     summary:
       "Before publishing content or building links, our software engineers audit your entire website using Screaming Frog, Google Search Console, and Lighthouse. We eliminate every indexing bottleneck, broken canonical, and speed issue holding your website back in Google Saudi Arabia.",
     businessImpactInKSA:
-      "Resolving technical bottlenecks boosts crawl efficiency by up to 150% within the first 3 weeks and gives your mobile site an immediate ranking edge across KSA.",
+      "Resolving technical bottlenecks improves crawl efficiency in the first weeks and gives your mobile site a ranking edge across KSA.",
     executionChecklist: [
       "Fixing Non-Indexable Canonical errors, 404 broken links, redirect chains (301), and orphan pages",
       "Optimizing Core Web Vitals (LCP < 0.8s, zero CLS layout shift, fast INP) and eliminating enormous network payloads",
@@ -363,7 +363,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     summary:
       "We solve the #1 challenge facing Saudi online stores: 'The moment we pause Snapchat or TikTok ads, orders stop!' We restructure your category tree, product pages, and technical schema on Salla, Zid, or Shopify so high-intent Saudi shoppers find and buy from you organically every single day.",
     businessImpactInKSA:
-      "Reduces Customer Acquisition Cost (CAC) by up to 60% while building a compounding organic revenue channel that scales month over month.",
+      "Reduces Customer Acquisition Cost (CAC) by building a compounding organic revenue channel that scales month over month.",
     executionChecklist: [
       "Restructuring main categories and sub-collections around high-volume Saudi buyer keywords in Arabic and English",
       "Writing persuasive, SEO-optimized product titles and descriptions that outperform generic supplier copy",
@@ -434,7 +434,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
     summary:
       "When customers in Riyadh, Jeddah, Dammam, or Khobar search for 'best [service] near me' or browse Google Maps, we work to improve your visibility in the Local Pack to drive direct phone calls, showroom visits, and WhatsApp inquiries.",
     businessImpactInKSA:
-      "Drives a 280%+ surge in direct phone calls, direction requests, and local branch appointments across Saudi cities.",
+      "Drives direct phone calls, direction requests, and local branch appointments across Saudi cities.",
     executionChecklist: [
       "Complete optimization and verification of your Google Business Profile (GBP) with localized categories and keywords",
       "Building unique, non-duplicate geo-targeted city landing pages (Riyadh, Jeddah, Dammam, Khobar, Makkah, Madinah)",
