@@ -656,7 +656,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "case-studies/lmsatt/lmsatt-case-study.mp4",
+    video: "",
     datePublished: "2026-12-21",
   },
   {
