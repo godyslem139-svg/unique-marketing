@@ -6,7 +6,7 @@ import CaseStudiesSection from '@/components/CaseStudiesSection'
 import { SAUDI_SANITY_PAGES } from '@/lib/case-studies'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { pageAlternates, canonicalizeHosts } from '@/lib/seo'
+import { pageAlternates, canonicalizeHosts, SITE_URL } from '@/lib/seo'
 import { metadataOverride } from '@/lib/metadata-overrides'
 import { pageStaticParams } from '@/lib/static-params'
 
