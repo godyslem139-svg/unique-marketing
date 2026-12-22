@@ -859,7 +859,7 @@ export default function WordPressNextjsEnglishPage() {
                   <div className="grid grid-cols-3 gap-2 text-center">
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">LCP</div>
-                      <div className="text-sm font-black text-emerald-400">0.7s</div>
+                      <div className="text-sm font-black text-emerald-400">Faster</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">SEO</div>
@@ -886,7 +886,7 @@ export default function WordPressNextjsEnglishPage() {
                   <div className="grid grid-cols-3 gap-2 text-center">
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">LCP</div>
-                      <div className="text-sm font-black text-emerald-400">1.4s</div>
+                      <div className="text-sm font-black text-emerald-400">Slower</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">SEO</div>

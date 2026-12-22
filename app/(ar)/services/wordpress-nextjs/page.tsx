@@ -861,11 +861,11 @@ export default function WordPressNextjsPage() {
                   <div className="grid grid-cols-3 gap-2 text-center">
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">LCP</div>
-                      <div className="text-sm font-black text-emerald-400" dir="ltr">0.7s</div>
+                      <div className="text-sm font-black text-emerald-400" dir="ltr">أسرع</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">SEO</div>
-                      <div className="text-sm font-black text-cyan-300" dir="ltr">100</div>
+                      <div className="text-sm font-black text-cyan-300" dir="ltr">أعلى</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">الأمان</div>
@@ -888,11 +888,11 @@ export default function WordPressNextjsPage() {
                   <div className="grid grid-cols-3 gap-2 text-center">
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">LCP</div>
-                      <div className="text-sm font-black text-emerald-400" dir="ltr">1.4s</div>
+                      <div className="text-sm font-black text-emerald-400" dir="ltr">أبطأ</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">SEO</div>
-                      <div className="text-sm font-black text-cyan-300" dir="ltr">98</div>
+                      <div className="text-sm font-black text-cyan-300" dir="ltr">أقل</div>
                     </div>
                     <div className="rounded-xl bg-black/70 border border-neutral-800 p-2">
                       <div className="text-[10px] text-neutral-500">الإطلاق</div>
