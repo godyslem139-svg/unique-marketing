@@ -2,6 +2,7 @@ import { client } from '@/sanity/lib/client'
 import { PAGE_QUERY } from '@/sanity/lib/queries'
 import DynamicPageClient from '@/components/DynamicPageClient'
 import { forLanguage } from '@/lib/page-payload'
+import { applyHeroTitleOverride } from '@/lib/hero-overrides'
 import CaseStudiesSection from '@/components/CaseStudiesSection'
 import { SAUDI_SANITY_PAGES } from '@/lib/case-studies'
 import { notFound } from 'next/navigation'
@@ -63,7 +64,7 @@ export default async function Page({ params }: Props) {
 
   return (
     <>
-      <DynamicPageClient page={forLanguage(page, 'en')} />
+      <DynamicPageClient page={applyHeroTitleOverride(forLanguage(page, 'en'), `/en/${fullSlug}`)} />
       {SAUDI_SANITY_PAGES.has(fullSlug) && <CaseStudiesSection lang="en" />}
     </>
   );

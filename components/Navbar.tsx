@@ -96,7 +96,7 @@ export default function Navbar() {
               hrefLang={languageLink.lang}
               lang={languageLink.lang}
               className="px-3 py-2 rounded-xl bg-[#000000] border border-blue-500/50 text-blue-400 text-xs font-bold hover:bg-blue-600/20 transition flex items-center gap-1.5 shadow-[0_0_10px_rgba(30,58,138,0.3)]"
-              title={locale === "ar" ? "View this page in English" : "عرض هذه الصفحة بالعربية"}
+              title={locale === "ar" ? "View this page in English" : "View this page in Arabic"}
             >
               <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
               <span>{locale === "ar" ? "English" : "عربي"}</span>
