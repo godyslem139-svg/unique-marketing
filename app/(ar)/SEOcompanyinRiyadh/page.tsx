@@ -602,53 +602,7 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS_RIYADH: GscCaseStudy[] = [
-  {
-    id: "ryd-gsc-1",
-    sector: "مجمع عيادات أسنان وجلدية وتجميل",
-    districtInRiyadh: "شمال الرياض - حي الملقا والعليا",
-    platform: "WordPress & Elementor Pro",
-    projectTitle: "القفز من الصفحة الخامسة إلى النتيجة #1 بالرياض وزيادة حجوزات المرضى +320%",
-    timeframe: "خلال 90 يوماً",
-    clicksBefore: "1,650 نقرة/شهر",
-    clicksAfter: "38,400 نقرة/شهر",
-    impressionsAfter: "495,000+ ظهور لباحثين في الرياض",
-    revenueGrowth: "+320% نمو في حجوزات العيادة الشهرية عبر واتساب",
-    topKeywordsRanked: ["أفضل عيادة أسنان في الرياض", "ابتسامة هوليوود شمال الرياض", "عيادة تجميل وليزر الملقا"],
-    summary:
-      "تطوير صفحات متخصصة لكل إجراء طبي وطبيب وفق معايير جوجل الطبية E-E-A-T وتطوير ملف خرائط قوقل للسيطرة على الـ Local 3-Pack في شمال ووسط الرياض.",
-  },
-  {
-    id: "ryd-gsc-2",
-    sector: "شركة تطوير عقاري ومقاولات وهناجر ومظلات",
-    districtInRiyadh: "الرياض - السلي والملقا",
-    platform: "Next.js 16 + Sanity CMS",
-    projectTitle: "تصدر أكثر من 70 كلمة عقارية وإنشائية عالية القيمة في سوق الرياض",
-    timeframe: "خلال 75 يوماً",
-    clicksBefore: "740 نقرة/شهر",
-    clicksAfter: "31,200 نقرة/شهر",
-    impressionsAfter: "380,000+ ظهور لعملاء ومستثمرين بالرياض",
-    revenueGrowth: "+440% زيادة في اتصالات وطلبات عروض الأسعار (RFQ)",
-    topKeywordsRanked: ["مقاول هناجر ومستودعات الرياض", "تركيب ساندوتش بانل الرياض", "شركة تطوير عقاري شمال الرياض"],
-    summary:
- "بناء صفحات خدمات ومشاريع فائقة السرعة (PageSpeed) مع معارض أعمال مضغوطة وتطبيق LocalBusiness & Service Schema مخصصة للرياض.",
-  },
-  {
-    id: "ryd-gsc-3",
-    sector: "متجر عود وبخور وعطور فاخرة",
-    districtInRiyadh: "الرياض (توصيل فوري ولكافة المملكة)",
-    platform: "متجر سلة (Salla)",
-    projectTitle: "الوصول إلى 46,500+ نقرة شرائية شهرياً من قوقل وخفض ميزانية الإعلانات 60%",
-    timeframe: "خلال 4 أشهر",
-    clicksBefore: "1,400 نقرة/شهر",
-    clicksAfter: "46,500 نقرة/شهر",
-    impressionsAfter: "560,000+ ظهور تجاري في قوقل السعودية",
-    revenueGrowth: "+375% نمو في المبيعات العضوية الصافية بالريال",
-    topKeywordsRanked: ["أفضل متجر عود في الرياض", "بخور ملكي فاخر السعودية", "عطور نيش فخمة بالرياض"],
-    summary:
-      "إعادة هيكلة 22 قسماً و 210 منتجات على سلة، تفعيل Product Schema بالريال السعودي، وبناء عناقيد محتوى وروابط خلفية آمنة عالية السلطة.",
-  },
-];
+
 
 const SEO_VS_ADS_COMPARISON_RIYADH: SeoVsAdsRow[] = [
   {
@@ -682,7 +636,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-clinics",
     sectorName: "العيادات الطبية، الأسنان، التجميل، والجلدية بالرياض",
     projectsCount: "عيادة ومجمع",
-    avgGrowth: "+320% حجوزات مواعيد",
+    avgGrowth: "حجوزات مواعيد من جوجل",
     description: "تصدر بحث المرضى في الملقا، العليا، الياسمين، والتحلية عن إجراءات الأسنان، الليزر، والجلدية.",
     keySeoFocus: ["صفحات الأطباء والخدمات", "خرائط قوقل الرياض", "معايير E-E-A-T الطبية"],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لعيادة / مركز طبي في الرياض.",
@@ -691,7 +645,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-realestate-contracting",
     sectorName: "العقارات، المقاولات، الهناجر، الساندوتش بانل، والمظلات",
     projectsCount: "شركة ومطور",
-    avgGrowth: "+440% اتصالات وعروض أسعار",
+    avgGrowth: "اتصالات وعروض أسعار من جوجل",
     description: "السيطرة على كلمات الشقق والفلل في شمال الرياض، وكلمات المقاولات والمستودعات بالصناعية والسلي.",
     keySeoFocus: ["صفحات أحياء الرياض", "معارض مشاريع سريعة", "كلمات B2B والمناقصات"],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لشركة عقارات / مقاولات في الرياض.",
@@ -700,7 +654,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-ecommerce",
     sectorName: "المتاجر الإلكترونية في الرياض (سلة، زد، شوبيفاي)",
     projectsCount: "متجر وبراند",
-    avgGrowth: "+375% مبيعات عضوية",
+    avgGrowth: "مبيعات عضوية من جوجل",
     description: "مضاعفة الطلبات اليومية من قوقل للعطور، العود، العبايات، الأثاث، القهوة المختصة، والإلكترونيات.",
     keySeoFocus: ["Product Schema بالريال", "هيكلة التصنيفات", "معالجة تكرار الفلاتر"],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لمتجر إلكتروني في الرياض.",
@@ -709,7 +663,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-factories-b2b",
     sectorName: "المصانع، التوريدات الصناعية، والشركات اللوجستية بالرياض",
     projectsCount: "مصنع وشركة",
-    avgGrowth: "+310% عقود B2B",
+    avgGrowth: "عقود B2B من جوجل",
     description: "استقطاب مديري المشتريات والشركات الباحثين عن مصانع وموردين في المدينة الصناعية الثانية والثالثة.",
     keySeoFocus: ["كتالوجات فنية B2B", "نماذج RFQ سريعة", "سلطة دومين عالية"],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لمصنع / شركة توريدات B2B في الرياض.",
@@ -718,7 +672,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-law-finance",
     sectorName: "مكاتب المحاماة، الاستشارات المالية، وتأسيس الشركات",
     projectsCount: "مكتب وشركة",
-    avgGrowth: "+285% استشارات وعقود",
+    avgGrowth: "استشارات وعقود من جوجل",
     description: "بناء مرجعية قانونية واستشارية تتصدر بحث المستثمرين والشركات في العليا ومركز الملك عبدالله المالي KAFD.",
     keySeoFocus: ["محتوى قانوني ومالي موثوق", "عناقيد موضوعية", "استهداف المستثمرين"],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لمكتب محاماة / استشارات في الرياض.",
@@ -727,7 +681,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-hospitality-events",
     sectorName: "المطاعم، الكافيهات، الفنادق، وتنظيم الفعاليات بالرياض",
     projectsCount: "علامة وجهة",
-    avgGrowth: "+340% حجوزات وزيارات",
+    avgGrowth: "حجوزات وزيارات من جوجل",
     description: "تصدر خرائط قوقل وبحث الفعاليات والضيافة والسياحة في مواسم الرياض والدرعية وشمال الرياض.",
  keySeoFocus: ["خرائط قوقل للفروع", "سيو متعدد اللغات", "سرعة جوال "],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لمطعم / كافيه / شركة فعاليات في الرياض.",
