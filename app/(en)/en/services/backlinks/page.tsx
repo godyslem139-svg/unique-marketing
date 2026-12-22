@@ -841,17 +841,17 @@ export default function BacklinksServiceEnglishPage() {
                 <div className="grid grid-cols-3 gap-3">
                   <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
                     <div className="text-[11px] text-neutral-400 mb-1">Domain Rating</div>
-                    <div className="text-xl font-black text-emerald-400">14 → 48</div>
+                    <div className="text-xl font-black text-emerald-400">Growth</div>
                     <div className="text-[10px] text-cyan-300 font-semibold mt-0.5">Steady Lift</div>
                   </div>
                   <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
                     <div className="text-[11px] text-neutral-400 mb-1">Referring Domains</div>
-                    <div className="text-xl font-black text-cyan-300">+340</div>
+                    <div className="text-xl font-black text-cyan-300">Wider</div>
                     <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">20 Link Types</div>
                   </div>
                   <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
                     <div className="text-[11px] text-neutral-400 mb-1">Organic Traffic</div>
-                    <div className="text-xl font-black text-amber-300">+290%</div>
+                    <div className="text-xl font-black text-amber-300">Compounding</div>
                     <div className="text-[10px] text-blue-300 font-semibold mt-0.5">Compounding</div>
                   </div>
                 </div>
