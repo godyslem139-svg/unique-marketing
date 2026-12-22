@@ -839,7 +839,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/lighthouse-diving/lighthouse-diving-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
