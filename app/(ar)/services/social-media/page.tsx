@@ -531,7 +531,7 @@ const SOCIAL_PACKAGES_USD: SocialPackageUSD[] = [
   {
     id: "social-pro",
     name: "الباقة الاحترافية",
-    subtitle: "الأقوى لنمو التفاعل والمبيعات للشركات والمتاجر",
+    subtitle: "لنمو التفاعل والمبيعات للشركات والمتاجر",
     image: "/pricee.webp",
     badge: "الأكثر طلباً • خصم 25%",
     price: "165",

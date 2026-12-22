@@ -187,7 +187,7 @@ const SOCIAL_PACKAGES: SocialPackage[] = [
   {
     id: "social-elite",
     title: "باقة النخبة",
-    subtitle: "باقة النخبة لأقوى حضور وتفاعل",
+    subtitle: "باقة النخبة لحضور وتفاعل أوسع",
     image: "/priceee.webp",
     price: "200",
     oldPrice: "275",
