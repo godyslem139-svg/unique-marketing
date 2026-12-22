@@ -306,7 +306,7 @@ interface JeddahSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-jeddah-clicks",
-    value: "+390%",
+    value: "Google Search",
     title: "Average Organic Traffic Growth in Jeddah",
     subtitle: "Verified click and impression surges inside Google Search Console for our Jeddah & Makkah clients",
     accent: "emerald",
@@ -455,7 +455,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
   {
     id: "jed-en-content-links",
     number: "06",
-    badge: "100% Safe White-Hat Domain Authority",
+    badge: "Safe White-Hat Domain Authority",
     title: "Topical Authority Content & White-Hat Saudi Link Building",
     arabicSubtitle: "المحتوى الاستراتيجي وبناء الباك لينك الآمن والموثوق",
     summary:
@@ -587,54 +587,6 @@ const ECOMMERCE_SEO_PLATFORMS_JEDDAH: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS_JEDDAH: GscCaseStudy[] = [
-  {
-    id: "jed-en-gsc-1",
-    sector: "Multi-Specialty Dental, Dermatology & Cosmetic Clinic",
-    districtInJeddah: "Jeddah — Al Rawdah & Tahlia St",
-    platform: "WordPress & Elementor Pro",
-    projectTitle: "From Page 4 to #1 in Jeddah & Tripling Monthly Patient Bookings",
-    timeframe: "Within 75 Days",
-    clicksBefore: "1,380 clicks/mo",
-    clicksAfter: "29,600 clicks/mo",
-    impressionsAfter: "390,000+ Local Jeddah Impressions",
-    revenueGrowth: "+295% Surge in Direct WhatsApp & Phone Appointments",
-    topKeywordsRanked: ["best dental clinic in jeddah", "hollywood smile jeddah", "laser clinic tahlia jeddah"],
-    summary:
-      "Engineered dedicated treatment and doctor profile pages aligned with Google healthcare E-E-A-T standards and dominated the Jeddah Google Maps Local 3-Pack.",
-  },
-  {
-    id: "jed-en-gsc-2",
-    sector: "General Contracting, Steel Hangars, Shades & Sandwich Panel",
-    districtInJeddah: "Jeddah & Makkah Corridor",
-    platform: "Next.js 16 + Sanity CMS",
-    projectTitle: "Ranking Top #1–#3 for 55+ High-Contract B2B Construction Keywords in Jeddah",
-    timeframe: "Within 60 Days",
-    clicksBefore: "490 clicks/mo",
-    clicksAfter: "24,300 clicks/mo",
-    impressionsAfter: "310,000+ High-Intent B2B Searches",
-    revenueGrowth: "+430% Growth in Site Inspection & RFQ Inquiries",
-    topKeywordsRanked: ["car parking shades jeddah", "sandwich panel contractor jeddah", "steel hangar construction jeddah"],
-    summary:
- "Built ultra-fast Next.js service silos (PageSpeed) with compressed project video galleries, localized Jeddah/Makkah pages, and LocalBusiness Schema.",
-  },
-  {
-    id: "jed-en-gsc-3",
-    sector: "Luxury Oud, Bakhoor & Niche Perfumes Brand",
-    districtInJeddah: "Jeddah (Nationwide KSA Shipping)",
-    platform: "Salla Store (سلة)",
-    projectTitle: "Generating 36,400+ Monthly Organic Buyers Without Paid Snapchat Ads",
-    timeframe: "Within 90 Days",
-    clicksBefore: "1,120 clicks/mo",
-    clicksAfter: "36,400 clicks/mo",
-    impressionsAfter: "445,000+ Commercial Searches on Google.com.sa",
-    revenueGrowth: "+350% Increase in Net Non-Ad Organic Revenue",
-    topKeywordsRanked: ["perfume store jeddah", "luxury royal oud ksa", "best bakhoor gift set jeddah"],
-    summary:
-      "Restructured store categories, wrote persuasive bilingual copy for 160+ products, deployed SAR Product Schema with star ratings, and built safe authority links.",
-  },
-];
-
 const SEO_VS_ADS_COMPARISON_JEDDAH: SeoVsAdsRow[] = [
   {
     criterion: "Long-Term Sustainability of Leads & Sales in Jeddah",
@@ -667,7 +619,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     id: "jsec-en-clinics",
     sectorName: "Dental, Dermatology & Cosmetic Clinics in Jeddah",
     projectsCount: "+65 Clinics & Centers",
-    avgGrowth: "+295% Patient Bookings",
+    avgGrowth: "Patient Bookings from Google",
     description: "Targeting high-value treatment searches in Tahlia, Al Rawdah, and Al Salamah across Google Search and Maps.",
     keySeoFocus: ["Doctor & Treatment Silos", "Jeddah Maps 3-Pack", "Healthcare E-E-A-T"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our medical / dental clinic in Jeddah.",
@@ -676,7 +628,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     id: "jsec-en-contracting",
     sectorName: "General Contracting, Shades, Sandwich Panel & Steel Hangars",
     projectsCount: "+75 Contracting Firms",
-    avgGrowth: "+420% RFQ & Calls",
+    avgGrowth: "RFQ & Calls from Google",
     description: "Dominating construction, shade structures, sandwich panel, and warehouse keywords in Jeddah & Makkah.",
  keySeoFocus: ["Localized Service Pages", "Fast Project Galleries", " Mobile Speed"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our contracting company in Jeddah.",
@@ -685,7 +637,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     id: "jsec-en-ecommerce",
     sectorName: "E-Commerce Stores in Jeddah (Salla, Zid, Shopify)",
     projectsCount: "+95 Online Stores",
-    avgGrowth: "+350% Organic Orders",
+    avgGrowth: "Organic Orders from Google",
     description: "Scaling daily non-ad orders for perfumes, abayas, fashion, electronics, and specialty retail.",
     keySeoFocus: ["SAR Product Schema", "Category Architecture", "Duplicate Filter Fix"],
     whatsappMsg: "Hello Unique Agency, I want E-Commerce SEO for my online store in Jeddah.",
@@ -694,7 +646,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     id: "jsec-en-realestate",
     sectorName: "Real Estate Development, Property Sales & Interior Design",
     projectsCount: "+50 Property Brands",
-    avgGrowth: "+310% Investor Leads",
+    avgGrowth: "Investor Leads from Google",
     description: "Capturing apartment, villa, and commercial property buyers in Obhur, Al Shati, and North Jeddah.",
     keySeoFocus: ["Jeddah District Pages", "Project Catalogs", "Bilingual Investor SEO"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our real estate / interior design firm in Jeddah.",
@@ -703,7 +655,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     id: "jsec-en-tourism",
     sectorName: "Beach Resorts, Hotels, Yacht Charter, Car Rental & Umrah",
     projectsCount: "+45 Hospitality Brands",
-    avgGrowth: "+340% Direct Bookings",
+    avgGrowth: "Direct Bookings from Google",
     description: "Attracting domestic and international tourists and pilgrims across Jeddah Corniche, Obhur, and Makkah.",
     keySeoFocus: ["Multilingual SEO", "Corniche & Obhur Maps", "Direct Booking Funnels"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our hospitality / travel / car rental business in Jeddah.",
@@ -712,7 +664,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     id: "jsec-en-logistics",
     sectorName: "Freight Forwarding, Customs Clearance & Port Logistics",
     projectsCount: "+35 Logistics Firms",
-    avgGrowth: "+280% B2B Contracts",
+    avgGrowth: "B2B Contracts from Google",
     description: "Reaching importers and corporations searching for customs clearance and warehousing at Jeddah Islamic Port.",
     keySeoFocus: ["B2B Industrial Keywords", "RFQ Lead Forms", "High Domain Authority"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our logistics / customs clearance company in Jeddah.",
@@ -1256,115 +1208,6 @@ export default function JeddahSeoEnglishPage() {
                 </a>
               </div>
             </div>
-
-            {/* Right Column: Creative Live Jeddah GSC & Google Maps Local Pack Simulator */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl border border-cyan-500/35 bg-gradient-to-b from-[#071a26]/95 to-[#040811]/95 p-6 shadow-[0_0_65px_rgba(6,182,212,0.2)] backdrop-blur-2xl sm:p-7">
-                <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                  <div className="flex items-center gap-2">
-                    <span className="h-3 w-3 rounded-full bg-emerald-400" />
-                    <span className="h-3 w-3 rounded-full bg-amber-400" />
-                    <span className="h-3 w-3 rounded-full bg-cyan-400" />
-                  </div>
-                  <div className="flex items-center gap-2 rounded-lg bg-black/60 px-3 py-1 text-[11px] font-mono text-cyan-300 border border-cyan-500/25">
-                    <MapPin className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Jeddah SEO & Local Pack Telemetry</span>
-                  </div>
-                </div>
-
-                {/* 4 GSC Metric Boxes */}
-                <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-600/15 p-3">
-                    <p className="text-[10px] text-cyan-200">Jeddah Clicks</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      36.4K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +350% Growth
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-emerald-500/30 bg-emerald-600/15 p-3">
-                    <p className="text-[10px] text-emerald-200">Impressions</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      445K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +410% Growth
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-blue-500/30 bg-blue-600/15 p-3">
-                    <p className="text-[10px] text-blue-200">Average CTR</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      8.9%
-                    </p>
-                    <span className="text-[10px] font-bold text-cyan-300">
-                      Rich Schema
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">Jeddah Rank (example)</p>
-                    <p className="mt-1 font-mono text-lg font-black text-amber-300">
-                      #1.1
-                    </p>
-                    <span className="text-[10px] font-bold text-amber-300">
-                      Avg. Position
-                    </span>
-                  </div>
-                </div>
-
-                {/* Simulated Google Maps Jeddah Local 3-Pack */}
-                <div className="mt-5 rounded-2xl border border-white/10 bg-black/60 p-4">
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-bold text-cyan-300">
-                      📍 Google Maps Jeddah Local 3-Pack
-                    </span>
-                    <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
-                      Illustrative example
-                    </span>
-                  </div>
-
-                  <div className="rounded-xl border border-emerald-500/30 bg-[#071520] p-3.5">
-                    <div className="flex items-center justify-between">
-                      <p className="text-xs font-black text-white">
-                        1. Your Brand — Jeddah (Tahlia / King Rd)
-                      </p>
-                      <span className="text-[11px] font-bold text-amber-400">
-                        ★★★★★ 4.9 (380)
-                      </span>
-                    </div>
-                    <p className="mt-1 text-[11px] text-slate-300">
-                      Open Now • Serving Jeddah & Makkah • Direct Call & WhatsApp
-                    </p>
-                  </div>
-
-                  <div className="mt-2 rounded-xl border border-white/5 bg-white/[0.02] p-2.5 opacity-60">
-                    <p className="text-[11px] text-slate-400">
-                      2. Local Competitor in Jeddah — ★★★★☆ 4.1
-                    </p>
-                  </div>
-                </div>
-
-                {/* Direct Audit Strip */}
-                <div className="mt-4 flex items-center justify-between rounded-2xl border border-cyan-500/30 bg-cyan-950/30 px-4 py-3">
-                  <div>
-                    <p className="text-[11px] text-slate-300">
-                      Get a Free Audit of Your Jeddah Website & Competitors
-                    </p>
-                    <p className="font-mono text-sm font-black text-emerald-400">
-                      +20 12 70506511
-                    </p>
-                  </div>
-                  <a
-                    href={mainWhatsAppLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="rounded-xl bg-emerald-500 px-4 py-2 text-xs font-black text-black transition-transform hover:scale-105"
-                  >
-                    Start Now
-                  </a>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* 4 Hero KPI Cards */}
@@ -1724,93 +1567,13 @@ export default function JeddahSeoEnglishPage() {
       </section>
 
       {/* =====================================================================
-          SECTION 7: DOCUMENTED GSC RESULTS IN JEDDAH + 6 SECTORS
+          SECTION 7: JEDDAH SECTORS — PLANS PER INDUSTRY
       ===================================================================== */}
       <section
         id="jeddah-gsc-results"
         className="relative z-10 border-b border-white/10 py-20 lg:py-28"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="Verified Google Search Console Numbers from Jeddah Clients"
-            title="Real Success Stories & Organic Revenue Growth"
-            highlightedWord="in Jeddah & Makkah Province"
-            subtitle="See how clinics, contracting firms, and online stores in Jeddah scaled their organic traffic, phone calls, and revenue within 60 to 90 days."
-          />
-
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {GSC_DOCUMENTED_RESULTS_JEDDAH.map((item) => (
-              <div
-                key={item.id}
-                className="flex flex-col justify-between rounded-3xl border border-cyan-500/30 bg-gradient-to-b from-[#071924] to-[#030710] p-7 shadow-2xl"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="rounded-lg bg-cyan-500/15 px-3 py-1 font-bold text-cyan-300">
-                      {item.sector}
-                    </span>
-                    <span className="font-mono text-slate-400">
-                      {item.districtInJeddah}
-                    </span>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-black text-white">
-                    {item.projectTitle}
-                  </h3>
-                  <p className="mt-1 font-mono text-xs text-emerald-400">
-                    Platform: {item.platform} • Timeline: {item.timeframe}
-                  </p>
-
-                  <div className="mt-5 grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-black/60 p-4">
-                    <div>
-                      <p className="text-[11px] text-slate-400">Clicks Before</p>
-                      <p className="mt-1 text-sm font-bold text-slate-300 line-through">
-                        {item.clicksBefore}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-[11px] text-emerald-300">
-                        Clicks After SEO
-                      </p>
-                      <p className="mt-1 text-base font-black text-emerald-400">
-                        {item.clicksAfter}
-                      </p>
-                    </div>
-                    <div className="col-span-2 border-t border-white/10 pt-2.5 flex items-center justify-between text-xs">
-                      <span className="text-slate-400">Monthly Impressions:</span>
-                      <span className="font-bold text-cyan-300">
-                        {item.impressionsAfter}
-                      </span>
-                    </div>
-                  </div>
-
-                  <p className="mt-4 text-xs leading-relaxed text-slate-300">
-                    {item.summary}
-                  </p>
-
-                  <div className="mt-4">
-                    <p className="text-[11px] font-bold text-amber-300 mb-2">
-                      Sample Keywords Ranked #1 in Jeddah:
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {item.topKeywordsRanked.map((kw) => (
-                        <span
-                          key={kw}
-                          className="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-white border border-white/10"
-                        >
-                          #{kw}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-6 rounded-xl bg-emerald-500/15 p-3 text-center text-xs font-black text-emerald-300 border border-emerald-500/30">
-                  {item.revenueGrowth}
-                </div>
-              </div>
-            ))}
-          </div>
 
           {/* 6 Jeddah Economic Sectors Grid */}
           <div id="jeddah-sectors" className="mt-20 scroll-mt-24">

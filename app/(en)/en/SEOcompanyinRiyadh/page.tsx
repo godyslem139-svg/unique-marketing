@@ -313,7 +313,7 @@ interface RiyadhSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-riyadh-clicks",
-    value: "+420%",
+    value: "Google Search",
     title: "Average Organic Traffic Growth in Riyadh",
     subtitle: "Verified click and impression surges inside Google Search Console for our Riyadh enterprises & stores",
     accent: "emerald",
@@ -375,7 +375,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     summary:
       "Thousands of high-spending buyers in Riyadh search locally every day—such as 'best dental clinic North Riyadh', 'law firm Olaya', or 'warehouse contractor Riyadh'. We work to improve your visibility in the Google Maps Local Pack and localized organic results.",
     businessImpactInRiyadh:
-      "Multiplies direct phone calls, WhatsApp inquiries, and branch visits across Riyadh by over +330%.",
+      "Brings direct phone calls, WhatsApp enquiries and branch visits from Riyadh searches.",
     executionChecklist: [
       "Full verification and optimization of your Google Business Profile (GBP) with Riyadh coordinates, localized categories, and geo-tagged media",
       "Building unique, non-duplicate landing pages targeting Riyadh's key corridors (North Riyadh, Olaya, Diriyah, Industrial Cities)",
@@ -462,7 +462,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
   {
     id: "ryd-en-content-links",
     number: "06",
-    badge: "100% Safe White-Hat Domain Authority",
+    badge: "Safe White-Hat Domain Authority",
     title: "Topical Authority Content & White-Hat Saudi Digital PR",
     arabicSubtitle: "بناء السلطة الموضوعية والباك لينك السعودي الآمن والموثوق",
     summary:
@@ -594,54 +594,6 @@ const ECOMMERCE_SEO_PLATFORMS_RIYADH: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS_RIYADH: GscCaseStudy[] = [
-  {
-    id: "ryd-en-gsc-1",
-    sector: "Multi-Specialty Dental, Dermatology & Cosmetic Clinic",
-    districtInRiyadh: "North Riyadh — Al Malqa & Al Olaya",
-    platform: "WordPress & Elementor Pro",
-    projectTitle: "Jumping from Page 5 to #1 in Riyadh & Scaling Patient Bookings by +320%",
-    timeframe: "Within 90 Days",
-    clicksBefore: "1,650 clicks/mo",
-    clicksAfter: "38,400 clicks/mo",
-    impressionsAfter: "495,000+ Local Riyadh Impressions",
-    revenueGrowth: "+320% Surge in Monthly WhatsApp Clinic Appointments",
-    topKeywordsRanked: ["best dental clinic in riyadh", "hollywood smile north riyadh", "laser clinic al malqa riyadh"],
-    summary:
-      "Built dedicated procedure and physician pages aligned with Google healthcare E-E-A-T standards and dominated the Google Maps Local 3-Pack in North and Central Riyadh.",
-  },
-  {
-    id: "ryd-en-gsc-2",
-    sector: "Real Estate Development, Contracting & Steel Hangars",
-    districtInRiyadh: "Riyadh — Al Sulay & Al Malqa",
-    platform: "Next.js 16 + Sanity CMS",
-    projectTitle: "Ranking #1–#3 for 70+ High-Ticket Real Estate & Contracting Keywords in Riyadh",
-    timeframe: "Within 75 Days",
-    clicksBefore: "740 clicks/mo",
-    clicksAfter: "31,200 clicks/mo",
-    impressionsAfter: "380,000+ High-Intent Riyadh Searches",
-    revenueGrowth: "+440% Growth in Inbound Calls & B2B RFQ Inquiries",
-    topKeywordsRanked: ["steel hangar contractor riyadh", "sandwich panel riyadh", "real estate developer north riyadh"],
-    summary:
- "Engineered ultra-fast Next.js service silos (PageSpeed) with compressed project showcases and Riyadh-specific LocalBusiness & Service JSON-LD schema.",
-  },
-  {
-    id: "ryd-en-gsc-3",
-    sector: "Luxury Oud, Bakhoor & Niche Perfumes Store",
-    districtInRiyadh: "Riyadh (Same-Day & Nationwide KSA Delivery)",
-    platform: "Salla Store (سلة)",
-    projectTitle: "Reaching 46,500+ Monthly Organic Buyers & Cutting Paid Ad Spend by 60%",
-    timeframe: "Within 4 Months",
-    clicksBefore: "1,400 clicks/mo",
-    clicksAfter: "46,500 clicks/mo",
-    impressionsAfter: "560,000+ Commercial Searches on Google.com.sa",
-    revenueGrowth: "+375% Increase in Net Non-Ad Organic Revenue (SAR)",
-    topKeywordsRanked: ["best oud store in riyadh", "luxury royal bakhoor ksa", "niche perfumes riyadh"],
-    summary:
-      "Restructured 22 categories and 210+ products on Salla, deployed SAR Product Schema with star ratings, and built safe high-DR contextual backlinks.",
-  },
-];
-
 const SEO_VS_ADS_COMPARISON_RIYADH: SeoVsAdsRow[] = [
   {
     criterion: "Long-Term Sustainability of Leads & Sales in Riyadh",
@@ -674,7 +626,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-en-clinics",
     sectorName: "Dental, Dermatology & Cosmetic Clinics in Riyadh",
     projectsCount: "+80 Clinics & Centers",
-    avgGrowth: "+320% Patient Bookings",
+    avgGrowth: "Patient Bookings from Google",
     description: "Targeting searches for high-value treatments across Al Malqa, Olaya, Al Yasmin, and Tahlia.",
     keySeoFocus: ["Doctor & Treatment Silos", "Riyadh Maps 3-Pack", "Healthcare E-E-A-T"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our medical / dental clinic in Riyadh.",
@@ -683,7 +635,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-en-realestate",
     sectorName: "Real Estate, General Contracting, Hangars & Shades",
     projectsCount: "+90 Developers & Firms",
-    avgGrowth: "+440% RFQs & Calls",
+    avgGrowth: "RFQs & Calls from Google",
     description: "Dominating residential property searches in North Riyadh and B2B industrial construction in Al Sulay.",
     keySeoFocus: ["Riyadh District Pages", "Fast Project Galleries", "B2B RFQ Funnels"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our real estate / contracting company in Riyadh.",
@@ -692,7 +644,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-en-ecommerce",
     sectorName: "E-Commerce Stores in Riyadh (Salla, Zid, Shopify)",
     projectsCount: "+120 Online Stores",
-    avgGrowth: "+375% Organic Orders",
+    avgGrowth: "Organic Orders from Google",
     description: "Scaling daily non-ad orders for oud, perfumes, abayas, furniture, specialty coffee, and electronics.",
     keySeoFocus: ["SAR Product Schema", "Category Architecture", "Duplicate Filter Fix"],
     whatsappMsg: "Hello Unique Agency, I want E-Commerce SEO for my online store in Riyadh.",
@@ -701,7 +653,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-en-factories",
     sectorName: "Factories, Industrial Supply & Logistics in Riyadh",
     projectsCount: "+55 Factories & Suppliers",
-    avgGrowth: "+310% B2B Contracts",
+    avgGrowth: "B2B Contracts from Google",
     description: "Capturing procurement managers searching for factories and suppliers in Riyadh 2nd & 3rd Industrial Cities.",
     keySeoFocus: ["Technical B2B Catalogs", "Fast RFQ Forms", "High Domain Authority"],
     whatsappMsg: "Hello Unique Agency, I want B2B / Industrial SEO for our factory or company in Riyadh.",
@@ -710,7 +662,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-en-law-finance",
     sectorName: "Law Firms, Financial Advisory & Company Formation",
     projectsCount: "+50 Advisory Firms",
-    avgGrowth: "+285% Consultations",
+    avgGrowth: "Consultations from Google",
     description: "Establishing legal and corporate authority targeting investors across Al Olaya and KAFD.",
     keySeoFocus: ["Authoritative Bilingual Copy", "Topical Clusters", "Investor Lead Funnels"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our law / consulting firm in Riyadh.",
@@ -719,7 +671,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     id: "rsec-en-hospitality",
     sectorName: "Restaurants, Cafes, Hotels & Event Management",
     projectsCount: "+65 Brands & Venues",
-    avgGrowth: "+340% Bookings & Visits",
+    avgGrowth: "Bookings & Visits from Google",
     description: "Dominating Google Maps and event/hospitality searches across Riyadh Season, Diriyah, and North Riyadh.",
  keySeoFocus: ["Branch Maps Local SEO", "Multilingual SEO", " Mobile Speed"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our hospitality / restaurant / events brand in Riyadh.",
@@ -1277,108 +1229,6 @@ export default function RiyadhSeoEnglishPage() {
                 </span>
               </div>
             </div>
-
-            {/* Hero Right Visual: Live Riyadh GSC & Google Maps Local 3-Pack Simulator */}
-            <div className="lg:col-span-5">
-              <div className="rounded-3xl bg-[#070B14] border border-blue-500/25 p-5 sm:p-6 shadow-2xl shadow-blue-950/40 space-y-5">
-                {/* Simulator Header */}
-                <div className="flex items-center justify-between border-b border-neutral-800 pb-4">
-                  <div className="flex items-center gap-2.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="text-xs font-bold uppercase tracking-wider text-cyan-300">
-                      Riyadh Live Search Telemetry
-                    </span>
-                  </div>
-                  <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                    +318% Organic Growth
-                  </span>
-                </div>
-
-                {/* GSC Metrics Strip */}
-                <div className="grid grid-cols-3 gap-3">
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Total Clicks</div>
-                    <div className="text-xl font-black text-blue-400">48.6K</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ 284% YoY</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Impressions</div>
-                    <div className="text-xl font-black text-cyan-300">1.42M</div>
-                    <div className="text-[10px] text-emerald-400 font-semibold mt-0.5">↑ Riyadh KSA</div>
-                  </div>
-                  <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3.5">
-                    <div className="text-[11px] text-neutral-400 mb-1">Avg. Position</div>
-                    <div className="text-xl font-black text-amber-300">#1.8</div>
-                    <div className="text-[10px] text-cyan-300 font-semibold mt-0.5">Money Terms</div>
-                  </div>
-                </div>
-
-                {/* Visual Growth Bars */}
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4">
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-semibold text-neutral-300 flex items-center gap-1.5">
-                      <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
-                      90-Day Organic Click Trajectory
-                    </span>
-                    <span className="text-[11px] text-neutral-500">GSC Verified</span>
-                  </div>
-                  <div className="flex items-end justify-between gap-2 h-24 pt-2">
-                    {[18, 24, 31, 42, 55, 68, 82, 100].map((h, i) => (
-                      <div key={i} className="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
-                        <div
-                          style={{ height: `${h}%` }}
-                          className={`w-full rounded-t-md ${
-                            i >= 6
-                              ? "bg-gradient-to-t from-blue-600 via-cyan-400 to-emerald-400"
-                              : "bg-gradient-to-t from-blue-950 to-blue-500/80"
-                          }`}
-                        />
-                        <span className="text-[10px] text-neutral-500">M{i + 1}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Riyadh Google Maps Local 3-Pack Preview */}
-                <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-4 space-y-2.5">
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="font-bold text-white flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                      Riyadh Local 3-Pack (Illustrative Example)
-                    </span>
-                    <span className="text-[11px] text-amber-300 font-semibold">Olaya • KAFD • Al-Malqa</span>
-                  </div>
-                  {[
-                    { rank: "#1", name: "Your Riyadh Brand (Optimized by UNIQUE)", rating: "4.9 ★ (240+)", calls: "+190 Calls/mo" },
-                    { rank: "#2", name: "Riyadh Competitor A", rating: "4.4 ★ (58)", calls: "Missing Schema" },
-                    { rank: "#3", name: "Riyadh Competitor B", rating: "4.1 ★ (31)", calls: "Slow Mobile LCP" },
-                  ].map((row, idx) => (
-                    <div
-                      key={idx}
-                      className={`flex items-center justify-between px-3 py-2 rounded-xl text-xs border ${
-                        idx === 0
-                          ? "bg-blue-500/12 border-blue-500/40 text-white"
-                          : "bg-black/60 border-neutral-800/80 text-neutral-400"
-                      }`}
-                    >
-                      <div className="flex items-center gap-2 min-w-0">
-                        <span
-                          className={`px-1.5 py-0.5 rounded font-black text-[10px] ${
-                            idx === 0 ? "bg-emerald-500/20 text-emerald-300" : "bg-neutral-800 text-neutral-400"
-                          }`}
-                        >
-                          {row.rank}
-                        </span>
-                        <span className="truncate font-semibold">{row.name}</span>
-                      </div>
-                      <span className={`shrink-0 ml-2 text-[11px] font-bold ${idx === 0 ? "text-amber-300" : "text-neutral-500"}`}>
-                        {row.calls}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* 4 Hero KPI Cards */}
@@ -1694,73 +1544,10 @@ export default function RiyadhSeoEnglishPage() {
       </section>
 
       {/* ====================================================================
-          7. DOCUMENTED GSC RESULTS + 6 RIYADH SECTORS
+          7. 6 RIYADH SECTORS — PLANS PER INDUSTRY
       ==================================================================== */}
       <section id="results" className="py-20 lg:py-24 border-b border-neutral-900 bg-[#03050A]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="Verified Search Console Proof"
-            title="Real Organic Growth Across"
-            highlight="Riyadh Businesses & Industries"
-            subtitle="No broken counters or vanity promises—every campaign is measured by Google Search Console clicks, Maps calls, and qualified revenue."
-          />
-
-          {/* Case Studies Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 mb-20">
-            {GSC_DOCUMENTED_RESULTS_RIYADH.map((cs) => (
-              <div
-                key={cs.id}
-                className="rounded-3xl bg-[#070B14] border border-neutral-800 hover:border-emerald-500/40 p-7 flex flex-col justify-between transition"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                      {cs.sector}
-                    </span>
-                    <span className="text-[11px] font-semibold text-neutral-400">{cs.timeframe}</span>
-                  </div>
-
-                  <h3 className="text-xl font-extrabold text-white mb-2">{cs.projectTitle}</h3>
-                  <div className="text-xs text-cyan-300 font-medium mb-4">
-                    {cs.districtInRiyadh} • {cs.platform}
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-3 mb-5">
-                    <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3">
-                      <div className="text-[10px] text-neutral-500 uppercase">Before → After Clicks</div>
-                      <div className="text-sm font-black text-white mt-1">
-                        {cs.clicksBefore} → <span className="text-emerald-400">{cs.clicksAfter}</span>
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-neutral-950 border border-neutral-800 p-3">
-                      <div className="text-[10px] text-neutral-500 uppercase">Revenue / Lead Lift</div>
-                      <div className="text-sm font-black text-amber-300 mt-1">{cs.revenueGrowth}</div>
-                    </div>
-                  </div>
-
-                  <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed mb-5">
-                    {cs.summary}
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-neutral-800/80">
-                  <div className="text-[11px] text-neutral-500 font-bold uppercase mb-2">
-                    Ranked Commercial Terms ({cs.impressionsAfter} Imp.)
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {cs.topKeywordsRanked.map((kw, i) => (
-                      <span
-                        key={i}
-                        className="px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-[11px] text-blue-200"
-                      >
-                        {kw}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
 
           {/* 6 Specialized Riyadh Sectors */}
           <SectionHeader

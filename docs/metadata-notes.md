@@ -22,3 +22,7 @@ JSON.stringify({
 ```
 
 Add a cache-busting query string (`?v=123`) or the CDN may still serve the previous build's HTML for several minutes after a green deploy.
+
+## Deploy verification
+
+The GitHub commit-status object for a Vercel deployment lags the real deploy, and it has reported "pending" or "deploying" for commits that were already live. Treat it as a hint, not a gate: check the rendered page with a cache-busting query string. If the new copy is there, the deploy landed regardless of what the status says.
