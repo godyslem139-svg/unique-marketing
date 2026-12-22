@@ -349,7 +349,7 @@ const CORE_SEO_SERVICES_RIYADH: SeoServicePillar[] = [
     title: "Advanced Technical SEO & Core Web Vitals Engineering",
     arabicSubtitle: "الفحص الهندسي الشامل والسيو التقني المتقدم بالرياض",
     summary:
-      "In Riyadh's fiercely competitive Vision 2030 digital market, silent technical bugs block your website from ranking regardless of your content budget. Our in-house developers audit your site via Screaming Frog & GSC to fix broken canonicals, eliminate network bloat, and hit 99/100 mobile speed.",
+ "In Riyadh's fiercely competitive Vision 2030 digital market, silent technical bugs block your website from ranking regardless of your content budget. Our in-house developers audit your site via Screaming Frog & GSC to fix broken canonicals, eliminate network bloat, and hit mobile speed.",
     businessImpactInRiyadh:
       "Boosts Googlebot crawl efficiency by 165% within weeks and cuts mobile bounce rates across Riyadh 5G/4G networks below 18%.",
     executionChecklist: [
@@ -522,7 +522,7 @@ const RIYADH_DISTRICTS_ZONES: RiyadhDistrictZone[] = [
     targetBusinesses: ["Event Management & Hospitality Agencies", "Luxury Resorts, Heritage Dining & Tourism", "High-End Real Estate & Advisory", "Premium Home Services & Maintenance"],
     localSeoActions: [
       "Engineering multilingual SEO (English, Arabic & up to 7 languages via `next-intl`) for global visitors and investors",
-      "Delivering 99/100 mobile speed for rich media showcases and instant booking experiences",
+ "Delivering mobile speed for rich media showcases and instant booking experiences",
       "Optimizing Brand Entities for ChatGPT & Google AI Overviews queries about Diriyah and Riyadh",
     ],
     localKeywords: ["event management company riyadh diriyah", "luxury hospitality services riyadh", "multilingual seo agency riyadh"],
@@ -623,7 +623,7 @@ const GSC_DOCUMENTED_RESULTS_RIYADH: GscCaseStudy[] = [
     revenueGrowth: "+440% Growth in Inbound Calls & B2B RFQ Inquiries",
     topKeywordsRanked: ["steel hangar contractor riyadh", "sandwich panel riyadh", "real estate developer north riyadh"],
     summary:
-      "Engineered ultra-fast Next.js service silos (99/100 PageSpeed) with compressed project showcases and Riyadh-specific LocalBusiness & Service JSON-LD schema.",
+ "Engineered ultra-fast Next.js service silos (PageSpeed) with compressed project showcases and Riyadh-specific LocalBusiness & Service JSON-LD schema.",
   },
   {
     id: "ryd-en-gsc-3",
@@ -663,7 +663,7 @@ const SEO_VS_ADS_COMPARISON_RIYADH: SeoVsAdsRow[] = [
   },
   {
     criterion: "Technical Engineering & AI Search Readiness",
-    uniqueSeo: "99/100 PageSpeed, clean Canonicals, and stronger visibility in ChatGPT & Google AI Overviews",
+ uniqueSeo: "PageSpeed, clean Canonicals, and stronger visibility in ChatGPT & Google AI Overviews",
     paidAds: "Never improves your site speed, architecture, or AI search authority",
     traditionalOrCheapSeo: "Zero engineering depth in Next.js, WordPress, Salla, Zid, or GEO",
   },
@@ -721,7 +721,7 @@ const RIYADH_6_SECTORS: RiyadhSectorItem[] = [
     projectsCount: "+65 Brands & Venues",
     avgGrowth: "+340% Bookings & Visits",
     description: "Dominating Google Maps and event/hospitality searches across Riyadh Season, Diriyah, and North Riyadh.",
-    keySeoFocus: ["Branch Maps Local SEO", "Multilingual SEO", "99/100 Mobile Speed"],
+ keySeoFocus: ["Branch Maps Local SEO", "Multilingual SEO", " Mobile Speed"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our hospitality / restaurant / events brand in Riyadh.",
   },
 ];
@@ -801,7 +801,7 @@ const NINETY_DAY_ROADMAP_RIYADH: NinetyDayPhase[] = [
     timeframe: "Weeks 1 - 2",
     title: "Search Console Audit & Code-Level Fixes",
     description:
-      "We crawl your domain with Screaming Frog, resolve canonical/indexing errors, and boost mobile PageSpeed to 99/100.",
+ "We crawl your domain with Screaming Frog, resolve canonical/indexing errors, and boost mobile PageSpeed to .",
     tasks: ["Full Technical Audit", "Canonical & Sitemap Fix", "Core Web Vitals Speed", "Riyadh Geo Schema"],
     milestoneOutput: "100% technically healthy, ultra-fast website ready for rapid Google indexation",
   },
@@ -927,7 +927,7 @@ const RIYADH_CHATGPT_QUESTIONS: ChatGptClientQuestion[] = [
   {
     tag: "Outranking Legacy Competitors in Riyadh",
     q: "Riyadh is hyper-competitive—how do you outrank older, established websites?",
-    a: "Most legacy websites ranking in Riyadh suffer from slow mobile speeds, outdated generic copy, missing district-level targeting, and zero AI Search optimization. We exploit these exact gaps by combining 99/100 engineering speed, deeper commercial content, hyper-local Riyadh district silos, and high-DR White-Hat Digital PR links.",
+ a: "Most legacy websites ranking in Riyadh suffer from slow mobile speeds, outdated generic copy, missing district-level targeting, and zero AI Search optimization. We exploit these exact gaps by combining engineering speed, deeper commercial content, hyper-local Riyadh district silos, and high-DR White-Hat Digital PR links.",
   },
   {
     tag: "In-House Engineering Advantage",

@@ -344,7 +344,7 @@ const CORE_SEO_SERVICES_JEDDAH: SeoServicePillar[] = [
     summary:
       "We start by auditing your Jeddah website or online store using Screaming Frog, Google Search Console, and Lighthouse. Our in-house developers fix every broken canonical, indexation bottleneck, and network payload issue holding your site back on Google.com.sa.",
     businessImpactInJeddah:
-      "Accelerates Googlebot indexation and delivers a 99/100 mobile PageSpeed score across Jeddah 5G/4G networks within the first 14 days.",
+ "Accelerates Googlebot indexation and delivers a mobile PageSpeed score across Jeddah 5G/4G networks within the first 14 days.",
     executionChecklist: [
       "Fixing Non-Indexable Canonical errors, 404 dead links, redirect chains (301), and crawl budget waste",
       "Optimizing Core Web Vitals (LCP < 0.8s, CLS = 0.00, fast INP) and eliminating enormous network payloads",
@@ -616,7 +616,7 @@ const GSC_DOCUMENTED_RESULTS_JEDDAH: GscCaseStudy[] = [
     revenueGrowth: "+430% Growth in Site Inspection & RFQ Inquiries",
     topKeywordsRanked: ["car parking shades jeddah", "sandwich panel contractor jeddah", "steel hangar construction jeddah"],
     summary:
-      "Built ultra-fast Next.js service silos (99/100 PageSpeed) with compressed project video galleries, localized Jeddah/Makkah pages, and LocalBusiness Schema.",
+ "Built ultra-fast Next.js service silos (PageSpeed) with compressed project video galleries, localized Jeddah/Makkah pages, and LocalBusiness Schema.",
   },
   {
     id: "jed-en-gsc-3",
@@ -656,7 +656,7 @@ const SEO_VS_ADS_COMPARISON_JEDDAH: SeoVsAdsRow[] = [
   },
   {
     criterion: "Website Speed, UX & AI Search Visibility",
-    uniqueSeo: "Boosts PageSpeed to 99/100, improves mobile UX, and supports visibility in ChatGPT & AI Overviews",
+ uniqueSeo: "Boosts PageSpeed to , improves mobile UX, and supports visibility in ChatGPT & AI Overviews",
     paidAds: "Focuses only on ad impressions without fixing your website or building digital equity",
     traditionalOrCheapSeo: "Lacks software engineering expertise in Next.js, WordPress, Salla, Zid, and AI SEO",
   },
@@ -678,7 +678,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     projectsCount: "+75 Contracting Firms",
     avgGrowth: "+420% RFQ & Calls",
     description: "Dominating construction, shade structures, sandwich panel, and warehouse keywords in Jeddah & Makkah.",
-    keySeoFocus: ["Localized Service Pages", "Fast Project Galleries", "99/100 Mobile Speed"],
+ keySeoFocus: ["Localized Service Pages", "Fast Project Galleries", " Mobile Speed"],
     whatsappMsg: "Hello Unique Agency, I want an SEO strategy for our contracting company in Jeddah.",
   },
   {
@@ -725,7 +725,7 @@ const NINETY_DAY_ROADMAP_JEDDAH: NinetyDayPhase[] = [
     timeframe: "Weeks 1 - 2",
     title: "Search Console Audit & Technical Code Fixes",
     description:
-      "We crawl your domain with Screaming Frog, fix canonical and indexing errors, and boost mobile PageSpeed to 99/100.",
+ "We crawl your domain with Screaming Frog, fix canonical and indexing errors, and boost mobile PageSpeed to .",
     tasks: ["Full Technical Audit", "Canonical & Sitemap Fix", "Core Web Vitals Speed", "Jeddah Geo Schema"],
     milestoneOutput: "100% technically healthy, fast website ready for rapid Google indexation",
   },

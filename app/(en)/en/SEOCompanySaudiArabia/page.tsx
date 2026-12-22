@@ -576,7 +576,7 @@ const GSC_DOCUMENTED_RESULTS: GscCaseStudy[] = [
     revenueGrowth: "+410% Increase in Inbound WhatsApp & RFQ Leads",
     topKeywordsRanked: ["sandwich panel installation ksa", "hangar contractor riyadh", "car parking shades jeddah"],
     summary:
-      "Engineered ultra-fast Next.js service pages (99/100 PageSpeed) with dedicated city silos, compressed project video galleries, and LocalBusiness JSON-LD schema.",
+ "Engineered ultra-fast Next.js service pages (PageSpeed) with dedicated city silos, compressed project video galleries, and LocalBusiness JSON-LD schema.",
   },
   {
     id: "gsc-en-3",
@@ -646,7 +646,7 @@ const SAUDI_CITIES_ZONES: SaudiCitySeoZone[] = [
     highDemandSectors: ["Tourism, Hospitality & Car Rental", "Dental & Cosmetic Clinics", "Construction & Interior Design", "Fashion & Perfume E-Commerce"],
     localSeoStrategy: [
       "Building localized service and category pages tailored to Jeddah search behavior and seasonal demand",
-      "Mobile Core Web Vitals optimization (99/100) for fast browsing across coastal and urban networks",
+ "Mobile Core Web Vitals optimization for fast browsing across coastal and urban networks",
       "Capturing both Arabic local searches and English expat/tourist search demand in Jeddah",
     ],
     sampleKeywords: ["SEO Agency Jeddah", "SEO Services in Jeddah", "شركة سيو في جدة"],
@@ -824,7 +824,7 @@ const SAUDI_SEO_FAQS: SaudiSeoFaq[] = [
     category: "Safety & Methodology",
     question: "How is Unique different from agencies promising '300 backlinks and 80 articles a month'?",
     answer:
-      "Agencies offering hundreds of cheap links and mass-produced articles use automated spam tools and toxic link farms (Black-Hat SEO) that inevitably trigger Google Spam Updates and de-index your domain. At Unique Digital Agency, we combine real software engineering (Next.js, WordPress, Core Web Vitals 99/100) with persuasive human-crafted content and contextual White-Hat Digital PR links that build real authority and reduce the risk of penalties.",
+ "Agencies offering hundreds of cheap links and mass-produced articles use automated spam tools and toxic link farms (Black-Hat SEO) that inevitably trigger Google Spam Updates and de-index your domain. At Unique Digital Agency, we combine real software engineering (Next.js, WordPress, Core Web Vitals ) with persuasive human-crafted content and contextual White-Hat Digital PR links that build real authority and reduce the risk of penalties.",
   },
   {
     id: "faq-en-4",

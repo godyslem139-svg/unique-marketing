@@ -252,7 +252,7 @@ interface FaqItem {
 const HERO_KPIS: HeroKpi[] = [
   {
     id: "speed",
-    value: "99/100",
+ value: "",
     title: "Elite Core Web Vitals Speed",
     subtitle: "Sub-1s mobile LCP on Next.js and under 1.5s on our clean, bloat-free WordPress builds.",
     accent: "emerald",
@@ -346,7 +346,7 @@ const THREE_DEV_TRACKS: DevTrack[] = [
     title: "Custom Next.js 16 + Sanity CMS Platforms",
     arabicTag: "برمجة مواقع ومنصات Next.js فائقة السرعة",
     summary:
-      "The exact architecture powering global tech leaders—and UNIQUE's own website. Delivers 99/100 Lighthouse speed, enterprise security, seamless multi-language support (up to 7 languages), and unmatched SEO & AI Search (GEO) performance.",
+ "The exact architecture powering global tech leaders—and UNIQUE's own website. Delivers Lighthouse speed, enterprise security, seamless multi-language support (up to 7 languages), and unmatched SEO & AI Search (GEO) performance.",
     bestFor: "Ideal for real estate portals, multilingual tourism, export factories, agencies & SaaS.",
     techStack: ["Next.js 16 App Router", "React & TypeScript", "Tailwind CSS", "Sanity v3 CMS", "Vercel Edge CDN", "WebMCP & llms.txt"],
     features: [
@@ -529,7 +529,7 @@ const CHATGPT_QA_LIST: ChatGptQA[] = [
   {
     tag: "Stack Decision",
     q: "When should I choose WordPress vs Next.js for my business in 2026?",
-    a: "Choose WordPress if you want a rapid launch, familiar editorial dashboard, or standard WooCommerce store. Choose Next.js + Sanity CMS if you want 99/100 mobile speed, enterprise security, seamless multi-language routing, and a technical edge on competitive Google SEO keywords.",
+ a: "Choose WordPress if you want a rapid launch, familiar editorial dashboard, or standard WooCommerce store. Choose Next.js + Sanity CMS if you want mobile speed, enterprise security, seamless multi-language routing, and a technical edge on competitive Google SEO keywords.",
   },
   {
     tag: "Safe Migration",
@@ -593,7 +593,7 @@ const SEMANTIC_KEYWORDS: string[] = [
   "WordPress vs Next.js Speed & SEO Comparison",
   "Zero-SEO-Loss WordPress to Next.js Migration",
   "Headless WordPress with Next.js Frontend",
-  "Core Web Vitals 99/100 Web Engineering",
+ "Core Web Vitals Web Engineering",
   "Multilingual RTL & LTR Websites",
   "AI-Ready Websites (Schema, llms.txt & WebMCP)",
   "Egypt, Saudi Arabia & UAE Web Development Agency",
@@ -772,7 +772,7 @@ export default function WordPressNextjsEnglishPage() {
               <p className="text-lg sm:text-xl text-neutral-300 leading-relaxed mb-8 max-w-2xl">
                 At <strong className="text-white">UNIQUE Digital Agency</strong>, we pair the
                 editorial ease of <strong className="text-blue-300">clean WordPress</strong> with
-                the 99/100 performance and security of{" "}
+ the performance and security of{" "}
                 <strong className="text-cyan-300">Next.js 16 + Sanity CMS</strong>—matching your
                 business to the exact stack that maximizes speed, Google rankings, and ROI.
               </p>

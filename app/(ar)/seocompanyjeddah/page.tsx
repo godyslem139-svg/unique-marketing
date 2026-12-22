@@ -595,7 +595,7 @@ const GSC_DOCUMENTED_RESULTS_JEDDAH: GscCaseStudy[] = [
  revenueGrowth: " نمو في طلبات المعاينة وعروض الأسعار (RFQ)",
     topKeywordsRanked: ["مظلات وسواتر جدة", "تركيب ساندوتش بانل جدة", "مقاول هناجر ومستودعات بجدة"],
     summary:
-      "تطوير صفحات خدمات فائقة السرعة (99/100 PageSpeed) مدعومة بمعارض أعمال وفيديوهات مضغوطة وأكواد LocalBusiness Schema مخصصة لجدة.",
+ "تطوير صفحات خدمات فائقة السرعة (PageSpeed) مدعومة بمعارض أعمال وفيديوهات مضغوطة وأكواد LocalBusiness Schema مخصصة لجدة.",
   },
   {
     id: "jed-gsc-3",
@@ -635,7 +635,7 @@ const SEO_VS_ADS_COMPARISON_JEDDAH: SeoVsAdsRow[] = [
   },
   {
     criterion: "تحسين الموقع وتجربة المستخدم والذكاء الاصطناعي",
-    uniqueSeo: "يرفع سرعة الموقع (99/100)، يحسن تجربة الجوال، ويرفع فرص ظهورك في إجابات ChatGPT و AI Overviews",
+ uniqueSeo: "يرفع سرعة الموقع ، يحسن تجربة الجوال، ويرفع فرص ظهورك في إجابات ChatGPT و AI Overviews",
     paidAds: "يركز على الظهور الإعلاني فقط ولا يصلح عيوب موقعك أو يبني له سلطة رقمية",
     traditionalOrCheapSeo: "يفتقر للخبرة البرمجية في Next.js و WordPress وسلة وزد وتقنيات AI SEO",
   },
@@ -657,7 +657,7 @@ const JEDDAH_12_SECTORS: JeddahSectorItem[] = [
     projectsCount: "+75 شركة ومؤسسة",
  avgGrowth: " اتصالات وطلبات تسعير",
     description: "السيطرة على كلمات الإنشاءات، المظلات، الساندوتش بانل، والمستودعات في جدة ومكة.",
-    keySeoFocus: ["صفحات خدمات محلية", "معارض أعمال وفيديو", "سرعة جوال 99/100"],
+ keySeoFocus: ["صفحات خدمات محلية", "معارض أعمال وفيديو", "سرعة جوال "],
     whatsappMsg: "مرحباً Unique، أرغب في خطة سيو لشركة مقاولات / مظلات وهناجر في جدة.",
   },
   {
@@ -704,7 +704,7 @@ const NINETY_DAY_ROADMAP_JEDDAH: NinetyDayPhase[] = [
     timeframe: "الأسبوع 1 - 2",
     title: "تحليل Search Console والإصلاح التقني الشامل",
     description:
-      "نفحص موقعك بالكامل عبر Screaming Frog، نصلح أخطاء الأرشفة والـ Canonical، ونرفع سرعة الموقع على الجوال إلى 99/100.",
+ "نفحص موقعك بالكامل عبر Screaming Frog، نصلح أخطاء الأرشفة والـ Canonical، ونرفع سرعة الموقع على الجوال إلى .",
     tasks: ["فحص تقني شامل", "ضبط Canonical & Sitemap", "تحسين Core Web Vitals", "تركيب Schema جدة"],
  milestoneOutput: "موقع سليم برمجياً وجاهز للأرشفة في قوقل جدة",
   },

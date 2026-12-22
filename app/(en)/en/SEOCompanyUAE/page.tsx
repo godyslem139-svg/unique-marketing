@@ -307,7 +307,7 @@ const HERO_KPIS: HeroKpiCard[] = [
   },
   {
     id: "kpi-uae-speed",
-    value: "99/100",
+ value: "",
     title: "Core Web Vitals & Technical Speed",
     subtitle: "Code-level speed optimization eliminating enormous network payloads for sub-0.8s mobile loading",
     accent: "cyan",
@@ -336,7 +336,7 @@ const CORE_SEO_SERVICES_UAE: SeoServicePillar[] = [
     title: "Advanced Technical SEO & Core Web Vitals Optimization",
     arabicSubtitle: "الفحص الهندسي الشامل والسيو التقني المتقدم في الإمارات",
     summary:
-      "In a hyper-competitive market like Dubai and Abu Dhabi, technical flaws silently kill your rankings. Our in-house software engineers audit your domain with Screaming Frog, Lighthouse, and GSC to fix broken canonicals, eliminate enormous network payloads, and achieve a 99/100 PageSpeed score.",
+ "In a hyper-competitive market like Dubai and Abu Dhabi, technical flaws silently kill your rankings. Our in-house software engineers audit your domain with Screaming Frog, Lighthouse, and GSC to fix broken canonicals, eliminate enormous network payloads, and achieve a PageSpeed score.",
     businessImpactInUAE:
       "Boosts Googlebot crawl efficiency by up to 160% and drastically reduces mobile bounce rates across UAE 5G/4G networks.",
     executionChecklist: [
@@ -559,7 +559,7 @@ const GSC_DOCUMENTED_RESULTS_UAE: GscCaseStudy[] = [
     revenueGrowth: "+390% Surge in Qualified Investor WhatsApp Leads",
     topKeywordsRanked: ["off plan projects dubai", "buy luxury apartment dubai marina", "real estate investment abu dhabi"],
     summary:
-      "Engineered dynamic community and developer silos in English, Arabic, Russian, and French with 99/100 PageSpeed and RealEstateAgent JSON-LD schema.",
+ "Engineered dynamic community and developer silos in English, Arabic, Russian, and French with PageSpeed and RealEstateAgent JSON-LD schema.",
   },
   {
     id: "gsc-uae-2",
@@ -608,7 +608,7 @@ const SEO_VS_ADS_COMPARISON_UAE: SeoVsAdsRow[] = [
   },
   {
     criterion: "Technical Engineering & Speed Execution",
-    uniqueSeo: "In-house Next.js/WP/Shopify engineers fix Core Web Vitals (99/100), Canonicals & Schema directly",
+ uniqueSeo: "In-house Next.js/WP/Shopify engineers fix Core Web Vitals , Canonicals & Schema directly",
     paidAds: "Does not fix slow mobile load times—causing you to lose 40%+ of paid clicks to bounce",
     randomCheapSeo: "Zero technical engineering; relies on outdated plugins and toxic spam backlinks",
   },
@@ -680,7 +680,7 @@ const NINETY_DAY_ROADMAP_UAE: NinetyDayPhase[] = [
     title: "Deep Technical Audit & Core Web Vitals Fix",
     description:
       "We crawl your domain with Screaming Frog and GSC, resolve canonical/indexing errors, eliminate network payload bloat, and deploy JSON-LD Schema.",
-    tasks: ["Screaming Frog Audit", "Dynamic Canonical Fix", "99/100 PageSpeed", "Schema.org Deployment"],
+ tasks: ["Screaming Frog Audit", "Dynamic Canonical Fix", "PageSpeed", "Schema.org Deployment"],
     milestoneOutput: "100% technically healthy, ultra-fast website ready for instant Google.ae indexation",
   },
   {
@@ -1104,7 +1104,7 @@ export default function UaeSeoEnglishPage() {
                 <strong className="font-bold text-white">UNIQUE Digital Agency</strong>,
                 we fuse{" "}
                 <strong className="text-cyan-300">
-                  99/100 Core Web Vitals engineering, multilingual buyer content (up
+ Core Web Vitals engineering, multilingual buyer content (up
                   to 7 languages), and high-authority White-Hat Digital PR
                 </strong>{" "}
                 to improve the visibility of your{" "}

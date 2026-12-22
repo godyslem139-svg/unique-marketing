@@ -178,7 +178,7 @@ const HERO_TRUST_BADGES = [
   { label: "معمارية سيو متوافقة مع جوجل الإمارات (.ae)", value: "100% White-Hat" },
   { label: "تحسين محركات البحث التوليدية (ChatGPT & Gemini)", value: "GEO + AEO Ready" },
   { label: "استهداف ثنائي اللغة (عربي / إنجليزي)", value: "Hreflang Architecture" },
-  { label: "سرعة فائقة ومؤشرات Core Web Vitals", value: "99/100 Performance" },
+ { label: "سرعة فائقة ومؤشرات Core Web Vitals", value: "Performance" },
 ];
 
 const QUICK_SUMMARY_FACTS = [

@@ -1325,7 +1325,7 @@ export default function EgyptWebDesignEnglishPage() {
                     </span>
                   </div>
                   <span className="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
-                    Mobile-First 99/100
+ Mobile-First 
                   </span>
                 </div>
 
