@@ -301,7 +301,7 @@ interface SaudiSeoFaq {
 const HERO_KPIS: HeroKpiCard[] = [
   {
     id: "kpi-gsc-clicks",
-    value: "+380%",
+    value: "Google Search",
     title: "Average Organic Traffic Growth",
     subtitle: "Verified real-world click and impression growth inside Google Search Console for our KSA clients",
     accent: "emerald",
@@ -317,7 +317,7 @@ const HERO_KPIS: HeroKpiCard[] = [
     id: "kpi-ecommerce-stores",
     value: "Salla • Zid • Shopify",
     title: "Saudi E-Commerce SEO Specialists",
-    subtitle: "We transform online stores from 100% paid-ad dependency into 24/7 organic sales machines",
+    subtitle: "We help online stores build organic sales alongside their paid campaigns",
     accent: "amber",
   },
   {
@@ -474,7 +474,7 @@ const CORE_SEO_SERVICES_KSA: SeoServicePillar[] = [
   {
     id: "ksa-seo-linkbuilding",
     number: "07",
-    badge: "100% Safe White-Hat Domain Authority",
+    badge: "Safe White-Hat Domain Authority",
     title: "White-Hat Link Building & Saudi Digital PR",
     arabicSubtitle: "بناء الباك لينك الآمن والجيست بوست الموثوق",
     summary:
@@ -510,7 +510,7 @@ const ECOMMERCE_SEO_PLATFORMS_KSA: EcommerceSeoPlatform[] = [
       "Custom CSS/JS UI enhancements to improve mobile browsing speed, visual trust, and add-to-cart rates",
       "Building an integrated Salla blog strategy that links commercial buying guides directly to top-margin products",
     ],
-    expectedGrowth: "+250% to +400% surge in organic traffic and non-ad orders within 3 to 6 months",
+    expectedGrowth: "An organic traffic and non-ad order plan built over 3 to 6 months",
     whatsappMsg: "Hello Unique Agency, I have a Salla store in Saudi Arabia and want to scale my organic sales with SEO.",
   },
   {
@@ -547,54 +547,6 @@ const ECOMMERCE_SEO_PLATFORMS_KSA: EcommerceSeoPlatform[] = [
   },
 ];
 
-const GSC_DOCUMENTED_RESULTS: GscCaseStudy[] = [
-  {
-    id: "gsc-en-1",
-    sector: "Luxury Oud, Bakhoor & Niche Perfumes",
-    city: "Riyadh & Nationwide KSA",
-    platform: "Salla Store (سلة)",
-    projectTitle: "From Paid-Ad Dependency to 42,800+ Monthly Organic Clicks on Google.com.sa",
-    timeframe: "Within 4 Months",
-    clicksBefore: "1,450 clicks/mo",
-    clicksAfter: "42,800 clicks/mo",
-    impressionsAfter: "510,000+ Monthly Impressions",
-    revenueGrowth: "+340% Growth in Organic Non-Ad Revenue",
-    topKeywordsRanked: ["best oud store saudi arabia", "luxury royal bakhoor riyadh", "niche perfumes ksa"],
-    summary:
-      "Restructured 18 core categories and 240+ product pages on Salla, implemented rich SAR Product Schema, and published a 30-article topical cluster on Oud and Arabian perfumery.",
-  },
-  {
-    id: "gsc-en-2",
-    sector: "General Contracting, Steel Hangars & Shade Structures",
-    city: "Jeddah, Riyadh & Dammam",
-    platform: "Next.js 16 + Sanity CMS",
-    projectTitle: "Ranking Top #3 for 65+ High-Ticket B2B & Commercial Contracting Keywords",
-    timeframe: "Within 75 Days",
-    clicksBefore: "620 clicks/mo",
-    clicksAfter: "28,900 clicks/mo",
-    impressionsAfter: "340,000+ High-Intent Impressions",
-    revenueGrowth: "+410% Increase in Inbound WhatsApp & RFQ Leads",
-    topKeywordsRanked: ["sandwich panel installation ksa", "hangar contractor riyadh", "car parking shades jeddah"],
-    summary:
- "Engineered ultra-fast Next.js service pages (PageSpeed) with dedicated city silos, compressed project video galleries, and LocalBusiness JSON-LD schema.",
-  },
-  {
-    id: "gsc-en-3",
-    sector: "Multi-Specialty Dental, Dermatology & Aesthetic Clinic",
-    city: "Jeddah & Riyadh",
-    platform: "WordPress & Elementor Pro",
-    projectTitle: "Tripling Monthly Patient Appointments via Medical SEO & Google Maps Pack",
-    timeframe: "Within 3 Months",
-    clicksBefore: "2,100 clicks/mo",
-    clicksAfter: "34,500 clicks/mo",
-    impressionsAfter: "460,000+ Local & Medical Searches",
-    revenueGrowth: "+275% Growth in Direct Clinic Bookings",
-    topKeywordsRanked: ["best dental clinic in jeddah", "hollywood smile riyadh", "laser clinic saudi arabia"],
-    summary:
-      "Built dedicated treatment and doctor profile pages aligned with Google healthcare E-E-A-T guidelines and optimized Google Business Profiles for Top-3 Map Pack rankings.",
-  },
-];
-
 const SEO_VS_ADS_COMPARISON: SeoVsAdsRow[] = [
   {
     criterion: "Sustainability of Traffic & Sales",
@@ -616,7 +568,7 @@ const SEO_VS_ADS_COMPARISON: SeoVsAdsRow[] = [
   },
   {
     criterion: "Technical Execution & Link Quality",
-    uniqueSeo: "In-house developers fix code/speed + human comercial copy + 100% safe White-Hat PR links",
+    uniqueSeo: "In-house developers fix code and speed + human commercial copy + safe White-Hat PR links",
     paidAds: "Does nothing to improve your website speed, structure, or long-term digital equity",
     randomCheapSeo: "False promises of '300 spam backlinks & 80 spun articles/month' that destroy domains",
   },
@@ -628,56 +580,84 @@ const SAUDI_CITIES_ZONES: SaudiCitySeoZone[] = [
     cityName: "Riyadh",
     arabicTag: "شركة سيو في الرياض",
     commercialImportance:
-      "The economic powerhouse and capital of Saudi Arabia—home to Vision 2030 mega-projects, corporate headquarters, luxury retail, clinics, and booming real estate.",
+      "Riyadh is searched by district before city. A customer in Al Malqa types \"contractor near me\", someone in Olaya searches the firm by name, and an online store competes on delivery-inside-Riyadh terms. English searches here skew B2B, real estate and technology; local services are still searched in Arabic. One page cannot answer both.",
     highDemandSectors: ["Real Estate & Contracting", "Salla, Zid & Shopify Stores", "Medical & Aesthetic Clinics", "B2B Tech & Corporate Services"],
     localSeoStrategy: [
-      "Targeting high-intent Arabic and English commercial queries across Riyadh districts (Olaya, Al Malqa, North Riyadh)",
-      "Google Business Profile (GBP) optimization to dominate the Riyadh Local 3-Pack on Google Maps",
-      "High-authority Digital PR and topical silos engineered to beat fierce capital-city competition",
+      "One page per district and service area (Al Malqa, Olaya, Al Narjis, Hittin, Al Shifa, south Riyadh), written around what residents actually type, not one page copied with the district name changed",
+      "A complete Google Business Profile — category, service areas, hours, photos — because most Riyadh calls start on the map, not on the website",
+      "A separate page for each service (installation, maintenance, marketing, company setup) instead of one page covering everything, because Google matches each query to one page",
     ],
-    sampleKeywords: ["SEO Company Riyadh", "Best SEO Agency in Riyadh", "شركة سيو في الرياض"],
+    sampleKeywords: ["SEO Company Riyadh", "SEO Agency in Riyadh", "شركة سيو في الرياض"],
   },
   {
     id: "city-jeddah-en",
     cityName: "Jeddah",
     arabicTag: "شركة سيو في جدة",
     commercialImportance:
-      "The commercial and tourism gateway on the Red Sea—a vibrant hub for hospitality,医療/aesthetic clinics, e-commerce brands, logistics, and construction.",
+      "Jeddah is seasonal before it is commercial: summer and Umrah lift hotels, restaurants and car rental, then the market settles. It is also the Red Sea's import gateway, and its clinic density makes dental and aesthetic keywords among the most contested in the Kingdom.",
     highDemandSectors: ["Tourism, Hospitality & Car Rental", "Dental & Cosmetic Clinics", "Construction & Interior Design", "Fashion & Perfume E-Commerce"],
     localSeoStrategy: [
-      "Building localized service and category pages tailored to Jeddah search behavior and seasonal demand",
- "Mobile Core Web Vitals optimization for fast browsing across coastal and urban networks",
-      "Capturing both Arabic local searches and English expat/tourist search demand in Jeddah",
+      "Dated seasonal pages (Umrah season, summer, Ramadan) refreshed every year, instead of one generic page that says \"we serve Jeddah\"",
+      "Maps optimization in the districts where demand actually sits (Al Rawdah, Al Hamra, Al Shati, Obhur), because the customer types \"near me\"",
+      "Mobile speed first: the Jeddah customer searches on a phone, and a slow load loses them before they read the offer",
     ],
-    sampleKeywords: ["SEO Agency Jeddah", "SEO Services in Jeddah", "شركة سيو في جدة"],
+    sampleKeywords: ["SEO Company Jeddah", "SEO Services Jeddah", "شركة سيو في جدة"],
   },
   {
     id: "city-dammam-khobar-en",
-    cityName: "Dammam, Khobar & Eastern Province",
-    arabicTag: "شركة سيو في الدمام والخبر والشرقية",
+    cityName: "Dammam, Khobar & the Eastern Province",
+    arabicTag: "شركة سيو في الدمام والخبر",
     commercialImportance:
-      "The industrial, energy, logistics, and commercial heartland of the Eastern Province (Dammam, Al Khobar, Dhahran, Jubail, and Al Ahsa).",
-    highDemandSectors: ["Industrial & B2B Supply", "Engineering & Contracting", "Logistics & Freight", "Healthcare & Retail Stores"],
+      "The Eastern Province is a company market more than a consumer one: industrial suppliers, field services, logistics and contracting. Decisions are searched by specification and part number, and often read in English before Arabic.",
+    highDemandSectors: ["Industrial Supply & Field Services", "Logistics & Freight", "Contracting & Engineering", "Medical Services & Retail"],
     localSeoStrategy: [
-      "Targeting high-contract B2B industrial keywords alongside regional B2C retail queries",
-      "Creating authoritative technical specification pages that convert procurement managers",
-      "Regional schema and Google Maps optimization across Dammam, Khobar, and Jubail",
+      "Bilingual product and service pages, because the procurement officer searches in English and reads Arabic",
+      "One page per product or service with specifications and tables, not one page holding the whole catalogue",
+      "Real service pages for Dammam, Khobar, Dhahran, Jubail and Al Ahsa instead of one page duplicated across them",
     ],
-    sampleKeywords: ["SEO Company Dammam", "SEO Agency Al Khobar", "شركة سيو بالدمام والخبر"],
+    sampleKeywords: ["SEO Company Dammam", "SEO Khobar", "تحسين محركات البحث المنطقة الشرقية"],
   },
   {
-    id: "city-makkah-madinah-neom-en",
-    cityName: "Makkah, Madinah, Qassim, Abha & NEOM",
-    arabicTag: "مكة، المدينة، القصيم، أبها، ونيوم",
+    id: "city-makkah-en",
+    cityName: "Makkah",
+    arabicTag: "شركة سيو في مكة المكرمة",
     commercialImportance:
-      "Rapidly expanding religious tourism, hospitality, real estate, and regional e-commerce markets offering massive first-mover SEO advantage.",
-    highDemandSectors: ["Hotels, Umrah & Travel Portals", "Real Estate & Regional Contracting", "Nationwide E-Commerce Delivery"],
+      "Makkah is a visitor market before anything else: hotels, transport, Hajj and Umrah services, restaurants and retail. Demand concentrates in defined seasons, visitors search in their own language, and many of them search from outside the Kingdom before they arrive.",
+    highDemandSectors: ["Hotels, Transport & Hajj/Umrah Services", "Restaurants & Catering", "Retail & Gifts", "Seasonal Medical Services"],
     localSeoStrategy: [
-      "Multi-city dynamic landing page architecture with zero duplicate content penalties",
-      "Multilingual SEO (Arabic, English, and international languages) for hospitality and travel brands",
-      "Stronger organic visibility in regional search results",
+      "Visitor-language pages (Arabic, English, Urdu, Indonesian) written rather than machine-translated",
+      "Seasonal pages dated to Hajj and Umrah dates and updated before each season, not after",
+      "Complete Maps data: location, seasonal opening hours, and how to reach the property",
     ],
-    sampleKeywords: ["SEO Services Makkah", "SEO Agency Madinah", "SEO Company Saudi Arabia"],
+    sampleKeywords: ["SEO Company Makkah", "Hajj Umrah SEO", "شركة سيو في مكة"],
+  },
+  {
+    id: "city-madinah-en",
+    cityName: "Madinah",
+    arabicTag: "شركة سيو في المدينة المنورة",
+    commercialImportance:
+      "Madinah shares Makkah's visitor season but not its market: quieter demand, lighter competition on hotel keywords, and a real local market in property, home services and clinics. The opening here is specialization, not broad keywords.",
+    highDemandSectors: ["Hotels & Visitor Services", "Real Estate & Home Services", "Clinics & Medical Centres", "Retail, Dates & Gifts"],
+    localSeoStrategy: [
+      "A page per service rather than broad keywords, because the broad terms are more contested than the specific ones",
+      "Content that answers the visitor's practical questions: distance to the Haram, transport, visiting hours",
+      "Local visibility for Madinah's districts and commercial centres",
+    ],
+    sampleKeywords: ["SEO Company Madinah", "SEO Medina Saudi Arabia", "شركة سيو في المدينة المنورة"],
+  },
+  {
+    id: "city-qassim-en",
+    cityName: "Qassim: Buraidah & Unayzah",
+    arabicTag: "شركة سيو في القصيم",
+    commercialImportance:
+      "Qassim is a strong local market in trade, dates, food and services, with lighter Google competition than Riyadh or Jeddah. Buyers search by local name, and trust is built in Maps and reviews more than in advertising.",
+    highDemandSectors: ["Dates, Food & Agriculture", "Retail & Wholesale", "Home Services & Contracting", "Clinics & Medical Centres"],
+    localSeoStrategy: [
+      "City and district pages with genuine local content: markets, date season, service areas",
+      "A complete Maps profile with photos and reviews, because local search in Qassim starts on the map",
+      "Separate pages for Unayzah, Al Rass and Al Bukayriyah instead of duplicated city pages",
+    ],
+    sampleKeywords: ["SEO Company Buraidah", "SEO Qassim", "شركة سيو في بريدة"],
   },
 ];
 
@@ -688,8 +668,8 @@ const NINETY_DAY_ROADMAP: NinetyDayPhase[] = [
     title: "Deep Technical Audit & Code-Level Fixes",
     description:
       "We crawl your entire domain with Screaming Frog and GSC, fix indexing/canonical bugs, optimize Core Web Vitals speed, and deploy JSON-LD Schema.",
-    tasks: ["100% Technical Audit", "Canonical & Sitemap Fix", "Core Web Vitals Speed", "Schema.org Deployment"],
-    milestoneOutput: "100% technically healthy, fast-loading website ready for rapid Google indexation",
+    tasks: ["Technical Audit", "Canonical & Sitemap Fix", "Core Web Vitals Speed", "Schema.org Deployment"],
+    milestoneOutput: "A technically healthy, fast-loading website ready for Google indexation",
   },
   {
     phaseNum: "02",
@@ -1043,7 +1023,6 @@ export default function SaudiSeoEnglishPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-xs sm:text-sm font-medium text-neutral-400">
           <a href="#seo-services-ksa" className="hover:text-cyan-300 transition">SEO Services</a>
           <a href="#ecommerce-seo-ksa" className="hover:text-cyan-300 transition">Salla, Zid & Shopify SEO</a>
-          <a href="#gsc-results" className="hover:text-cyan-300 transition">GSC Case Studies</a>
           <a href="#ai-geo-seo" className="hover:text-cyan-300 transition">AI Search (GEO)</a>
           <a href="#saudi-cities" className="hover:text-cyan-300 transition">Saudi Cities</a>
           <a href="#pricing-sar" className="hover:text-cyan-300 transition">Pricing (USD)</a>
@@ -1144,7 +1123,7 @@ export default function SaudiSeoEnglishPage() {
                 <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-amber-400" />
                   <span className="text-sm font-medium text-slate-200">
-                    100% Safe White-Hat SEO + AI Search (GEO) Optimization
+                    Safe White-Hat SEO + AI Search (GEO) Optimization
                   </span>
                 </div>
               </div>
@@ -1161,130 +1140,6 @@ export default function SaudiSeoEnglishPage() {
                   <span>Claim Your Free Saudi SEO Audit</span>
                   <ArrowUpRight className="h-5 w-5" />
                 </a>
-                <a
-                  href="#gsc-results"
-                  className="inline-flex items-center justify-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-7 py-4 text-base font-bold text-slate-200 backdrop-blur-md transition-all hover:border-emerald-400/50 hover:bg-white/10 hover:text-white"
-                >
-                  <TrendingUp className="h-5 w-5 text-emerald-400" />
-                  <span>View Verified GSC Results</span>
-                </a>
-              </div>
-            </div>
-
-            {/* Right Column: Creative Live Google Search Console & SERP #1 Simulator */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl border border-emerald-500/35 bg-gradient-to-b from-[#07191e]/95 to-[#040811]/95 p-6 shadow-[0_0_65px_rgba(16,185,129,0.2)] backdrop-blur-2xl sm:p-7">
-                {/* Top Header of GSC Simulator */}
-                <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                  <div className="flex items-center gap-2">
-                    <span className="h-3 w-3 rounded-full bg-emerald-400" />
-                    <span className="h-3 w-3 rounded-full bg-amber-400" />
-                    <span className="h-3 w-3 rounded-full bg-cyan-400" />
-                  </div>
-                  <div className="flex items-center gap-2 rounded-lg bg-black/60 px-3 py-1 text-[11px] font-mono text-emerald-300 border border-emerald-500/25">
-                    <TrendingUp className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Google Search Console • KSA Property</span>
-                  </div>
-                </div>
-
-                {/* 4 GSC Metric Boxes */}
-                <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                  <div className="rounded-2xl border border-blue-500/30 bg-blue-600/15 p-3">
-                    <p className="text-[10px] text-blue-200">Total Clicks</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      42.8K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +340% Growth
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-600/15 p-3">
-                    <p className="text-[10px] text-cyan-200">Impressions</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      510K
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      +415% Growth
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-emerald-500/30 bg-emerald-600/15 p-3">
-                    <p className="text-[10px] text-emerald-200">Average CTR</p>
-                    <p className="mt-1 font-mono text-lg font-black text-white">
-                      8.4%
-                    </p>
-                    <span className="text-[10px] font-bold text-emerald-400">
-                      Top Benchmark
-                    </span>
-                  </div>
-                  <div className="rounded-2xl border border-amber-500/30 bg-amber-500/15 p-3">
-                    <p className="text-[10px] text-amber-200">Avg. Position (example)</p>
-                    <p className="mt-1 font-mono text-lg font-black text-amber-300">
-                      #1.4
-                    </p>
-                    <span className="text-[10px] font-bold text-amber-300">
-                      Google KSA
-                    </span>
-                  </div>
-                </div>
-
-                {/* Visual SVG Growth Curve Inside Card */}
-                <div className="mt-5 rounded-2xl border border-white/10 bg-black/60 p-4">
-                  <div className="flex items-center justify-between text-xs mb-2">
-                    <span className="font-bold text-slate-300">
-                      90-Day Organic Traffic Trajectory
-                    </span>
-                    <span className="font-mono text-[11px] text-emerald-400">
-                      Google.com.sa Organic
-                    </span>
-                  </div>
-                  <svg
-                    viewBox="0 0 400 100"
-                    className="h-24 w-full overflow-visible"
-                    aria-label="Organic Traffic Growth Chart"
-                  >
-                    <defs>
-                      <linearGradient id="gscGradEn" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#10b981" stopOpacity="0.45" />
-                        <stop offset="100%" stopColor="#10b981" stopOpacity="0.0" />
-                      </linearGradient>
-                    </defs>
-                    <path
-                      d="M 0 90 Q 80 85, 140 68 T 260 35 T 400 8 L 400 100 L 0 100 Z"
-                      fill="url(#gscGradEn)"
-                    />
-                    <path
-                      d="M 0 90 Q 80 85, 140 68 T 260 35 T 400 8"
-                      fill="none"
-                      stroke="#10b981"
-                      strokeWidth="3.5"
-                      strokeLinecap="round"
-                    />
-                    <circle cx="140" cy="68" r="4" fill="#38bdf8" />
-                    <circle cx="260" cy="35" r="4" fill="#38bdf8" />
-                    <circle cx="395" cy="9" r="5.5" fill="#fbbf24" />
-                  </svg>
-                </div>
-
-                {/* Simulated #1 Google Saudi Search Result Preview */}
-                <div className="mt-4 rounded-2xl border border-emerald-500/30 bg-[#07111e] p-4">
-                  <div className="flex items-center justify-between text-[11px] text-slate-400">
-                    <span className="font-bold text-emerald-400">
-                      Illustrative Google Saudi Arabia result (sample numbers)
-                    </span>
-                    <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
-                      Rich Schema Active
-                    </span>
-                  </div>
-                  <p className="mt-2 text-sm font-bold text-cyan-300">
-                    Your Brand on Google.com.sa | Riyadh, Jeddah & KSA
-                  </p>
-                  <div className="mt-1 flex items-center gap-2 text-xs text-amber-400">
-                    <span>★★★★★</span>
-                    <span className="text-[11px] text-slate-300">
-                      4.9 rating (sample numbers, not real reviews) • In Stock • SAR Pricing
-                    </span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -1463,7 +1318,7 @@ export default function SaudiSeoEnglishPage() {
             badge="Specialized Organic Growth for Saudi Online Stores"
             title="E-Commerce SEO in Saudi Arabia:"
             highlightedWord="Salla, Zid, Shopify & WooCommerce"
-            subtitle="If your online store relies 100% on paid ads, you are renting traffic every day. We build long-term organic assets that help your categories and products get found on Google Saudi Arabia and bring in non-ad orders."
+            subtitle="If your online store depends on paid ads, you are renting traffic every day. We build long-term organic assets that help your categories and products get found on Google Saudi Arabia and bring in non-ad orders."
           />
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
@@ -1520,95 +1375,6 @@ export default function SaudiSeoEnglishPage() {
         </div>
       </section>
 
-      {/* =====================================================================
-          SECTION 5: DOCUMENTED GOOGLE SEARCH CONSOLE (GSC) RESULTS IN KSA
-      ===================================================================== */}
-      <section
-        id="gsc-results"
-        className="relative z-10 border-b border-white/10 py-20 lg:py-28"
-      >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeader
-            badge="Verified Performance — No Empty Promises"
-            title="Real Google Search Console Results for"
-            highlightedWord="Our Clients Across Saudi Arabia"
-            subtitle="See how businesses and online stores in Riyadh, Jeddah, and Dammam scaled from modest monthly traffic to tens of thousands of high-intent organic buyers."
-          />
-
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {GSC_DOCUMENTED_RESULTS.map((item) => (
-              <div
-                key={item.id}
-                className="flex flex-col justify-between rounded-3xl border border-emerald-500/30 bg-gradient-to-b from-[#071922] to-[#030710] p-7 shadow-2xl"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="rounded-lg bg-emerald-500/15 px-3 py-1 font-bold text-emerald-300">
-                      {item.sector}
-                    </span>
-                    <span className="font-mono text-slate-400">{item.city}</span>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-black text-white">
-                    {item.projectTitle}
-                  </h3>
-                  <p className="mt-1 font-mono text-xs text-cyan-400">
-                    Platform: {item.platform} • Timeline: {item.timeframe}
-                  </p>
-
-                  {/* Before / After GSC Metrics Box */}
-                  <div className="mt-5 grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-black/60 p-4">
-                    <div>
-                      <p className="text-[11px] text-slate-400">Clicks Before</p>
-                      <p className="mt-1 text-sm font-bold text-slate-300 line-through">
-                        {item.clicksBefore}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-[11px] text-emerald-300">
-                        Clicks After SEO
-                      </p>
-                      <p className="mt-1 text-base font-black text-emerald-400">
-                        {item.clicksAfter}
-                      </p>
-                    </div>
-                    <div className="col-span-2 border-t border-white/10 pt-2.5 flex items-center justify-between text-xs">
-                      <span className="text-slate-400">Monthly Impressions:</span>
-                      <span className="font-bold text-cyan-300">
-                        {item.impressionsAfter}
-                      </span>
-                    </div>
-                  </div>
-
-                  <p className="mt-4 text-xs leading-relaxed text-slate-300">
-                    {item.summary}
-                  </p>
-
-                  <div className="mt-4">
-                    <p className="text-[11px] font-bold text-amber-300 mb-2">
-                      Sample Keywords Ranked #1:
-                    </p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {item.topKeywordsRanked.map((kw) => (
-                        <span
-                          key={kw}
-                          className="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-white border border-white/10"
-                        >
-                          #{kw}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-6 rounded-xl bg-emerald-500/15 p-3 text-center text-xs font-black text-emerald-300 border border-emerald-500/30">
-                  {item.revenueGrowth}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <CaseStudiesSection lang="en" />
 
@@ -1978,7 +1744,7 @@ export default function SaudiSeoEnglishPage() {
             <div className="mx-auto max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-amber-300">
                 <Sparkles className="h-4 w-4" />
-                <span>Claim Your 100% Free Technical & Keyword SEO Audit</span>
+                <span>Claim Your Free Technical & Keyword SEO Audit</span>
               </span>
 
               <h2 className="mt-6 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
