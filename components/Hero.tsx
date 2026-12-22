@@ -62,7 +62,7 @@ export default function HeroSection() {
           
           <div className="absolute inset-0 bg-black/70 backdrop-blur-[1px]"></div>
 
-          <div className={`relative z-10 w-full lg:w-[58%] flex flex-col ${locale === 'ar' ? 'items-start text-right' : 'items-start text-left'} mb-8 lg:mb-0`}>
+          <div className={`relative z-10 w-full lg:w-[70%] flex flex-col ${locale === 'ar' ? 'items-start text-right' : 'items-start text-left'} mb-8 lg:mb-0`}>
             
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/80 border border-blue-500/50 text-blue-400 text-xs md:text-sm font-semibold mb-6 shadow-[0_0_20px_rgba(30,58,138,0.4)] backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
@@ -107,67 +107,7 @@ export default function HeroSection() {
 
           </div>
 
-          <div className="relative z-10 w-full lg:w-[38%] flex flex-col gap-6">
-            
-            <div className="p-5 rounded-2xl bg-black/80 border border-blue-500/40 backdrop-blur-md shadow-[0_0_20px_rgba(30,58,138,0.2)]">
-              <div className="flex items-center mb-3">
-                <span className="text-xs text-gray-300">{t.Hero?.campaignPerformance}</span>
-              </div>
-              <div className={`text-3xl md:text-4xl font-black text-blue-400 mb-3 ${locale === 'ar' ? 'text-left' : 'text-right'}`}>+184%</div>
-              <div className={`text-xs text-gray-400 mb-4 ${locale === 'ar' ? 'text-right' : 'text-left'}`}>{t.Hero?.organicGrowth}</div>
-              
-              <div className={`flex items-center gap-1.5 ${locale === 'ar' ? 'flex-row-reverse' : ''}`}>
-                {[...Array(10)].map((_, i) => (
-                  <div key={i} className={`h-2 flex-1 rounded-full ${i < 7 ? 'bg-blue-500' : 'bg-gray-700'}`}></div>
-                ))}
-              </div>
-            </div>
 
-            <div className="p-5 rounded-2xl bg-black/80 border border-blue-500/40 backdrop-blur-md shadow-[0_0_20px_rgba(30,58,138,0.2)] flex flex-col gap-4">
-              <span className={`text-xs font-bold text-gray-300 border-b border-blue-500/20 pb-2 ${locale === 'ar' ? 'text-right' : 'text-left'}`}>{t.Hero?.coreServices}</span>
-              
-              <div className="flex flex-col gap-1.5">
-                <div className={`flex justify-between text-xs text-gray-200 ${locale === 'ar' ? '' : 'flex-row-reverse'}`}>
-                  <span className="text-blue-400 font-bold">92%</span>
-                  <span>{t.Hero?.ads}</span>
-                </div>
-                <div className={`w-full h-2 bg-gray-800 rounded-full overflow-hidden flex ${locale === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className="h-full bg-blue-500 rounded-full" style={{ width: '92%' }}></div>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-1.5">
-                <div className={`flex justify-between text-xs text-gray-200 ${locale === 'ar' ? '' : 'flex-row-reverse'}`}>
-                  <span className="text-blue-400 font-bold">88%</span>
-                  <span>{t.Hero?.webDesign}</span>
-                </div>
-                <div className={`w-full h-2 bg-gray-800 rounded-full overflow-hidden flex ${locale === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className="h-full bg-blue-500 rounded-full" style={{ width: '88%' }}></div>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-1.5">
-                <div className={`flex justify-between text-xs text-gray-200 ${locale === 'ar' ? '' : 'flex-row-reverse'}`}>
-                  <span className="text-blue-400 font-bold">95%</span>
-                  <span>{t.Hero?.socialMedia}</span>
-                </div>
-                <div className={`w-full h-2 bg-gray-800 rounded-full overflow-hidden flex ${locale === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className="h-full bg-blue-500 rounded-full" style={{ width: '95%' }}></div>
-                </div>
-              </div>
-            </div>
-
-            <div className={`p-4 rounded-2xl bg-black/80 border border-blue-500/40 backdrop-blur-md flex items-center justify-between shadow-[0_0_20px_rgba(30,58,138,0.2)] ${locale === 'ar' ? '' : 'flex-row-reverse'}`}>
-              <div className="w-10 h-10 rounded-xl bg-blue-600/20 border border-blue-500/50 flex items-center justify-center text-blue-400 text-xl">
-                🏆
-              </div>
-              <div className={locale === 'ar' ? 'text-right' : 'text-left'}>
-                <div className="text-2xl font-black text-white">+1,200</div>
-                <div className="text-xs text-gray-400">{t.Hero?.completedProjects}</div>
-              </div>
-            </div>
-
-          </div>
 
         </div>
 
