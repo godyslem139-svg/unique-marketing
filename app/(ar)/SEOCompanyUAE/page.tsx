@@ -1254,7 +1254,7 @@ export default function SEOCompanyUAEClient() {
                 <strong className="text-white font-bold">Unique Digital Agency</strong> ندمج{" "}
                 <span className="text-blue-400 font-semibold">الهندسة البرمجية الفائقة (Next.js & Core Web Vitals)</span>{" "}
                 مع استراتيجيات السيو ثنائي اللغة (العربية والإنجليزية)، السيو المحلي لخرائط جوجل في دبي وأبوظبي، وتهيئة محركات البحث التوليدية{" "}
-                <strong className="text-cyan-300 font-semibold">(GEO & AEO)</strong> لنسلمك صدارة مستدامة تضاعف عائد استثمارك بالدرهم الإماراتي.
+                <strong className="text-cyan-300 font-semibold">(GEO & AEO)</strong> لنسلمك ظهوراً مستداماً في نتائج البحث بالدرهم الإماراتي.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">

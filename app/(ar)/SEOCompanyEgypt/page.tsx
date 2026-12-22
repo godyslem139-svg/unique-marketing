@@ -1179,7 +1179,7 @@ export default function EgyptSeoPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Hero Right Copy */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-12">
               <div className="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/30 text-xs font-bold text-blue-300 mb-6">
                 <MapPin className="w-3.5 h-3.5 text-emerald-400" />
                 <span>القاهرة • الإسكندرية • جميع محافظات مصر</span>
@@ -1198,14 +1198,14 @@ export default function EgyptSeoPage() {
                 توقف عن الاعتماد الكامل على الإعلانات الممولة متصاعدة التكلفة. في{" "}
                 <strong className="text-white">UNIQUE Digital Agency</strong> نبني لك منظومة سيو
                 هندسية متكاملة للشركات، العيادات، العقارات، المصانع، ومتاجر WooCommerce وShopify
-                في مصر — بنتائج موثّقة مباشرة من{" "}
-                <strong className="text-cyan-300">Google Search Console</strong>.
+                في مصر، مع قياس التقدم من{" "}
+                <strong className="text-cyan-300">Google Search Console</strong> الخاص بك.
               </p>
 
               {/* Key Trust Bullets */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-9">
                 {[
-                  "نتائج نمو حقيقية موثّقة من Search Console",
+                  "قياس شهري للتقدم من Search Console",
                   "تصدر خرائط جوجل Local 3-Pack في القاهرة والإسكندرية",
                   "سيو متاجر WooCommerce وShopify وEasyOrder",
                   "تهيئة كاملة للظهور في ChatGPT وAI Overviews",
