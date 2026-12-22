@@ -861,7 +861,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع موقع رنين التجاري", en: "The home page of Raneen" },
     },
     websitePoints: [{ ar: "واجهة عربية للمتجر", en: "Arabic store interface" }, { ar: "أقسام منتجات منظمة", en: "Organised product categories" }],
-    video: "case-studies/raneen/raneen-case-study.mp4",
+    video: "",
     datePublished: "2026-12-21",
   },
   {
