@@ -1953,7 +1953,7 @@ export default function SEOCompanyUAEClient() {
 
           <div className="mt-10 rounded-3xl border border-white/10 bg-black p-6 sm:p-10 shadow-2xl">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
-              <div className="lg:col-span-7 space-y-6">
+              <div className="lg:col-span-12 space-y-6">
                 <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
                   <div>
                     <h3 className="text-2xl sm:text-3xl font-black text-white">
@@ -2015,7 +2015,7 @@ export default function SEOCompanyUAEClient() {
                 </div>
               </div>
 
-              <div className="lg:col-span-5 space-y-6">
+              <div className="lg:col-span-12 space-y-6">
 
                 <div className="rounded-2xl border border-white/10 bg-zinc-900/80 p-5 space-y-4">
                   <div>
