@@ -572,7 +572,7 @@ const UAE_EMIRATES_ZONES: UaeEmirateSeoZone[] = [
     emirateName: "Dubai",
     arabicTag: "شركة سيو في دبي",
     commercialImportance:
-      "Dubai is searched by district, not by city: a buyer in Business Bay types \"business setup near me\", an investor in Marina searches the building by name, and a clinic in Jumeirah competes on the treatment, not on \"Dubai\". English dominates commercial search here, Arabic dominates local services, and Russian and Chinese matter in specific pockets.",
+      "Dubai is searched by district, not by city: a buyer in Business Bay types \"business setup near me\", an investor in Marina searches the building by name, and a clinic in Jumeirah competes on the treatment, not on \"Dubai\".",
     highDemandSectors: ["Real Estate & Off-Plan", "Aesthetic & Dental Clinics", "E-Commerce & Shopify", "Yacht, Car Rental & Tourism"],
     localSeoStrategy: [
       "One page per district (Downtown, Business Bay, Marina, Jumeirah, DIFC, JLT, Al Quoz) built around what is searched there, not one page with the district name swapped",
@@ -586,7 +586,7 @@ const UAE_EMIRATES_ZONES: UaeEmirateSeoZone[] = [
     emirateName: "Abu Dhabi & Al Ain",
     arabicTag: "شركة سيو في أبوظبي والعين",
     commercialImportance:
-      "Abu Dhabi is a corporate and institutional market before a consumer one: ADGM firms, healthcare groups, contractors and government-linked projects. Decisions are read slowly and verified — licences, credentials, past contracts — and Arabic carries more weight here than in Dubai, especially in Al Ain.",
+      "Abu Dhabi is a corporate and institutional market before a consumer one: ADGM firms, healthcare groups, contractors and government-linked projects. Decisions are read slowly and verified — licences, credentials, past contracts — especially in Al Ain.",
     highDemandSectors: ["Legal & Financial Advisory", "Healthcare & Hospitals", "Contracting & Energy", "Education & Real Estate"],
     localSeoStrategy: [
       "A serious Arabic version alongside English, because decision-makers here read Arabic and judge the copy",

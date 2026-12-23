@@ -84,8 +84,6 @@ interface EmirateLocalStrategy {
   nameEn: string;
   commercialHubs: string[];
   topSectors: string[];
-  arabicSearchShare: number;
-  englishSearchShare: number;
   searchBehaviorInsight: string;
   keyStrategyPoints: string[];
   sampleKeywordsAr: string[];
@@ -361,8 +359,6 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
       "المنطقة الحرة بمطار دبي (DAFZA)",
     ],
     topSectors: ["العقارات الفاخرة", "تأسيس الشركات", "عيادات التجميل والأسنان", "التجارة الإلكترونية", "الضيافة وتأجير اليخوت والسيارات"],
-    arabicSearchShare: 45,
-    englishSearchShare: 55,
     searchBehaviorInsight:
       "يمتاز سوق دبي بتنوع ديموغرافي هائل وقوة شرائية عالية؛ يبحث العملاء باللغتين العربية والإنجليزية مع تركيز شديد على السرعة، التقييمات الموثقة، والظهور في AI Overviews وخرائط جوجل حسب الحي السكني أو التجاري.",
     keyStrategyPoints: [
@@ -387,10 +383,8 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
       "مدينة خليفة والعين",
     ],
     topSectors: ["الاستشارات القانونية والمالية", "الرعاية الصحية والمستشفيات", "المقاولات والطاقة", "التعليم والجامعات", "العقارات السكنية"],
-    arabicSearchShare: 58,
-    englishSearchShare: 42,
     searchBehaviorInsight:
-      "في أبوظبي والعين، ترتفع نسبة البحث باللغة العربية مقارنة بدبي، ويهتم أصحاب القرار والمؤسسات الحكومية والخاصة بمعايير الموثوقية الرسمية، التراخيص، وسابقة الأعمال الموثقة داخل العاصمة.",
+      "في أبوظبي والعين يهتم أصحاب القرار والمؤسسات الحكومية والخاصة بمعايير الموثوقية الرسمية، التراخيص، وسابقة الأعمال الموثقة داخل العاصمة.",
     keyStrategyPoints: [
       "التركيز على المحتوى العربي الفصيح والرصين إلى جانب النسخة الإنجليزية للمستثمرين والشركات الدولية",
       "استهداف الكلمات المرتبطة بالمناطق الجغرافية الجديدة (جزيرة الريم، ياس، السعديات، مدينة خليفة)",
@@ -412,10 +406,8 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
       "النهدة والتعاون",
     ],
     topSectors: ["الصناعة والتوريد B2B", "التعليم والمراكز التدريبية", "الخدمات المنزلية والصيانة", "المتاجر الإلكترونية", "العيادات العائلية"],
-    arabicSearchShare: 68,
-    englishSearchShare: 32,
     searchBehaviorInsight:
-      "الشارقة مركز عائلي وصناعي وتعليمي ضخم؛ يهيمن البحث باللغة العربية على قطاع الخدمات العائلية، التعليم، والخدمات المنزلية، بينما يبرز البحث التقني والتجاري في المناطق الحرة والصناعية.",
+      "الشارقة مركز عائلي وصناعي وتعليمي ضخم؛ يتركز الطلب على الخدمات العائلية والتعليم والخدمات المنزلية، بينما يبرز الطلب التقني والتجاري في المناطق الحرة والصناعية.",
     keyStrategyPoints: [
       "استهداف الكلمات الخدمية المحلية عالية النية في مناطق المجاز، مويلح، والنهدة لالتقاط العملاء السريعين",
       "بناء صفحات B2B قوية للشركات الصناعية والمصانع في الصجعة والمنطقة الحرة بمطار الشارقة",
@@ -436,8 +428,6 @@ const EMIRATES_LOCAL_STRATEGIES: EmirateLocalStrategy[] = [
       "منطقة أم القيوين للتجارة الحرة",
     ],
     topSectors: ["السياحة والمنتجعات (جزيرة المرجان)", "تأسيس الشركات بتكلفة اقتصادية", "الخدمات اللوجستية والشحن البحري", "المقاولات والإنشاءات"],
-    arabicSearchShare: 62,
-    englishSearchShare: 38,
     searchBehaviorInsight:
       "تشهد الإمارات الشمالية (خاصة رأس الخيمة وعجمان) طفرة استثمارية وسياحية وعقارية كبرى مع انخفاض حدة المنافسة في السيو مقارنة بدبي، ما يمنح الشركات فرصة جيدة لتحسين الظهور بمنافسة أقل.",
     keyStrategyPoints: [
@@ -891,7 +881,7 @@ const FAQ_ITEMS: FaqItem[] = [
     category: "local",
     question: "هل نحتاج إلى استهداف اللغة العربية أم الإنجليزية في السوق الإماراتي؟",
     answer:
-      "السوق الإماراتي فريد من نوعه؛ الاكتفاء بلغة واحدة يفقدك شريحة كبيرة من السوق. المواطنون والمقيمون العرب يبحثون بكثافة باللغة العربية في قطاعات العيادات، القانون، العقارات، والتجارة الإلكترونية، بينما يبحث المقيمون الأجانب والشركات الدولية بالإنجليزية. لذلك نطبق في Unique بنية Hreflang معمارية تساعد جوجل على عرض النسخة الصحيحة لكل لغة وتقلل التضارب والتكرار.",
+      "السوق الإماراتي فريد من نوعه؛ الاكتفاء بلغة واحدة يفقدك شريحة كبيرة من السوق. لذلك نطبق في Unique بنية Hreflang معمارية تساعد جوجل على عرض النسخة الصحيحة لكل لغة وتقلل التضارب والتكرار.",
     keyTakeaway: "الاستهداف ثنائي اللغة (AR + EN) يضاعف حصتك السوقية في الإمارات.",
   },
   {
@@ -2026,32 +2016,6 @@ export default function SEOCompanyUAEClient() {
               </div>
 
               <div className="lg:col-span-5 space-y-6">
-                <div className="rounded-2xl border border-white/10 bg-zinc-900/80 p-5">
-                  <div className="text-xs font-black text-white mb-3">
-                    توزيع لغة البحث التجاري في {activeEmirateData.nameAr}
-                  </div>
-                  <div className="flex items-center justify-between text-xs font-bold mb-2">
-                    <span className="text-blue-400">
-                      البحث بالعربية: {activeEmirateData.arabicSearchShare}%
-                    </span>
-                    <span className="text-cyan-400">
-                      البحث بالإنجليزية: {activeEmirateData.englishSearchShare}%
-                    </span>
-                  </div>
-                  <div className="h-3 w-full overflow-hidden rounded-full bg-zinc-800 flex">
-                    <div
-                      style={{ width: `${activeEmirateData.arabicSearchShare}%` }}
-                      className="bg-blue-600 h-full transition-all duration-500"
-                    />
-                    <div
-                      style={{ width: `${activeEmirateData.englishSearchShare}%` }}
-                      className="bg-cyan-500 h-full transition-all duration-500"
-                    />
-                  </div>
-                  <p className="mt-3 text-[11px] text-zinc-400">
-                    * لذلك نطبق في Unique بنية صفحات مزدوجة تلتقط الشريحتين معاً دون تفويت أي عميل.
-                  </p>
-                </div>
 
                 <div className="rounded-2xl border border-white/10 bg-zinc-900/80 p-5 space-y-4">
                   <div>
