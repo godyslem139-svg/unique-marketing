@@ -287,7 +287,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         reviewShot(6, 509, 494),
       ],
     },
-    video: "case study.mp4",
+    video: "case-studies/amnkhaligi/amnkhaligi-case-study.mp4",
     datePublished: "2026-12-15",
   },
   {
