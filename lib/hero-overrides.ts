@@ -15,6 +15,8 @@ const HERO_TITLE_EN: Record<string, string> = {
 };
 
 const HERO_TITLE_AR: Record<string, string> = {
+  "/SEOCompanyKuwait":
+    "شركة سيو في الكويت | تحسين الظهور في بحث جوجل",
   "/WebsiteDesignCompanyKuwait":
     "شركة تصميم مواقع إلكترونية في الكويت | موقع احترافي لعملك",
 };
