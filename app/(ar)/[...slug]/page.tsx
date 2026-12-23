@@ -8,6 +8,7 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { pageAlternates, canonicalizeHosts, SITE_URL } from '@/lib/seo'
 import { metadataOverride } from '@/lib/metadata-overrides'
+import { applyHeroTitleOverride } from '@/lib/hero-overrides'
 import { pageStaticParams } from '@/lib/static-params'
 
 // ISR: prerendered at build, served from the edge cache, refreshed at most every 10 minutes.
@@ -64,7 +65,7 @@ export default async function Page({ params }: Props) {
 
   return (
     <>
-      <DynamicPageClient page={forLanguage(page, 'ar')} />
+      <DynamicPageClient page={applyHeroTitleOverride(forLanguage(page, 'ar'), `/${fullSlug}`)} />
       {SAUDI_SANITY_PAGES.has(fullSlug) && <CaseStudiesSection lang="ar" />}
     </>
   );

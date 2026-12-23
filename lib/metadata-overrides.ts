@@ -28,6 +28,16 @@ const OVERRIDES: Record<string, MetaOverride> = {
   "/en/WebsiteDesignCompanyRiyadh": webCity("Riyadh"),
   "/en/WebsiteDesignCompanySaudiArabia": webCity("Saudi Arabia"),
   "/en/WebsiteDesignCompanySharjah": webCity("Sharjah"),
+  "/SEOCompanyKuwait": {
+    title: "شركة سيو في الكويت | تحسين محركات البحث ونمو المبيعات",
+    description:
+      "شركة سيو في الكويت لتحسين الظهور في بحث جوجل ونتائج الذكاء الاصطناعي. عمل تقني على الموقع، وسيو محلي، ومحتوى يجاوب على أسئلة عملائك، مع تقارير شهرية تقيس ما تحقق.",
+  },
+  "/WebsiteDesignCompanyKuwait": {
+    title: "شركة تصميم مواقع إلكترونية في الكويت | تصميم احترافي",
+    description:
+      "شركة تصميم مواقع إلكترونية في الكويت. نصمم ونبني موقعاً سريعاً وسهل الإدارة، مع تحسين الظهور في بحث جوجل.",
+  },
   "/WebsiteDesignCompanySaudiArabia": {
     title: "شركة تصميم مواقع في السعودية | ووردبريس و Next.js | Unique",
     description:

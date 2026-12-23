@@ -1,18 +1,29 @@
 /**
- * English hero titles for Sanity pages whose English title is still empty.
+ * Hero titles for Sanity pages whose stored title has to be replaced in code.
  *
- * The renderer falls back to the Arabic title when the English one is missing, which
- * put an Arabic H1 on an English page. These entries only fill that gap; an English
- * title entered in Sanity wins, because the override is applied after the fetch and
- * only to the hero that owns the page's H1. Delete an entry once the CMS has the text.
+ * Two reasons an entry exists: the English title is still empty (the renderer then falls
+ * back to the Arabic one, which put an Arabic H1 on an English page), or the stored title
+ * carries wording the owner has disowned and the CMS cannot be edited yet. The override is
+ * applied after the fetch and only to the hero that owns the page's H1, so an entry wins.
+ * Delete an entry once the CMS has the corrected text.
  */
 const HERO_TITLE_EN: Record<string, string> = {
   "/en/WebsiteDesignCompanyKuwait":
     "Web Design Company in Kuwait | Get Your Professional Website Today",
+  "/en/SEOCompanyKuwait":
+    "SEO Company in Kuwait for Google and AI Search Visibility",
 };
 
+const HERO_TITLE_AR: Record<string, string> = {
+  "/WebsiteDesignCompanyKuwait":
+    "شركة تصميم مواقع إلكترونية في الكويت | موقع احترافي لعملك",
+};
+
+type HeroLang = "en" | "ar";
+
 export function applyHeroTitleOverride<T>(page: T, path: string): T {
-  const title = HERO_TITLE_EN[path];
+  const lang: HeroLang = HERO_TITLE_AR[path] ? "ar" : "en";
+  const title = HERO_TITLE_AR[path] ?? HERO_TITLE_EN[path];
   if (!title) return page;
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -30,7 +41,7 @@ export function applyHeroTitleOverride<T>(page: T, path: string): T {
 
   const patched = sections.map((section, i) =>
     i === index
-      ? { ...section, title: { ...(section.title ?? {}), en: title } }
+      ? { ...section, title: { ...(section.title ?? {}), [lang]: title } }
       : section,
   );
 
