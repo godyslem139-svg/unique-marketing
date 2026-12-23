@@ -309,7 +309,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       alt: { ar: "الصفحة الرئيسية لموقع وكالة الإعلانات والتسويق", en: "The home page of ADS Marketing Agency" },
     },
     websitePoints: [{ ar: "زر واتساب مباشر للتواصل", en: "Direct WhatsApp button" }, { ar: "صفحات خدمات منفصلة لكل نشاط", en: "Separate service pages" }, { ar: "تصميم متجاوب يعمل على الموبايل", en: "Responsive layout that works on mobile" }],
-    video: "",
+    video: "case-studies/ads-agency/ads-agency-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -347,7 +347,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/ahmt-egypt-travel/ahmt-egypt-travel-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -527,7 +527,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/haflorry/haflorry-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -725,7 +725,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/rahal-ar/rahal-ar-case-study.mp4",
     datePublished: "2026-12-21",
   },
   {
@@ -899,7 +899,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         caption: { ar: "موبايل", en: "Mobile" },
       },
     ],
-    video: "",
+    video: "case-studies/travel-friend/travel-friend-case-study.mp4",
     datePublished: "2026-12-21",
   },
 ];
