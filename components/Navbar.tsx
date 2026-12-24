@@ -172,7 +172,7 @@ export default function Navbar() {
       )}
 
       {isMenuOpen && (
-        <div className="bg-[#000000]/98 border-b border-blue-600/50 py-8 px-6 shadow-2xl transition-all animate-fadeIn">
+        <div className="bg-[#000000]/98 border-b border-blue-600/50 py-8 px-6 shadow-2xl transition-all animate-fadeIn max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
             
             <div>
