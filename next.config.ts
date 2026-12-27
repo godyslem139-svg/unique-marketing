@@ -54,10 +54,9 @@ const nextConfig: NextConfig = {
         { source: `/${from}`, destination: `/${to}`, permanent: true },
         { source: `/en/${from}`, destination: `/en/${to}`, permanent: true },
       ]),
-      // The UAE web-design page exists only in Arabic. The English URL was linked sitewide and
-      // returned 404, so it went to the Arabic page - which left an English visitor on Arabic.
-      // Point it at the English UAE page instead until an English web-design page exists.
-      { source: "/en/WebsiteDesignCompanyUAE", destination: "/en/SEOCompanyUAE", permanent: true },
+      // The English UAE web-design page still does not exist, but the English Dubai web-design
+      // page does, so the old UAE web-design URL goes there instead of to the SEO page.
+      { source: "/en/WebsiteDesignCompanyUAE", destination: "/en/WebsiteDesignCompanyDubai", permanent: true },
       // Old blog slugs that articles linked to (404 in the second audit)
       ...["", "/en"].flatMap((p) => [
         { source: `${p}/blog/how-seo-company-works`, destination: `${p}/blog/how-an-seo-agency-works-stages-from-audit-to-ranking`, permanent: true },
