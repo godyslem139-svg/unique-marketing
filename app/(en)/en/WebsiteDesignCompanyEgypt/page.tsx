@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageAlternates } from "@/lib/seo";
+import { buildCityJsonLd } from '@/lib/city-schema';
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -1197,6 +1198,11 @@ export default function EgyptWebDesignEnglishPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdSchemas) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('WebsiteDesignCompanyEgypt', 'en')[0]) }}
       />
 
             {/* Section anchors only. The site header above already carries the logo, the

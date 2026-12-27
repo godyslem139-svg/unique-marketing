@@ -4,6 +4,7 @@
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import { buildCityJsonLd } from '@/lib/city-schema';
 
 // ============================================================================
 // ملف الكلاينت التفاعلي الشامل: SEOCompanyUAEClient.tsx
@@ -1178,6 +1179,11 @@ export default function SEOCompanyUAEClient() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(UAE_SEO_SCHEMA_GRAPH) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('SEOCompanyUAE', 'ar')[1]) }}
       />
 
       {/* إضاءات خلفية محيطية فاخرة متوافقة مع الهوية السوداء والزرقاء */}
