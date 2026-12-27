@@ -136,7 +136,7 @@ function getWhatsAppUrl(message: string): string {
 
 export const metadata: Metadata = {
   title:
-    "SEO Company in Egypt | Google & AI Search Visibility — UNIQUE",
+    "SEO Company Egypt | Google & AI Search Visibility | Unique",
   description:
     "SEO company in Egypt: Search Console-reported growth, Google Maps rankings, e-commerce SEO for WooCommerce and Shopify, and AI search, from $250/month.",
   keywords: [

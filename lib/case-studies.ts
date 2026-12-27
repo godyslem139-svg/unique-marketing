@@ -439,7 +439,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     sector: { ar: "خدمات وشحن", en: "Moving & logistics" },
     location: { ar: "الكويت", en: "Kuwait" },
     websiteUrl: "https://fastmovekw.com/",
-    metaTitle: { ar: "موقع شركة نقل وتخزين في الكويت | فاست موف | Unique", en: "A moving, packing and storage company site in Kuwait | Unique" },
+    metaTitle: { ar: "موقع شركة نقل وتخزين في الكويت | فاست موف | Unique", en: "Moving, packing and storage company site in Kuwait | Unique" },
     metaDescription: { ar: "دراسة حالة: موقع شركة نقل وتغليف وتخزين في الكويت بخدماتها وأرقام التواصل.", en: "A Kuwaiti moving, packing and storage company site: the service types, phone and WhatsApp links, and a contact form." },
     title: { ar: "موقع شركة نقل وتغليف وتخزين في الكويت", en: "A moving, packing and storage company site in Kuwait" },
     summary: { ar: "موقع لشركة نقل وتغليف وتخزين في الكويت، يعرض أنواع الخدمات مع أرقام هاتف وواتساب ونموذج تواصل.", en: "A Kuwaiti moving, packing and storage company site: the service types, phone and WhatsApp links, and a contact form." },

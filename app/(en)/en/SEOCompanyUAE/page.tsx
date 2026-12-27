@@ -141,7 +141,7 @@ function getWhatsAppUrl(customMessage: string): string {
 // ============================================================================
 export const metadata: Metadata = {
   title:
-    "SEO Company UAE | SEO Agency for Google.ae Visibility | Unique",
+    "SEO Company UAE | Google.ae Visibility & AI Search | Unique",
   description:
     "SEO company in the UAE: technical and multilingual SEO, AI search optimisation and Search Console-reported results for WordPress, Shopify and Salla stores.",
   keywords: [
