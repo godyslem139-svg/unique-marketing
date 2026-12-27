@@ -84,6 +84,22 @@ const nextConfig: NextConfig = {
         destination: '/SEOCompanyUAE',
         permanent: true,
       },
+      // The city pages are CamelCase routes, so a lowercase link to one 404s. Redirect the
+      // lowercase form to the canonical URL; the canonical URLs themselves are untouched.
+      ...[
+        "SEOCompanyAlexandria", "SEOCompanyCairo", "SEOCompanyDubai", "SEOCompanyEgypt",
+        "SEOCompanyKuwait", "SEOCompanySaudiArabia", "SEOCompanySharjah", "SEOCompanyUAE",
+        "SEOcompanyinRiyadh", "WebsiteDesignCompanyAlexandria", "WebsiteDesignCompanyCairo",
+        "WebsiteDesignCompanyDubai", "WebsiteDesignCompanyEgypt", "WebsiteDesignCompanyJeddah",
+        "WebsiteDesignCompanyKuwait", "WebsiteDesignCompanyRiyadh", "WebsiteDesignCompanySaudiArabia",
+        "WebsiteDesignCompanySharjah", "WebsiteDesignCompanyUAE",
+      ].flatMap((slug) => [
+        { source: `/${slug.toLowerCase()}`, destination: `/${slug}`, permanent: true },
+        { source: `/en/${slug.toLowerCase()}`, destination: `/en/${slug}`, permanent: true },
+      ]),
+      // Old about URL still linked from the web.
+      { source: "/aboutus", destination: "/about", permanent: true },
+      { source: "/en/aboutus", destination: "/en/about", permanent: true },
       // Old WordPress URLs still crawled by Google (Search Console 404 export).
       // Explicit list, so it can never catch a live page.
       ...legacyRedirects(),

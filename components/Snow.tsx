@@ -1,10 +1,27 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export default function Snow() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  // Off on phones and for anyone who asked for reduced motion: a full-screen canvas
+  // repainting every frame is pure battery and scroll cost on a small device.
+  const [enabled, setEnabled] = useState(false);
 
   useEffect(() => {
+    const wide = window.matchMedia("(min-width: 768px)");
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => setEnabled(wide.matches && !calm.matches);
+    sync();
+    wide.addEventListener("change", sync);
+    calm.addEventListener("change", sync);
+    return () => {
+      wide.removeEventListener("change", sync);
+      calm.removeEventListener("change", sync);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!enabled) return;
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
@@ -41,6 +58,13 @@ export default function Snow() {
 
     render();
 
+    // Stop the loop while the tab is in the background.
+    const handleVisibility = () => {
+      cancelAnimationFrame(animationFrameId);
+      if (!document.hidden) render();
+    };
+    document.addEventListener("visibilitychange", handleVisibility);
+
     const handleResize = () => {
       if (!canvas) return;
       width = canvas.width = window.innerWidth;
@@ -50,9 +74,12 @@ export default function Snow() {
     window.addEventListener("resize", handleResize);
     return () => {
       window.removeEventListener("resize", handleResize);
+      document.removeEventListener("visibilitychange", handleVisibility);
       cancelAnimationFrame(animationFrameId);
     };
-  }, []);
+  }, [enabled]);
+
+  if (!enabled) return null;
 
   return (
     <canvas
