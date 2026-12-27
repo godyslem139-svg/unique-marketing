@@ -35,10 +35,7 @@ const BROKEN_BLOG_LINKS: [string, string][] = [
  * The public URL is the short slug; the long one 308-redirects to it.
  * Once the slug is corrected in Sanity, these entries can be removed.
  */
-export const BLOG_SLUG_ALIASES: Record<string, string> = {
-  "seo-services-contract":
-    "seo-services-contractKey clauses to include in an SEO services contract: scope of work, duration, reporting, content ownership, link-building policy, and termination terms to protect your rights.",
-};
+export const BLOG_SLUG_ALIASES: Record<string, string> = {};
 
 /** Public slug for a stored Sanity blog slug (without the "blog/" prefix). */
 export function publicBlogSlug(storedSlug: string): string {
