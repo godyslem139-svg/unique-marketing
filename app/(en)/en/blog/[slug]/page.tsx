@@ -8,6 +8,7 @@ import { fitTitle, pageAlternates } from '@/lib/seo'
 import { fetchBlogPost, aliasRedirectSlug, blogPostingJsonLd, stripEmbeddedArticleSchema } from '@/lib/blog'
 import { metadataOverride } from '@/lib/metadata-overrides'
 import { blogStaticParams } from '@/lib/static-params'
+import RelatedLinks from '@/components/RelatedLinks'
 
 // ISR: prerendered at build, served from the edge cache, refreshed at most every 10 minutes.
 export const revalidate = 600
@@ -88,6 +89,7 @@ export default async function EnBlogPostPage({ params }: Props) {
         <main className="w-full">
           <PostDates published={page?._createdAt} updated={page?._updatedAt} lang="en" />
           <DynamicPageClient page={forLanguage(page, 'en')} hideHeroImage />
+          <RelatedLinks lang="en" />
         </main>
       </div>
 
