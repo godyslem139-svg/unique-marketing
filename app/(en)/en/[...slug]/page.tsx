@@ -10,6 +10,7 @@ import type { Metadata } from 'next'
 import { fitTitle, pageAlternates, canonicalizeHosts, SITE_URL } from '@/lib/seo'
 import { metadataOverride } from '@/lib/metadata-overrides'
 import { pageStaticParams } from '@/lib/static-params'
+import { buildCityJsonLd } from '@/lib/city-schema';
 
 // ISR: prerendered at build, served from the edge cache, refreshed at most every 10 minutes.
 export const revalidate = 600
@@ -66,6 +67,15 @@ export default async function Page({ params }: Props) {
 
   return (
     <>
+      {(() => {
+        const ld = buildCityJsonLd(fullSlug, 'en', page?.pageTitle?.en);
+        return ld ? (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
+          />
+        ) : null;
+      })()}
       <DynamicPageClient page={applyHeroTitleOverride(forLanguage(page, 'en'), `/en/${fullSlug}`)} />
       {SAUDI_SANITY_PAGES.has(fullSlug) && <CaseStudiesSection lang="en" />}
     </>
