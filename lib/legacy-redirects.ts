@@ -277,29 +277,30 @@ export const CRAWLED_NOT_INDEXED_TARGETS: Record<string, string> = {
   "/blog/تحليل-تفاعل-الجمهور-المستهدف": "/blog/ga4-for-seo",
   "/blog/توثيق-المتجر-الالكتروني": "/blog/https-site-security-seo",
   "/blog/حماية-وتأمين-مواقع-الويب": "/blog/https-site-security-seo",
-  "/blog/شهادة-ssl/": "/blog/https-site-security-seo",
+  "/blog/شهادة-ssl": "/blog/https-site-security-seo",
   "/blog/أهمية-أنواع-الكلمات-المفتاحية": "/blog/keyword-research-claude-semrush-guide",
   "/blog/طريقة-استخدام-كلمات-lsi-ووضعها-في-الموقع": "/blog/keyword-research-claude-semrush-guide",
   "/blog/فحص-noindex-واصلاحها": "/blog/search-console-indexing-issues",
-  "/blog/كتابة-وصف-المنتجات-للمتاجر/": "/blog/seo-content-writing",
+  "/blog/كتابة-وصف-المنتجات-للمتاجر": "/blog/seo-content-writing",
   "/blog/تحليل-أداء-المواقع": "/blog/seo-kpis",
-  "/blog/أسعار-خدمات-السيو/": "/blog/seo-pricing",
-  "/blog/تحسين-سرعة-موقع-الويب/": "/blog/site-speed-core-web-vitals",
+  "/blog/أسعار-خدمات-السيو": "/blog/seo-pricing",
+  "/blog/تحسين-سرعة-موقع-الويب": "/blog/site-speed-core-web-vitals",
   "/blog/تقنيات-لتحسين-بنية-الموقع": "/blog/site-structure-urls",
   "/blog/إنشاء-موقع-ووردبريس-2": "/blog/wordpress-technical-seo",
   "/blog/ووردبريس-بالعربية": "/blog/wordpress-technical-seo",
   "/blog/تكلفة-تصميم-متجر-إلكتروني": "/pricing",
-  "/blog/برمجة-التطبيقات/": "/services/android",
+  "/blog/برمجة-التطبيقات": "/services/android",
   "/blog/إنشاء-متجر-إلكتروني": "/services/e-commerce",
-  "/blog/انشاء-متجر-الكتروني/": "/services/e-commerce",
+  "/blog/انشاء-متجر-الكتروني": "/services/e-commerce",
   "/blog/منصة-لتصميم-متجر-الكتروني": "/services/e-commerce",
   "/blog/تحسين-محركات-البحث-14": "/services/seo",
-  "/blog/تحسين-محركات-البحث-15/": "/services/seo",
+  "/blog/تحسين-محركات-البحث-15": "/services/seo",
   "/blog/انشاء-موقع-الكتروني": "/services/wordpress-nextjs",
-  "/blog/تصميم-موقع-تعريفي-للشركة/": "/services/wordpress-nextjs",
-  "/blog/تصميم-موقع-رحلات-سفاري/": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-تعريفي-للشركة": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-رحلات-سفاري": "/services/wordpress-nextjs",
   "/blog/تصميم-موقع-شركة-استثمارات": "/services/wordpress-nextjs",
   "/blog/موقع-الكتروني-يناسب-مؤسستك": "/services/wordpress-nextjs",
+
 };
 
 /** Percent-encode a path the way it arrives on the request line. */
@@ -307,24 +308,27 @@ const encodePath = (path: string) => encodeURI(path);
 
 export function legacyRedirects(): LegacyRedirect[] {
   const map = new Map<string, string>();
+  // Next strips a trailing slash with its own 308 before it evaluates redirects, so a
+  // rule keyed on the slashed form would never match. Key every rule on the bare path.
+  const key = (path: string) => (path.length > 1 ? path.replace(/\/+$/, '') : path);
 
   for (const slug of LEGACY_BLOG_SLUGS) {
     const path = `/blog/${slug}`;
-    map.set(path, EXACT_TARGETS[path] ?? '/blog');
+    map.set(key(path), EXACT_TARGETS[path] ?? '/blog');
   }
 
   for (const [path, destination] of Object.entries(LEGACY_ROOT_TARGETS)) {
-    map.set(path, destination);
+    map.set(key(path), destination);
   }
 
   // Approved per-URL targets override the fallbacks above. One rule per path covers
   // the trailing-slash pair, since Next normalises the slash with its own 308.
   for (const [path, destination] of Object.entries(APPROVED_TARGETS)) {
-    map.set(path, destination);
+    map.set(key(path), destination);
   }
 
   for (const [path, destination] of Object.entries(CRAWLED_NOT_INDEXED_TARGETS)) {
-    map.set(path, destination);
+    map.set(key(path), destination);
   }
 
   return [...map.entries()].map(([path, destination]) => ({
