@@ -68,6 +68,16 @@ export default function Footer() {
               <span>{data.phone}</span>
             </a>
 
+            <a 
+              href="https://wa.me/201202987700" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-[#050505] border border-white/10 hover:border-blue-500 text-gray-300 hover:text-white text-xs sm:text-sm transition-all shadow-lg font-mono dir-ltr"
+            >
+              <svg className="w-4 h-4 text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>{data.phoneSecondary}</span>
+            </a>
+
             <div className="flex items-center gap-2.5">
               <a href="https://www.facebook.com/uniquews?locale=ar_AR" target="_blank" rel="noopener noreferrer" title="Facebook" 
                  className="w-11 h-11 rounded-2xl bg-[#050505] border border-white/10 hover:border-blue-500 hover:bg-blue-600/10 text-gray-300 hover:text-blue-400 flex items-center justify-center transition-all shadow-lg">

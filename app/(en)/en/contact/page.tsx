@@ -74,6 +74,9 @@ export default function EnContactPage() {
                   <a href="https://wa.me/201270506511" target="_blank" rel="noopener noreferrer" className="text-white font-extrabold text-base hover:text-blue-400 transition">
                     +20 127 050 6511
                   </a>
+                  <a href="https://wa.me/201202987700" target="_blank" rel="noopener noreferrer" className="block text-white font-extrabold text-base hover:text-blue-400 transition mt-1">
+                    +20 120 298 7700
+                  </a>
                 </div>
               </div>
 
