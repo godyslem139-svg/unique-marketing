@@ -394,7 +394,7 @@ export default function AboutPageEn() {
                 </div>
                 <h3 className="text-2xl font-extrabold text-white mb-4">Our Story & 15-Year Legacy</h3>
                 <p className="text-zinc-300 text-sm sm:text-base leading-relaxed">
-                  UNIQUE began its journey over 15 years ago with a single mission: delivering world-class web and digital marketing solutions. Having evolved alongside the internet and search engines, we continuously refine our methodologies to keep our clients at the very top.
+                  UNIQUE began its journey over 15 years ago with a single mission: delivering world-class web and digital marketing solutions. We started on unique-ws.com, and the site now runs on uniquee-ws.com. Having evolved alongside the internet and search engines, we continuously refine our methodologies to keep our clients at the very top.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-neutral-800 text-xs text-blue-400 font-bold">
