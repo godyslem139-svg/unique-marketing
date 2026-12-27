@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { SEO_PACKAGES_AR } from "@/lib/seo-packages";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS
@@ -96,7 +97,7 @@ function getWhatsAppUrl(message: string): string {
 // لإضافة خدمة جديدة مستقبلاً أضف عنصراً جديداً في هذه المصفوفة فقط
 // ============================================================================
 
-type CategoryId = "all" | "social" | "web" | "backlinks";
+type CategoryId = "all" | "seo" | "social" | "web" | "backlinks";
 
 interface CategoryTab {
   id: CategoryId;
@@ -110,7 +111,13 @@ const CATEGORY_TABS: CategoryTab[] = [
     id: "all",
     label: "الكل",
     subtitle: "جميع باقات وعروض UNIQUE",
-    countBadge: "11 باقة + الريلز",
+    countBadge: "14 باقة + الريلز",
+  },
+  {
+    id: "seo",
+    label: "باقات السيو",
+    subtitle: "تحسين محركات البحث بمخرجات شهرية محددة",
+    countBadge: "3 باقات",
   },
   {
     id: "social",
@@ -430,6 +437,7 @@ export default function PricingPage() {
     setExpandedWebCards((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
+  const showSeo = activeTab === "all" || activeTab === "seo";
   const showSocial = activeTab === "all" || activeTab === "social";
   const showWeb = activeTab === "all" || activeTab === "web";
   const showBacklinks = activeTab === "all" || activeTab === "backlinks";
@@ -521,6 +529,103 @@ export default function PricingPage() {
         {/* ================================================================
             3. SECTION A: SOCIAL MEDIA MANAGEMENT + REELS PACKAGES
         ================================================================ */}
+        {showSeo && (
+          <section className="mb-24" aria-label="باقات تحسين محركات البحث">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 pb-5 border-b border-neutral-900">
+              <div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400 mb-2">
+                  <SparklesIcon className="w-3.5 h-3.5" />
+                  <span>قسم تحسين محركات البحث</span>
+                </span>
+                <h2 className="text-3xl sm:text-4xl font-black text-white">
+                  باقات تحسين محركات البحث (SEO)
+                </h2>
+              </div>
+              <p className="text-sm text-neutral-400 max-w-md">
+                ثلاث باقات شهرية بمخرجات محددة: من الأنشطة المحلية والعيادات إلى الشركات الكبرى متعددة اللغات.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+              {SEO_PACKAGES_AR.map((pkg) => {
+                const cardStyle = pkg.isPopular
+                  ? "bg-gradient-to-b from-[#091529] to-[#070B14] border-2 border-cyan-400/60 shadow-[0_0_50px_rgba(6,182,212,0.18)]"
+                  : "bg-[#070B14] border border-neutral-800/90 hover:border-blue-500/60 shadow-2xl";
+
+                return (
+                  <div
+                    key={pkg.id}
+                    className={`group relative rounded-3xl overflow-hidden transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between ${cardStyle}`}
+                  >
+                    <div className="p-7 bg-[#090E1A]/95 flex flex-col justify-between flex-grow">
+                      <div>
+                        <span
+                          className={`inline-flex items-center gap-1.5 text-xs font-extrabold px-3.5 py-1.5 rounded-full mb-4 ${
+                            pkg.isPopular
+                              ? "bg-gradient-to-l from-blue-600 to-cyan-500 text-white"
+                              : "bg-blue-600/90 text-white"
+                          }`}
+                        >
+                          {pkg.badge}
+                        </span>
+
+                        <h3 className="text-2xl font-black text-white mb-2">{pkg.name}</h3>
+                        <p className="text-neutral-400 text-xs sm:text-sm leading-relaxed mb-5">
+                          {pkg.idealFor}
+                        </p>
+
+                        <div
+                          className={`mb-6 bg-black/55 p-4 rounded-2xl border ${
+                            pkg.isPopular ? "border-cyan-400/35" : "border-neutral-800"
+                          }`}
+                        >
+                          <div className="flex items-baseline gap-2.5">
+                            <span
+                              dir="ltr"
+                              className={`text-3xl font-black ${pkg.isPopular ? "text-cyan-300" : "text-white"}`}
+                            >
+                              ${pkg.price}
+                            </span>
+                            <span className="text-xs text-neutral-400">{pkg.cycle}</span>
+                          </div>
+                          {pkg.keywords && (
+                            <div className="mt-2 text-xs font-bold text-emerald-300">{pkg.keywords}</div>
+                          )}
+                        </div>
+
+                        <ul className="space-y-2.5 mb-6">
+                          {pkg.features.map((feat, fIdx) => (
+                            <li key={fIdx} className="text-neutral-200 text-sm flex items-start gap-2.5">
+                              <span className="w-5 h-5 rounded-full bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center shrink-0 mt-0.5">
+                                <CheckIcon className="w-3 h-3 text-emerald-400" />
+                              </span>
+                              <span>{feat}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <a
+                        href={getWhatsAppUrl(pkg.whatsappMsg)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-2xl font-extrabold text-sm transition-all duration-300 shadow-lg ${
+                          pkg.isPopular
+                            ? "bg-gradient-to-l from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white shadow-blue-600/30"
+                            : "bg-blue-600 hover:bg-blue-500 text-white"
+                        }`}
+                      >
+                        <span>احجز الباقة الآن</span>
+                        <ArrowUpLeftIcon className="w-4 h-4" />
+                      </a>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         {showSocial && (
           <section className="mb-24" aria-label="باقات إدارة السوشيال ميديا">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 pb-5 border-b border-neutral-900">
