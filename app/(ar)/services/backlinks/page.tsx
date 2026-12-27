@@ -605,7 +605,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     serviceType: "Off-Page SEO & White-Hat Link Building",
     areaServed: ["EG", "SA", "AE", "KW"],

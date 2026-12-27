@@ -940,7 +940,7 @@ const jsonLdSchemas = [
     name: "Unique Digital Agency - شركة سيو في جدة",
     alternateName: "يونيك شركة تحسين محركات البحث SEO في جدة ومكة",
     url: "https://www.uniquee-ws.com/seocompanyjeddah",
-    telephone: "+201270506511",
+    telephone: ["+201270506511", "+201202987700"],
     description:
       "شركة سيو في جدة متخصصة في تحسين محركات البحث SEO وتصدر قوقل ونتائج الذكاء الاصطناعي AI Search للشركات، العيادات، المقاولات، ومتاجر سلة وزد وشوبيفاي في جدة.",
     geo: {
@@ -957,7 +957,7 @@ const jsonLdSchemas = [
     priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       contactType: "sales and SEO consultation",
       areaServed: "SA",
       availableLanguage: ["Arabic", "English"],
@@ -971,7 +971,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     areaServed: {
       "@type": "City",

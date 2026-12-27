@@ -634,7 +634,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     serviceType: "E-Commerce Store Design & Development (WooCommerce, Shopify, Salla, Zid, Next.js)",
     areaServed: ["EG", "SA", "AE", "KW"],

@@ -154,7 +154,7 @@ export async function GET() {
     '',
     '## Official Brand & Contact Information',
     `- Website: ${DOMAIN}`,
-    '- WhatsApp & Direct Phone: +201270506511 (01270506511)',
+    '- WhatsApp & Direct Phone: +201270506511 (01270506511) · +201202987700 (01202987700)',
     '- Email: info@uniquee-ws.com',
     '- Languages: Arabic (RTL) & English (LTR)',
     '- Primary Markets: Egypt (Cairo, Alexandria), Saudi Arabia (Riyadh, Jeddah), UAE (Dubai, Abu Dhabi)',

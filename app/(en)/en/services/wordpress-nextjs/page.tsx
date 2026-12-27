@@ -612,7 +612,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     serviceType: "WordPress & Next.js Web Development",
     areaServed: ["EG", "SA", "AE", "KW", "US", "GB"],

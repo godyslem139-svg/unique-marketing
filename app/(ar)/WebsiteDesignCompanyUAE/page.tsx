@@ -979,7 +979,7 @@ const jsonLdSchemas = [
     name: "Unique Digital Agency - شركة تصميم مواقع إلكترونية في الإمارات",
     alternateName: "يونيك لتصميم المواقع والمتاجر الإلكترونية والسيو في الإمارات",
     url: "https://www.uniquee-ws.com/WebsiteDesignCompanyUAE",
-    telephone: "+201270506511",
+    telephone: ["+201270506511", "+201202987700"],
     description:
       "شركة رائدة في تصميم وتطوير المواقع الإلكترونية في الإمارات (دبي، أبوظبي، الشارقة): تصميم مواقع ووردبريس، برمجة مواقع Next.js، تصميم صفحات هبوط، وإنشاء متاجر شوبيفاي وسلة وإيزي أوردر متوافقة مع السيو.",
     areaServed: [
@@ -995,7 +995,7 @@ const jsonLdSchemas = [
     priceRange: "$220 - $365+",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       contactType: "sales and customer support",
       areaServed: "AE",
       availableLanguage: ["Arabic", "English"],
@@ -1019,7 +1019,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     areaServed: {
       "@type": "Country",

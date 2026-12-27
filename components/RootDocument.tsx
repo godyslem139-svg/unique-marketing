@@ -49,7 +49,7 @@ const globalSchema = {
       },
       image: { "@id": `${DOMAIN}/#logo` },
       email: "info@uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       address: sharedAddress,
       founder: {
         "@type": "Person",
@@ -65,7 +65,7 @@ const globalSchema = {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+201270506511",
+        telephone: ["+201270506511", "+201202987700"],
         email: "info@uniquee-ws.com",
         contactType: "sales",
         areaServed: ["EG", "SA", "AE", "KW"],
@@ -94,7 +94,7 @@ const globalSchema = {
       name: "UNIQUE Digital Agency",
       url: `${DOMAIN}/`,
       image: { "@id": `${DOMAIN}/#logo` },
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       email: "info@uniquee-ws.com",
       priceRange: "$220 - $850",
       areaServed: [

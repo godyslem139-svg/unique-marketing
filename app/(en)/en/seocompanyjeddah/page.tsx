@@ -891,7 +891,7 @@ const jsonLdSchemas = [
     name: "Unique Digital Agency - SEO Company in Jeddah",
     alternateName: "Unique SEO Agency Jeddah & Makkah Province",
     url: "https://www.uniquee-ws.com/en/seocompanyjeddah",
-    telephone: "+201270506511",
+    telephone: ["+201270506511", "+201202987700"],
     description:
       "SEO Company in Jeddah specializing in Technical SEO, Google Maps Local Pack domination, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Jeddah and Makkah.",
     geo: {
@@ -908,7 +908,7 @@ const jsonLdSchemas = [
     priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       contactType: "sales and SEO consultation",
       areaServed: "SA",
       availableLanguage: ["English", "Arabic"],
@@ -922,7 +922,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     areaServed: {
       "@type": "City",

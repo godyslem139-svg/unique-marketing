@@ -857,7 +857,7 @@ const jsonLdSchemas = [
     name: "Unique Digital Agency - شركة سيو في السعودية",
     alternateName: "يونيك شركة تحسين محركات البحث SEO في السعودية والرياض وجدة",
     url: "https://www.uniquee-ws.com/SEOCompanySaudiArabia",
-    telephone: "+201270506511",
+    telephone: ["+201270506511", "+201202987700"],
     description:
       "شركة سيو في السعودية متخصصة في تحسين محركات البحث SEO للشركات والمتاجر الإلكترونية (سلة، زد، شوبيفاي، ووردبريس، Next.js) في الرياض وجدة والدمام وكافة مدن المملكة.",
     areaServed: [
@@ -872,7 +872,7 @@ const jsonLdSchemas = [
     priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       contactType: "sales and SEO consultation",
       areaServed: "SA",
       availableLanguage: ["Arabic", "English"],
@@ -896,7 +896,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     areaServed: {
       "@type": "Country",

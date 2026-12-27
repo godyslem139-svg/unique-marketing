@@ -804,7 +804,7 @@ const jsonLdSchemas = [
     name: "Unique Digital Agency - SEO Company in UAE",
     alternateName: "Unique SEO Agency Dubai, Abu Dhabi & Sharjah",
     url: "https://www.uniquee-ws.com/en/SEOCompanyUAE",
-    telephone: "+201270506511",
+    telephone: ["+201270506511", "+201202987700"],
     description:
       "SEO Company in the UAE specializing in Technical SEO, Multilingual SEO (up to 7 languages), E-Commerce SEO (Shopify, WooCommerce, Salla), Local SEO, and AI Search Optimization (GEO) across Dubai, Abu Dhabi, and Sharjah.",
     areaServed: [
@@ -820,7 +820,7 @@ const jsonLdSchemas = [
     priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       contactType: "sales and SEO consultation",
       areaServed: "AE",
       availableLanguage: ["English", "Arabic"],
@@ -834,7 +834,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     areaServed: {
       "@type": "Country",

@@ -641,7 +641,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     serviceType: "Mobile Application Design & Development (Flutter, React Native, iOS, Android)",
     areaServed: ["EG", "SA", "AE", "KW"],

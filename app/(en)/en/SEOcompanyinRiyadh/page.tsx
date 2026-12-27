@@ -967,7 +967,7 @@ const jsonLdSchemas = [
     name: "Unique Digital Agency - SEO Company in Riyadh",
     alternateName: "Unique SEO Agency Riyadh, Saudi Arabia",
     url: "https://www.uniquee-ws.com/en/SEOcompanyinRiyadh",
-    telephone: "+201270506511",
+    telephone: ["+201270506511", "+201202987700"],
     description:
       "SEO Company in Riyadh specializing in Technical SEO, Google Maps Local Pack domination, B2B & Industrial SEO, E-Commerce SEO (Salla, Zid, Shopify), and AI Search Optimization (GEO) in Riyadh.",
     geo: {
@@ -984,7 +984,7 @@ const jsonLdSchemas = [
     priceRange: "$250 - $850",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
       contactType: "sales and SEO consultation",
       areaServed: "SA",
       availableLanguage: ["English", "Arabic"],
@@ -998,7 +998,7 @@ const jsonLdSchemas = [
       "@type": "Organization",
       name: "UNIQUE Digital Agency",
       url: "https://www.uniquee-ws.com",
-      telephone: "+201270506511",
+      telephone: ["+201270506511", "+201202987700"],
     },
     areaServed: {
       "@type": "City",
