@@ -9,29 +9,16 @@ const seoCity = (city: string): MetaOverride => ({
   description: `SEO company in ${city}: technical SEO, local SEO, content and link building to win more ${city} customers. Get a free site audit from Unique today.`,
 });
 
-const webCity = (city: string): MetaOverride => ({
-  title: `Web Design Company in ${city} | WordPress & Next.js | Unique`,
-  description: `Web design company in ${city}: fast, mobile-first WordPress, Next.js and e-commerce websites built for SEO and conversions. Request a free quote.`,
-});
-
 const OVERRIDES: Record<string, MetaOverride> = {
   "/en/SEOCompanyAlexandria": seoCity("Alexandria"),
   "/en/SEOCompanyCairo": seoCity("Cairo"),
   "/en/SEOCompanyDubai": seoCity("Dubai"),
   "/en/SEOCompanyKuwait": seoCity("Kuwait"),
   "/en/SEOCompanySharjah": seoCity("Sharjah"),
-  "/en/WebsiteDesignCompanyAlexandria": webCity("Alexandria"),
-  "/en/WebsiteDesignCompanyCairo": webCity("Cairo"),
-  "/en/WebsiteDesignCompanyDubai": webCity("Dubai"),
-  "/en/WebsiteDesignCompanyJeddah": webCity("Jeddah"),
-  "/en/WebsiteDesignCompanyKuwait": webCity("Kuwait"),
-  "/en/WebsiteDesignCompanyRiyadh": webCity("Riyadh"),
-  "/en/WebsiteDesignCompanySaudiArabia": webCity("Saudi Arabia"),
-  "/en/WebsiteDesignCompanySharjah": webCity("Sharjah"),
   "/SEOCompanyKuwait": {
     title: "شركة سيو في الكويت | تحسين محركات البحث ونمو المبيعات",
     description:
-      "شركة سيو في الكويت لتحسين الظهور في بحث جوجل ونتائج الذكاء الاصطناعي. عمل تقني على الموقع، وسيو محلي، ومحتوى يجاوب على أسئلة عملائك، مع تقارير شهرية تقيس ما تحقق.",
+      "شركة سيو في الكويت لتحسين الظهور في بحث جوجل ونتائج الذكاء الاصطناعي: عمل تقني على الموقع، وسيو محلي، ومحتوى يجاوب على أسئلة عملائك.",
   },
   "/WebsiteDesignCompanyKuwait": {
     title: "شركة تصميم مواقع إلكترونية في الكويت | تصميم احترافي",
