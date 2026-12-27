@@ -110,19 +110,6 @@ const nextConfig: NextConfig = {
         destination: '/SEOCompanyUAE',
         permanent: true,
       },
-      // The city pages are CamelCase routes, so a lowercase link to one 404s. Redirect the
-      // lowercase form to the canonical URL; the canonical URLs themselves are untouched.
-      ...[
-        "SEOCompanyAlexandria", "SEOCompanyCairo", "SEOCompanyDubai", "SEOCompanyEgypt",
-        "SEOCompanyKuwait", "SEOCompanySaudiArabia", "SEOCompanySharjah", "SEOCompanyUAE",
-        "SEOcompanyinRiyadh", "WebsiteDesignCompanyAlexandria", "WebsiteDesignCompanyCairo",
-        "WebsiteDesignCompanyDubai", "WebsiteDesignCompanyEgypt", "WebsiteDesignCompanyJeddah",
-        "WebsiteDesignCompanyKuwait", "WebsiteDesignCompanyRiyadh", "WebsiteDesignCompanySaudiArabia",
-        "WebsiteDesignCompanySharjah", "WebsiteDesignCompanyUAE",
-      ].flatMap((slug) => [
-        { source: `/${slug.toLowerCase()}`, destination: `/${slug}`, permanent: true },
-        { source: `/en/${slug.toLowerCase()}`, destination: `/en/${slug}`, permanent: true },
-      ]),
       // The old UpdraftPlus article: the report names it but not its exact slug, so the
       // two spellings the old WordPress site used are covered.
       { source: "/blog/إضافة-updraftplus", destination: "/blog/wordpress-technical-seo", permanent: true },
