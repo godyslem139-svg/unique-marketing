@@ -23,6 +23,32 @@ const nextConfig: NextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          // HSTS already arrives from Vercel; this adds the subdomain coverage it lacks.
+          { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
+          {
+            key: "Permissions-Policy",
+            value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=()",
+          },
+          // Third parties the site actually loads: Google Tag Manager and Analytics,
+          // Google Fonts, YouTube embeds and their thumbnails, and Sanity's image CDN.
+          {
+            key: "Content-Security-Policy",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://va.vercel-scripts.com",
+              "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+              "img-src 'self' data: blob: https://cdn.sanity.io https://i.ytimg.com https://img.youtube.com https://www.googletagmanager.com https://www.google-analytics.com",
+              "font-src 'self' data: https://fonts.gstatic.com",
+              "connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.analytics.google.com https://vitals.vercel-insights.com https://cdn.sanity.io",
+              "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.googletagmanager.com",
+              "media-src 'self' blob: https://cdn.sanity.io",
+              "object-src 'none'",
+              "base-uri 'self'",
+              "form-action 'self'",
+              "frame-ancestors 'self'",
+              "upgrade-insecure-requests",
+            ].join("; "),
+          },
         ],
       },
     ];
@@ -97,6 +123,10 @@ const nextConfig: NextConfig = {
         { source: `/${slug.toLowerCase()}`, destination: `/${slug}`, permanent: true },
         { source: `/en/${slug.toLowerCase()}`, destination: `/en/${slug}`, permanent: true },
       ]),
+      // The old UpdraftPlus article: the report names it but not its exact slug, so the
+      // two spellings the old WordPress site used are covered.
+      { source: "/blog/إضافة-updraftplus", destination: "/blog/wordpress-technical-seo", permanent: true },
+      { source: "/blog/updraftplus", destination: "/blog/wordpress-technical-seo", permanent: true },
       // Old about URL still linked from the web.
       { source: "/aboutus", destination: "/about", permanent: true },
       { source: "/en/aboutus", destination: "/en/about", permanent: true },
