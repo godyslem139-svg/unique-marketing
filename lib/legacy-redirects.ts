@@ -264,6 +264,44 @@ export const APPROVED_TARGETS: Record<string, string> = {
   "/نماذج-تصميم-مواقع": "/portfolio",
 };
 
+/**
+ * A second set of old URLs, taken from the Search Console report of pages Google
+ * crawled but never indexed (report of 21 Dec 2026). None of them is a live page:
+ * each one is an old WordPress address that returns 404 today, and each maps onto a
+ * live page that answers the same topic. Four URLs from that report had no live
+ * counterpart and are deliberately absent, so they keep returning 404.
+ */
+export const CRAWLED_NOT_INDEXED_TARGETS: Record<string, string> = {
+  "/blog/إضافة-google-analytics-إلى-موقعك-الإلكتروني": "/blog/ga4-for-seo",
+  "/blog/تحليل-البيانات-من-جوجل-أناليتكس": "/blog/ga4-for-seo",
+  "/blog/تحليل-تفاعل-الجمهور-المستهدف": "/blog/ga4-for-seo",
+  "/blog/توثيق-المتجر-الالكتروني": "/blog/https-site-security-seo",
+  "/blog/حماية-وتأمين-مواقع-الويب": "/blog/https-site-security-seo",
+  "/blog/شهادة-ssl/": "/blog/https-site-security-seo",
+  "/blog/أهمية-أنواع-الكلمات-المفتاحية": "/blog/keyword-research-claude-semrush-guide",
+  "/blog/طريقة-استخدام-كلمات-lsi-ووضعها-في-الموقع": "/blog/keyword-research-claude-semrush-guide",
+  "/blog/فحص-noindex-واصلاحها": "/blog/search-console-indexing-issues",
+  "/blog/كتابة-وصف-المنتجات-للمتاجر/": "/blog/seo-content-writing",
+  "/blog/تحليل-أداء-المواقع": "/blog/seo-kpis",
+  "/blog/أسعار-خدمات-السيو/": "/blog/seo-pricing",
+  "/blog/تحسين-سرعة-موقع-الويب/": "/blog/site-speed-core-web-vitals",
+  "/blog/تقنيات-لتحسين-بنية-الموقع": "/blog/site-structure-urls",
+  "/blog/إنشاء-موقع-ووردبريس-2": "/blog/wordpress-technical-seo",
+  "/blog/ووردبريس-بالعربية": "/blog/wordpress-technical-seo",
+  "/blog/تكلفة-تصميم-متجر-إلكتروني": "/pricing",
+  "/blog/برمجة-التطبيقات/": "/services/android",
+  "/blog/إنشاء-متجر-إلكتروني": "/services/e-commerce",
+  "/blog/انشاء-متجر-الكتروني/": "/services/e-commerce",
+  "/blog/منصة-لتصميم-متجر-الكتروني": "/services/e-commerce",
+  "/blog/تحسين-محركات-البحث-14": "/services/seo",
+  "/blog/تحسين-محركات-البحث-15/": "/services/seo",
+  "/blog/انشاء-موقع-الكتروني": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-تعريفي-للشركة/": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-رحلات-سفاري/": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-شركة-استثمارات": "/services/wordpress-nextjs",
+  "/blog/موقع-الكتروني-يناسب-مؤسستك": "/services/wordpress-nextjs",
+};
+
 /** Percent-encode a path the way it arrives on the request line. */
 const encodePath = (path: string) => encodeURI(path);
 
@@ -282,6 +320,10 @@ export function legacyRedirects(): LegacyRedirect[] {
   // Approved per-URL targets override the fallbacks above. One rule per path covers
   // the trailing-slash pair, since Next normalises the slash with its own 308.
   for (const [path, destination] of Object.entries(APPROVED_TARGETS)) {
+    map.set(path, destination);
+  }
+
+  for (const [path, destination] of Object.entries(CRAWLED_NOT_INDEXED_TARGETS)) {
     map.set(path, destination);
   }
 
