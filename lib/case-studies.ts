@@ -93,7 +93,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     metaDescription: {
       ar: "كيف ساعدنا شركة خدمات في الخرج على زيادة نقرات جوجل من 407 إلى 1,620 خلال 3 أشهر، بموقع جديد وملف Google Business Profile عليه 15 تقييماً بمتوسط 5.0.",
-      en: "How a home-services company in Al-Kharj grew Google clicks from 407 to 1,620 in 3 months, with a new site and a Google Business Profile rated 5.0 by 15 customers.",
+      en: "How a home-services company in Al-Kharj grew clicks from 407 to 1,620 in 3 months, with a new site and a Google Business Profile rated 5.0 by 15 customers.",
     },
     title: {
       ar: "من موقع لا يجلب عملاء إلى نحو 4 أضعاف النقرات من جوجل",
