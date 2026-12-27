@@ -17,7 +17,12 @@ export function blogPostingJsonLd(page: any, path: string, lang: 'ar' | 'en', im
     .filter((h: unknown): h is string => typeof h === 'string')
     .map((h: string) => (h.match(/<body[^>]*>([\s\S]*?)<\/body>/i)?.[1] ?? h).replace(/<head[^>]*>[\s\S]*?<\/head>/gi, ''))
     .join('\n')
-  if (HAS_ARTICLE_SCHEMA.test(renderedHtml)) return null
+  // Only a real JSON-LD block counts. A post that prints sample markup in a code box
+  // (the schema article does) is not carrying its own schema.
+  const jsonLdBlocks = renderedHtml.match(
+    /<script[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi,
+  ) ?? []
+  if (jsonLdBlocks.some((block) => HAS_ARTICLE_SCHEMA.test(block))) return null
   const url = `${SITE_URL}${path}`
   const headline =
     (lang === 'en'
