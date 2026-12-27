@@ -1183,7 +1183,7 @@ export default function SEOCompanyUAEClient() {
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('SEOCompanyUAE', 'ar')[1]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('SEOCompanyUAE', 'ar')?.[1] ?? null) }}
       />
 
       {/* إضاءات خلفية محيطية فاخرة متوافقة مع الهوية السوداء والزرقاء */}

@@ -1142,7 +1142,7 @@ export default function EgyptSeoPage() {
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('SEOCompanyEgypt', 'ar')[0]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('SEOCompanyEgypt', 'ar')?.[0] ?? null) }}
       />
 
             {/* Section anchors only. The site header above already carries the logo, the

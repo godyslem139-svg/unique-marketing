@@ -1202,7 +1202,7 @@ export default function EgyptWebDesignEnglishPage() {
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('WebsiteDesignCompanyEgypt', 'en')[0]) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildCityJsonLd('WebsiteDesignCompanyEgypt', 'en')?.[0] ?? null) }}
       />
 
             {/* Section anchors only. The site header above already carries the logo, the
