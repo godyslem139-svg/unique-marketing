@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+# Assets Google was crawling as if they were pages.
+Disallow: /feed.xml
+Disallow: /og-image.png
+Disallow: /logo.webp
 Sitemap: https://www.uniquee-ws.com/sitemap.xml
