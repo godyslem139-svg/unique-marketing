@@ -3,6 +3,7 @@ import dynamic from 'next/dynamic';
 import HeroSection from "@/components/Hero";
 import AboutSeoSection from "@/components/AboutSeoSection";
 import PortfolioMarquee from "@/components/PortfolioMarquee";
+import CaseStudySpotlight from "@/components/CaseStudySpotlight";
 import { pageAlternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -36,6 +37,7 @@ export default function HomePage() {
       <WhySeoSection />
       <HomePricing />
       <LiveDashboardSection />
+      <CaseStudySpotlight lang="ar" />
       <HowToChooseSeoSection />
       <HowWeOptimizeSection />
       <SeoBenefitsSection />

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageAlternates } from "@/lib/seo";
+import CaseStudySpotlight from "@/components/CaseStudySpotlight";
 
 // ============================================================================
 // BUILT-IN ZERO-DEPENDENCY SVG ICONS (NO EXTERNAL ICON PACKAGES)
@@ -1147,6 +1148,8 @@ export default function SeoServicePage() {
       {/* ====================================================================
           7. FAQ ACCORDION + SEMANTIC CLOUD
       ==================================================================== */}
+      <CaseStudySpotlight lang="ar" />
+
       <section id="faq" className="py-20 lg:py-24 border-b border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
