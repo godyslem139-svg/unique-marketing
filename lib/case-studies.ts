@@ -100,8 +100,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       en: "From a website that brought no customers to nearly 4x the clicks from Google",
     },
     summary: {
-      ar: "شركة خدمات منزلية في الخرج كان لديها موقع كثير المشاكل ولا يحقق لها نتيجة. بنينا لها موقعاً جديداً وملف نشاط تجاري على جوجل من الصفر، فزادت الزيارات من البحث وبدأ العملاء يكتبون تقييماتهم على الخريطة.",
-      en: "A home-services company in Al-Kharj had a website full of problems that brought in nothing. We built a new website and a Google Business Profile from scratch. Search visits grew, and customers started leaving reviews on Google Maps.",
+      ar: "شركة خدمات منزلية في الخرج، بحسب العميل، كان لديها موقع كثير المشاكل ولا يحقق لها نتيجة. بنينا لها موقعاً جديداً وملف نشاط تجاري على جوجل من الصفر، فزادت الزيارات من البحث وبدأ العملاء يكتبون تقييماتهم على الخريطة.",
+      en: "According to the client, a home-services company in Al-Kharj had a website full of problems that brought in nothing. We built a new website and a Google Business Profile from scratch. Search visits grew, and customers started leaving reviews on Google Maps.",
     },
     services: [
       { ar: "تصميم وبرمجة الموقع", en: "Website design and development" },
@@ -132,7 +132,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
     ],
     challenge: [
-      { ar: "الموقع القديم لم يكن يجلب للعميل طلبات.", en: "The old website was not bringing the client any enquiries." },
+      { ar: "بحسب العميل، الموقع القديم لم يكن يجلب له طلبات.", en: "According to the client, the old website was not bringing any enquiries." },
       { ar: "مشاكل كثيرة في الموقع جعلت البناء من جديد أفضل من الترقيع.", en: "It had so many problems that rebuilding made more sense than patching." },
       {
         ar: "الشركة تعمل في أكثر من خدمة داخل الخرج وما حولها، وكل خدمة يبحث عنها العميل بكلمات مختلفة.",
