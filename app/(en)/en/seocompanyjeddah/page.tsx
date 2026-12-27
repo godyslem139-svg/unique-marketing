@@ -133,7 +133,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Jeddah | SEO & AI Search Experts | Unique",
   description:
-    "SEO company in Jeddah, Saudi Arabia. Improve your visibility on Google, Google Maps and AI search with a clear plan for clinics, contractors, real estate and Salla, Zid and Shopify stores.",
+    "SEO company in Jeddah: visibility on Google, Google Maps and AI search, with a clear plan for clinics, contractors, real estate and online stores.",
   keywords: [
     "SEO Company in Jeddah",
     "SEO Agency Jeddah",

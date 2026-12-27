@@ -165,7 +165,7 @@ export const metadata: Metadata = {
   title:
     "Web Design Company in Egypt | Next.js & WordPress — UNIQUE",
   description:
-    "Top web design and development company in Egypt building ultra-fast Next.js, WordPress, WooCommerce, Shopify & EasyOrder websites. 98+ PageSpeed, Paymob, Fawry, InstaPay & Bosta integration, and transparent USD packages starting at $220.",
+    "Web design and development in Egypt: fast Next.js, WordPress and Shopify sites with 98+ PageSpeed, Paymob, Fawry and Bosta integration, from $220.",
   keywords: [
     "Web Design Company in Egypt",
     "Best Web Development Agency Egypt",

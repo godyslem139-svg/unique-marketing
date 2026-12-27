@@ -133,7 +133,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Riyadh | SEO & AI Search Experts | Unique",
   description:
-    "SEO Company in Riyadh, Saudi Arabia. We improve your visibility on Google.com.sa, Google Maps & AI Search (ChatGPT / AI Overviews). SEO for enterprises, factories, clinics, real estate & Salla, Zid, and Shopify stores in Riyadh.",
+    "SEO company in Riyadh: visibility on Google.com.sa, Google Maps and AI search for clinics, factories, real estate and Salla or Zid stores.",
   keywords: [
     "SEO Company in Riyadh",
     "SEO Agency Riyadh",

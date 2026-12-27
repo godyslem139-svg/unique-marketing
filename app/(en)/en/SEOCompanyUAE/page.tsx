@@ -143,7 +143,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company UAE | SEO Agency for Google.ae Visibility | Unique",
   description:
-    "SEO Company in the UAE (Dubai, Abu Dhabi, Sharjah). We improve Google.ae visibility and organic revenue for Next.js, WordPress, Shopify, Salla & EasyOrder websites with Technical SEO, Multilingual SEO, AI Search (GEO), and verified Google Search Console results.",
+    "SEO company in the UAE: technical and multilingual SEO, AI search optimisation and Search Console-reported results for WordPress, Shopify and Salla stores.",
   keywords: [
     "SEO Company in UAE",
     "SEO Agency Dubai",

@@ -144,7 +144,7 @@ export const metadata: Metadata = {
   title:
     "SEO Company in Saudi Arabia | Riyadh & Jeddah | Unique",
   description:
-    "SEO Company in Saudi Arabia (Riyadh, Jeddah, Dammam). We scale organic traffic and sales for Salla, Zid, Shopify, WordPress & Next.js websites with technical SEO, AI search optimization (GEO), and verified Google Search Console results.",
+    "SEO company in Saudi Arabia: technical SEO and AI search optimisation for Salla, Zid, Shopify and WordPress stores, with Search Console-reported results.",
   keywords: [
     "SEO Company in Saudi Arabia",
     "SEO Agency Saudi Arabia",

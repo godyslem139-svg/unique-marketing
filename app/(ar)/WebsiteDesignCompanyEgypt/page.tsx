@@ -165,7 +165,7 @@ export const metadata: Metadata = {
   title:
     "شركة تصميم مواقع في مصر | Next.js وووردبريس — UNIQUE",
   description:
-    "شركة تصميم مواقع الكترونية في مصر بتقنيات Next.js وWordPress ومتاجر WooCommerce وShopify وEasyOrder. سرعة +98 في جوجل، ربط باي موب وفوري وإنستاباي وبوسطة، وباقات شفافة تبدأ من $220.",
+    "شركة تصميم مواقع في مصر بتقنيات Next.js وWordPress ومتاجر WooCommerce وShopify، بسرعة +98 في جوجل وربط باي موب وفوري، وباقات تبدأ من $220.",
   keywords: [
     "شركة تصميم مواقع الكترونية في مصر",
     "افضل شركة تصميم مواقع في مصر",
