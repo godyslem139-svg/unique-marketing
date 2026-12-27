@@ -164,24 +164,130 @@ export const LEGACY_ROOT_TARGETS: Record<string, string> = {
   "/موقع-إلكتروني": "/",
 };
 
+/**
+ * The approved old-URL map (27 Dec 2026): every one of the 122 URLs in the Search
+ * Console 404 export that maps clearly onto a live page, keyed by its decoded path.
+ * Generated from the export itself, never retyped, so the path matches the request
+ * line character for character. These win over the earlier blanket fallbacks above;
+ * the six URLs left for the client and the seven that should stay gone are absent on
+ * purpose and keep whatever behaviour they had.
+ */
+export const APPROVED_TARGETS: Record<string, string> = {
+  "/SECompanyDubai": "/SEOCompanyDubai",
+  "/android": "/services/android",
+  "/blog/seo-خارج-الصفحة": "/blog/backlinks-guide",
+  "/blog/أدوات-السيو": "/blog/seo-tools",
+  "/blog/أدوات-بناء-المتاجر-الإلكترونية-دليل-ش": "/services/e-commerce",
+  "/blog/أدوات-تحليل-الكلمات-المفتاحية": "/blog/seo-tools",
+  "/blog/أسهل-طريقة-لمعرفة-أكثر-الكلمات-بحثًا": "/blog/keyword-research-claude-semrush-guide",
+  "/blog/أفضل-استراتيجيات-لزيادة-التفاعل": "/services/social-media",
+  "/blog/أفضل-قوالب-ووردبريس": "/services/wordpress-nextjs",
+  "/blog/أهمية-باك-لينك": "/blog/backlinks-guide",
+  "/blog/إجراءات-صيانة-مواقع-ووردبريس": "/blog/wordpress-technical-seo",
+  "/blog/إضافة-metaslider-دليل-شامل": "/blog/wordpress-technical-seo",
+  "/blog/إضافة-rank-math": "/blog/wordpress-technical-seo",
+  "/blog/إعداد-تقارير-التسويق-الرقمي": "/blog/seo-reports-what-to-receive-monthly",
+  "/blog/إنشاء-موقع-إلكتروني-في-الشرق-الأوسط": "/services/wordpress-nextjs",
+  "/blog/إنشاء-موقع-ووردبريس-3": "/blog/wordpress-technical-seo",
+  "/blog/اصلاح-url-المكرر-وربطه-باستخدام-url-redirection": "/blog/duplicate-content-canonical",
+  "/blog/افضل-شركات-تصميم-مواقع": "/WebsiteDesignCompanyEgypt",
+  "/blog/الكلمات-المفتاحية": "/blog/long-tail-keywords",
+  "/blog/انشاء-موقع-تعريفي-للشركات": "/services/wordpress-nextjs",
+  "/blog/باك-لينك-دوفولو": "/blog/backlinks-guide",
+  "/blog/برمجة-تطبيقات-اندرويد": "/services/android",
+  "/blog/برمجة-وتصميم-تطبيقات-ومواقع": "/services/android",
+  "/blog/تأثير-الكلمات-الرئيسية": "/blog/long-tail-keywords",
+  "/blog/تحسين-محركات-البحث-في-السعودية": "/SEOCompanySaudiArabia",
+  "/blog/تحميل-ووردبريس": "/blog/wordpress-technical-seo",
+  "/blog/تصدر-نتائج-البحث-في-جوجل": "/blog/ranking-in-2026",
+  "/blog/تصميم-صفحات-الهبوط": "/blog/service-pages-seo",
+  "/blog/تصميم-متجر-salla": "/services/e-commerce",
+  "/blog/تصميم-متجر-إلكتروني": "/services/e-commerce",
+  "/blog/تصميم-متجر-الكتروني": "/services/e-commerce",
+  "/blog/تصميم-مواقع-الكترونية-ومتاجر-احترافي": "/services/e-commerce",
+  "/blog/تصميم-مواقع-بأفضل-الأسعار": "/pricing",
+  "/blog/تصميم-مواقع-ويب-في-مصر": "/WebsiteDesignCompanyEgypt",
+  "/blog/تصميم-موقع-إلكتروني-احترافي": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-حجز-فنادق": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-سياحي": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-مثل-حراج": "/services/e-commerce",
+  "/blog/تصميم-موقع-ووردبريس-متجاوب": "/services/wordpress-nextjs",
+  "/blog/تصميم-موقع-ويب-احترافي": "/services/wordpress-nextjs",
+  "/blog/تقنيات-تحسين-محركات-البحث": "/services/seo",
+  "/blog/تكلفة-إنشاء-منصة-إلكترونية": "/pricing",
+  "/blog/تكلفة-تصميم-موقع-ووردبريس-2": "/pricing",
+  "/blog/حل-مشكلة-عدم-ظهور-الموقع-في-جوجل": "/blog/why-not-on-google",
+  "/blog/خدمات-السيو-الداخلي-والسيو-التقني": "/services/seo",
+  "/blog/خدمات-السيو-لشركة-يونيك": "/blog/seo-agency-services",
+  "/blog/خدمات-سيو": "/services/seo",
+  "/blog/خطة-محتوى-شهرية": "/blog/seo-content-writing",
+  "/blog/زيادة-زوار-الموقع-مجاناً": "/blog/ranking-in-2026",
+  "/blog/سعر-تصميم-موقع-الكتروني": "/pricing",
+  "/blog/شركات-تصميم-المواقع-في-مصر": "/WebsiteDesignCompanyEgypt",
+  "/blog/شركة-اعلانات-سوشيال-ميديا": "/services/social-media",
+  "/blog/شركة-تحسين-محركات-البحث": "/services/seo",
+  "/blog/شركة-تسويق-احترافية-في-مصر": "/SEOCompanyEgypt",
+  "/blog/شركة-تصميم-متجر-الكتروني": "/services/e-commerce",
+  "/blog/شركة-تصميم-موقع-تعليمي-في-السعودية": "/case-studies/quraany",
+  "/blog/شركة-تطوير-المواقع-الالكترونية": "/services/wordpress-nextjs",
+  "/blog/شركة-خدمات-تسويقية-في-السعودية": "/SEOCompanySaudiArabia",
+  "/blog/شركة-متخصصة-تهيئة-محركات-البحث": "/services/seo",
+  "/blog/صيانة-المواقع-الالكترونية-الدورية": "/blog/wordpress-technical-seo",
+  "/blog/طريقة-لإنشاء-موقع-إلكتروني": "/services/wordpress-nextjs",
+  "/blog/فحص-موقعك-من-الروابط-الضارة": "/blog/disavow-toxic-links",
+  "/blog/كتابة-مقالات-تسويقية": "/blog/seo-content-writing",
+  "/blog/كتابة-مقالات-متوافقة-مع-السيو": "/blog/seo-content-writing",
+  "/blog/كيف-تحصل-على-أرخص-شركة-تصميم-مواقع-دليل": "/pricing",
+  "/blog/كيفية-تصميم-مدونة-إحترافية": "/blog/blogging-seo",
+  "/blog/كيفية-فحص-موقعك-من-https-وعلاقاتها-باسترات": "/blog/https-site-security-seo",
+  "/blog/مبادئ-eeat-في-السيو-seo": "/blog/e-e-a-t-trust",
+  "/blog/متجر-إلكتروني": "/services/e-commerce",
+  "/blog/موقع-إلكتروني": "/services/wordpress-nextjs",
+  "/blog/نقاط-السيو": "/blog/on-page-seo-checklist",
+  "/blog/نماذج-تصميم-مواقع": "/portfolio",
+  "/blog/ووردبريس-wordpress": "/blog/wordpress-technical-seo",
+  "/en/WebsiteDesignCompanyUAE": "/en/WebsiteDesignCompanyDubai",
+  "/en/saudi-seo": "/en/SEOCompanySaudiArabia",
+  "/أدوات-بناء-المتاجر-الإلكترونية-دليل-ش": "/services/e-commerce",
+  "/الكلمات-المفتاحية": "/blog/long-tail-keywords",
+  "/المحتوى-المكرر": "/blog/duplicate-content-canonical",
+  "/انشاء-موقع-تعريفي-للشركات": "/services/wordpress-nextjs",
+  "/تأثير-الكلمات-الرئيسية": "/blog/long-tail-keywords",
+  "/تصميم-مواقع-بأفضل-الأسعار": "/pricing",
+  "/تصميم-موقع-الكتروني-بلغة-css": "/blog/تصميم-موقع-الكتروني-بلغة-css",
+  "/تصميم-موقع-ووردبريس-متجاوب": "/services/wordpress-nextjs",
+  "/حل-مشكلة-عدم-ظهور-الموقع-في-جوجل": "/blog/why-not-on-google",
+  "/خدمات-سيو": "/services/seo",
+  "/كتابة-مقالات-متوافقة-مع-السيو": "/blog/seo-content-writing",
+  "/كيفية-تصميم-مدونة-إحترافية": "/blog/blogging-seo",
+  "/موقع-إلكتروني": "/services/wordpress-nextjs",
+  "/نماذج-تصميم-مواقع": "/portfolio",
+};
+
 /** Percent-encode a path the way it arrives on the request line. */
 const encodePath = (path: string) => encodeURI(path);
 
 export function legacyRedirects(): LegacyRedirect[] {
-  const blogRedirects = LEGACY_BLOG_SLUGS.map((slug) => {
-    const path = `/blog/${slug}`;
-    return {
-      source: encodePath(path),
-      destination: encodePath(EXACT_TARGETS[path] ?? '/blog'),
-      permanent: true,
-    };
-  });
+  const map = new Map<string, string>();
 
-  const rootRedirects = Object.entries(LEGACY_ROOT_TARGETS).map(([path, destination]) => ({
+  for (const slug of LEGACY_BLOG_SLUGS) {
+    const path = `/blog/${slug}`;
+    map.set(path, EXACT_TARGETS[path] ?? '/blog');
+  }
+
+  for (const [path, destination] of Object.entries(LEGACY_ROOT_TARGETS)) {
+    map.set(path, destination);
+  }
+
+  // Approved per-URL targets override the fallbacks above. One rule per path covers
+  // the trailing-slash pair, since Next normalises the slash with its own 308.
+  for (const [path, destination] of Object.entries(APPROVED_TARGETS)) {
+    map.set(path, destination);
+  }
+
+  return [...map.entries()].map(([path, destination]) => ({
     source: encodePath(path),
     destination: encodePath(destination),
     permanent: true,
   }));
-
-  return [...blogRedirects, ...rootRedirects];
 }
